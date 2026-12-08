@@ -87,6 +87,22 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 </details>
 
+<a id="fb-anime-scene"></a>
+### Hand-drawn anime paper airplane over the rooftops
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-anime-scene&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="../previews/fb-anime-scene.jpg" width="260" alt="Hand-drawn anime paper airplane over the rooftops" title="Hand-drawn anime paper airplane over the rooftops"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-anime-scene&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Hand-drawn anime scene. A boy on a rooftop at sunset releases a paper airplane; the camera follows it in one continuous shot as it glides over tiled roofs and power lines, past a startled cat, and lands in the hands of a girl on a balcony who looks up and waves. Sound: wind, distant cicadas, a soft piano note when she catches it.
+```
+
+</details>
+
 <a id="x-2130120520104284583"></a>
 ### Midnight flame
 

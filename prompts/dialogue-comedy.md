@@ -286,6 +286,22 @@ Real fur, wet cloth, believable physics, handheld in close shots, locked-off in 
 
 </details>
 
+<a id="fb-dialogue-scene"></a>
+### Two old friends talk in a late-night ramen shop
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-dialogue-scene&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="../previews/fb-dialogue-scene.jpg" width="260" alt="Two old friends talk in a late-night ramen shop" title="Two old friends talk in a late-night ramen shop"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-dialogue-scene&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Two old friends in a late-night ramen shop, steam rising between them. The woman sets down her chopsticks and says, "You never told me why you left." The man looks at the counter, then back at her, and answers softly, "Because I was afraid you'd ask me to stay." She smiles sadly. The camera slowly pushes in over the counter. Sound: their two distinct voices, broth simmering, rain on the window.
+```
+
+</details>
+
 <a id="x-2129519801521578478"></a>
 ### An art lecture and an unpaid bill
 

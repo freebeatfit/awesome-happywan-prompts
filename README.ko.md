@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129363479937405438&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129363479937405438.jpg" width="240" alt="Mech and kaiju at a San Francisco intersection" title="Mech and kaiju at a San Francisco intersection"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130023143310020615&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130023143310020615.jpg" width="240" alt="Cinematic jazz lounge one take sequence" title="Cinematic jazz lounge one take sequence"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129702325921173649&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129702325921173649.jpg" width="240" alt="Forecast from a wool village" title="Forecast from a wool village"></a></p>
 <p align="center"><a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130007220029198754&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130007220029198754.jpg" width="240" alt="A casual bedroom selfie video of a woman" title="A casual bedroom selfie video of a woman"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129366841030328730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129366841030328730.jpg" width="240" alt="Alpine granny puts the Grim Reaper to work" title="Alpine granny puts the Grim Reaper to work"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129991220868813283&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129991220868813283.jpg" width="240" alt="Gym mirror side bends" title="Gym mirror side bends"></a></p>
 
-**크리에이터 47명의 프롬프트 60개, 매일 업데이트**
+**크리에이터 48명의 프롬프트 66개, 매일 업데이트**
 
 **[▶ 지금 영상 만들기 →](https://freebeat.ai/happywan-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
 
@@ -26,12 +26,12 @@ Alibaba의 HappyWan(구 **Black Falcon** / **Wan 4.0**, 고속 버전 **HappyWan
 
 ## 목차
 
-- [뮤직비디오와 공연](#music-videos) (5)
+- [뮤직비디오와 공연](#music-videos) (7)
 - [액션과 모험](#action) (16)
-- [단편 영화](#short-films) (7)
-- [애니메이션과 판타지](#animation) (4)
-- [광고와 패션](#ads-fashion) (1)
-- [대화와 코미디](#dialogue-comedy) (9)
+- [단편 영화](#short-films) (8)
+- [애니메이션과 판타지](#animation) (5)
+- [광고와 패션](#ads-fashion) (2)
+- [대화와 코미디](#dialogue-comedy) (10)
 - [일상](#everyday-life) (8)
 - [카메라 움직임과 효과](#camera-effects) (8)
 - [기타](#more) (2)
@@ -268,6 +268,38 @@ SHOT 3 (5.5-7.5s) - CLOSE, 85mm, 29 degree, handheld at floor level among the fe
 SHOT 4 (7.5-10s) - TWO-SHOT, MEDIUM CLOSE, 50mm, 47 degree, handheld from one side only with small drifts, never circling, string-light bokeh behind. Jessie stays frame LEFT and Death frame RIGHT for the whole shot. She winces, then bursts out laughing and keeps dancing with him, her hand on his shoulder. Death looks down at his feet, then at her, and keeps going stiffly. Hold.
 SOUND: <the murmur of a party>, <glasses clinking somewhere>, <shoes shuffling on wooden boards>, <a soft thud of his boot>, <her surprised laugh>, <velvet and tulle brushing>. No music, no score, no subtitles, no on-screen text.
 STRICTLY EXCLUDE: no guest looking at Death or at camera; no sharp background faces; no words; no kiss; no scythe or staff; no readable signs; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.
+```
+
+</details>
+
+<a id="fb-dance-clip"></a>
+### Neon street dancer hits every beat
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-dance-clip&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/fb-dance-clip.jpg" width="260" alt="Neon street dancer hits every beat" title="Neon street dancer hits every beat"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-dance-clip&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Full-body shot of a dancer in a silver bomber jacket on a wet neon street at night. She hits every beat: sharp arm waves, quick footwork toward the camera, a full spin, then freezes in a low pose on the final kick and points at the lens. The camera stays low with her feet always in frame. Sound: a punchy hip-hop beat with deep kicks and claps, sneakers squeaking on wet asphalt.
+```
+
+</details>
+
+<a id="fb-music-performance"></a>
+### Singer on an amber-lit stage sings one line
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-music-performance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/fb-music-performance.jpg" width="260" alt="Singer on an amber-lit stage sings one line" title="Singer on an amber-lit stage sings one line"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-music-performance&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A singer at a vintage microphone on a small amber-lit stage sings one line, "Hold on to the night," then smiles as the drummer behind her lands the final accent. The camera glides from her hands on the mic stand up to her face. Sound: her clear voice in sync with her lips, a warm bass line, a dry snare with a little room reverb.
 ```
 
 </details>
@@ -1145,6 +1177,22 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 </details>
 
+<a id="fb-long-take"></a>
+### One-take chase through a Taipei night market to rooftop fireworks
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-long-take&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/fb-long-take.jpg" width="260" alt="One-take chase through a Taipei night market to rooftop fireworks" title="One-take chase through a Taipei night market to rooftop fireworks"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-long-take&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+One continuous tracking shot through a night market in Taipei: the camera follows a girl in a red jacket as she weaves past food stalls, buys a skewer, laughs with the vendor, climbs a short stair to a rooftop and turns to watch fireworks burst over the city. No cuts. Sound: crowd chatter, sizzling grills, her laugh, then the boom of fireworks.
+```
+
+</details>
+
 <a id="gh-nawusijia-watchmaker"></a>
 ### Watch repair stall showdown in an old night market
 
@@ -1327,6 +1375,22 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 </details>
 
+<a id="fb-anime-scene"></a>
+### Hand-drawn anime paper airplane over the rooftops
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-anime-scene&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/fb-anime-scene.jpg" width="260" alt="Hand-drawn anime paper airplane over the rooftops" title="Hand-drawn anime paper airplane over the rooftops"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-anime-scene&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Hand-drawn anime scene. A boy on a rooftop at sunset releases a paper airplane; the camera follows it in one continuous shot as it glides over tiled roofs and power lines, past a startled cat, and lands in the hands of a girl on a balcony who looks up and waves. Sound: wind, distant cicadas, a soft piano note when she catches it.
+```
+
+</details>
+
 <a id="x-2130120520104284583"></a>
 ### Midnight flame
 
@@ -1384,6 +1448,22 @@ Setting: casual bedroom with warm off-white walls, dark curtains, and soft ambie
 Visuals: authentic iPhone front-camera grain, natural bedroom shadows, slight low-light softness, realistic hair physics. No studio lighting, no beauty filter, no plastic skin, no captions or text.
 
 Audio: subtle room tone and light clothing movement.
+```
+
+</details>
+
+<a id="fb-product-ad"></a>
+### Iced green tea bottle spin with a frozen splash
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-product-ad&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/fb-product-ad.jpg" width="260" alt="Iced green tea bottle spin with a frozen splash" title="Iced green tea bottle spin with a frozen splash"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-product-ad&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A glass bottle of iced green tea spins slowly on black glass under a single hard rim light; ice cubes clink inside and beads of condensation run down the label; on the last beat a splash of tea crowns around the base and freezes for a moment in mid-air. Sound: a deep bass hit, ice clinking, the splash.
 ```
 
 </details>
@@ -1671,6 +1751,22 @@ A 30-second photoreal comedy short told in one continuous story, shot like a pre
 19-25 s: Close: the astronaut's washer beeps. He opens the door and pulls out his spare spacesuit: it is completely bright pink. He holds it up. One by one every creature turns to look.
 25-30 s: The vampire beside him looks at the pink suit, then at his own empty hanger, and says deadpan in a deep Transylvanian accent: "Separate your colors." The astronaut slowly turns his gold visor toward the camera; the whole room is reflected in it.
 Real fur, wet cloth, believable physics, handheld in close shots, locked-off in wides. Native sound: rain, washer rumble, dryer hum, door bell jingle, fur shake, the washer beep, the one line of dialogue with exact lip-sync, a beat of silence. No music, no subtitles, no text.
+```
+
+</details>
+
+<a id="fb-dialogue-scene"></a>
+### Two old friends talk in a late-night ramen shop
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-dialogue-scene&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/fb-dialogue-scene.jpg" width="260" alt="Two old friends talk in a late-night ramen shop" title="Two old friends talk in a late-night ramen shop"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-dialogue-scene&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Two old friends in a late-night ramen shop, steam rising between them. The woman sets down her chopsticks and says, "You never told me why you left." The man looks at the counter, then back at her, and answers softly, "Because I was afraid you'd ask me to stay." She smiles sadly. The camera slowly pushes in over the counter. Sound: their two distinct voices, broth simmering, rain on the window.
 ```
 
 </details>

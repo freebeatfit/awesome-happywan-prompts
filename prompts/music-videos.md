@@ -232,3 +232,35 @@ STRICTLY EXCLUDE: no guest looking at Death or at camera; no sharp background fa
 ```
 
 </details>
+
+<a id="fb-dance-clip"></a>
+### Neon street dancer hits every beat
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-dance-clip&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="../previews/fb-dance-clip.jpg" width="260" alt="Neon street dancer hits every beat" title="Neon street dancer hits every beat"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-dance-clip&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Full-body shot of a dancer in a silver bomber jacket on a wet neon street at night. She hits every beat: sharp arm waves, quick footwork toward the camera, a full spin, then freezes in a low pose on the final kick and points at the lens. The camera stays low with her feet always in frame. Sound: a punchy hip-hop beat with deep kicks and claps, sneakers squeaking on wet asphalt.
+```
+
+</details>
+
+<a id="fb-music-performance"></a>
+### Singer on an amber-lit stage sings one line
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-music-performance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="../previews/fb-music-performance.jpg" width="260" alt="Singer on an amber-lit stage sings one line" title="Singer on an amber-lit stage sings one line"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-music-performance&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A singer at a vintage microphone on a small amber-lit stage sings one line, "Hold on to the night," then smiles as the drummer behind her lands the final accent. The camera glides from her hands on the mic stand up to her face. Sound: her clear voice in sync with her lips, a warm bass line, a dry snare with a little room reverb.
+```
+
+</details>

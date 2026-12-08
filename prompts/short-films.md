@@ -319,6 +319,22 @@ Use hard cuts only between shots, no morphing or dissolves. Keep every character
 
 </details>
 
+<a id="fb-long-take"></a>
+### One-take chase through a Taipei night market to rooftop fireworks
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-long-take&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="../previews/fb-long-take.jpg" width="260" alt="One-take chase through a Taipei night market to rooftop fireworks" title="One-take chase through a Taipei night market to rooftop fireworks"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-long-take&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+One continuous tracking shot through a night market in Taipei: the camera follows a girl in a red jacket as she weaves past food stalls, buys a skewer, laughs with the vendor, climbs a short stair to a rooftop and turns to watch fireworks burst over the city. No cuts. Sound: crowd chatter, sizzling grills, her laugh, then the boom of fireworks.
+```
+
+</details>
+
 <a id="gh-nawusijia-watchmaker"></a>
 ### Watch repair stall showdown in an old night market
 

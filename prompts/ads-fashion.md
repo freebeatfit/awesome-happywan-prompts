@@ -31,3 +31,19 @@ Audio: subtle room tone and light clothing movement.
 ```
 
 </details>
+
+<a id="fb-product-ad"></a>
+### Iced green tea bottle spin with a frozen splash
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-product-ad&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="../previews/fb-product-ad.jpg" width="260" alt="Iced green tea bottle spin with a frozen splash" title="Iced green tea bottle spin with a frozen splash"></a>
+
+[@freebeat](https://freebeat.ai/happywan-ai-video-generator) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=fb-product-ad&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A glass bottle of iced green tea spins slowly on black glass under a single hard rim light; ice cubes clink inside and beads of condensation run down the label; on the last beat a splash of tea crowns around the base and freezes for a moment in mid-air. Sound: a deep bass hit, ice clinking, the splash.
+```
+
+</details>
