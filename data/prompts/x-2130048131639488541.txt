@@ -1,0 +1,33 @@
+TITLE: Maternity Cover — 45s police interview comedy
+
+CHARACTER LOCK:
+- EVE: exactly as <<<Image1>>> . Good cop. Warm, patient, quietly amused. Voice from <<<Audio1>>> , soft and reassuring.
+- SEL: exactly as <<<Image2>>> . Bad cop. Intense, deadly serious, never blinks first. Voice from <<<Audio2>>> , New Zealand accent, low and clipped.
+- DARCY: exactly as <<<Image3>>> . The suspect. Genuinely baffled, polite, slightly nervous. Voice from <<<Audio3>>> , upbeat American accent that gets smaller and more confused as it goes.
+Faces, hair, outfits and proportions stay identical in every shot. Only Darcy sits on the far side of the table; Eve and Sel are on the near side.
+
+ENVIRONMENT LOCK:
+Police interview room exactly as <<<Image4>>> . Steel table, single caged lamp overhead, two-way mirror on the left wall, door on the right. Every wide shot matches <<<Image4>>> for layout and lighting. Hard top light, deep shadows, faint haze.
+
+STYLE LOCK:
+Gritty British crime-drama look, 35mm film grain, muted teal shadows, warm tungsten highlights, shallow depth of field. Mostly tight close-ups. Slow, subtle camera push-ins only. All acting is underplayed and naturalistic: comedy comes from deadpan faces, small eye movements and timing, never from big gestures.
+
+TIMELINE:
+[0:00–0:03] WIDE, matches <<<Image4>>> . Darcy sits alone at the table, hands folded. The door buzzes and opens; Eve and Sel walk in. Sel drops a thick case file on the table with a heavy thud. Darcy's eyes follow the file down.
+[0:03–0:07] CLOSE-UP SEL, leaning on her knuckles over the table, lamp light hard on her face. Jaw tight, one eyebrow slowly rising. SEL: "Darcy. Where have you been for the last three weeks?"
+[0:07–0:10] CLOSE-UP DARCY. She blinks twice, eyes flick from Sel to Eve and back, small uncertain half-smile. DARCY: "...At work?"
+[0:10–0:14] CLOSE-UP SEL. She flips the file open without looking down and slides a single printed page across, then taps it twice with one finger. SEL: "Your channel. Zero posts. Twenty-one days."
+[0:14–0:18] CLOSE-UP EVE, sitting down gently. She slides a mug of tea across the table, tilts her head, soft reassuring smile that reaches her eyes. EVE: "Nobody's angry, Darcy. We just want to understand."
+[0:18–0:23] CLOSE-UP DARCY. She wraps both hands around the mug, relieved, small nod, earnest. DARCY: "I was covering someone's maternity leave."
+[0:23–0:26] EXTREME CLOSE-UP SEL. Eyes narrow a fraction. She leans in slowly until her face is half in shadow. SEL: "Whose baby is it?"
+[0:26–0:29] CLOSE-UP DARCY. Frozen mid-sip. Long beat. Her brow creases in total confusion. DARCY: "...Janine's?"
+[0:29–0:33] TWO-SHOT EVE AND SEL from Darcy's side. Eve turns her head towards Sel and speaks quietly out of the side of her mouth, patient. Sel does not break eye contact with Darcy for a second. EVE: "That's not how maternity cover works, Sel."
+[0:33–0:37] CLOSE-UP SEL. She closes the file with one flat slap and stands up straight, still staring. SEL: "Book her."
+[0:37–0:40] CLOSE-UP DARCY, eyes wide, mug halfway to her mouth. DARCY: "For what?!"
+[0:40–0:45] WIDE, matches <<<Image4>>> . Sel walks to the door and speaks without turning round. SEL: "Posting. Nine a.m. tomorrow." The door shuts behind her. Eve stays seated, gives Darcy's hand two small pats, warm smile. EVE: "Welcome back, love." Darcy stares at the closed door and takes one slow sip of tea.
+
+AUDIO:
+Dry interview-room acoustics with a slight reverb. Constant low fluorescent hum and faint electrical buzz from the lamp. Door buzzer and heavy door clunk, the file thud, the page slide, the mug sliding on steel, the file slap. Under the scene, a very low tense crime-drama drone that never gets louder than the dialogue. Dialogue clear and upfront, one speaker at a time, no overlapping lines.
+
+AVOID:
+extra people, uniformed officers, characters swapping seats, faces changing between shots, outfit changes, morphing hands, extra fingers, mug or file appearing and disappearing, exaggerated cartoon expressions, big arm gestures, shouting, fast camera moves, whip pans, handheld shake, bright cheerful lighting, windows, music swelling, subtitles, on-screen text, watermarks, logos, distorted lips, out-of-sync dialogue

@@ -1,0 +1,51 @@
+YELLOW HAVOC — THE LAST ESCAPE
+
+Create an exactly 45-second, 16:9, ultra-photorealistic Hollywood action-thriller video. Target 60 FPS. One continuous cinematic sequence with internal shot transitions.
+
+REFERENCE LOCKS
+
+- = Male protagonist identity.
+- = Tactical antagonist character sheet.
+= Underground garage environment sheet.
+
+PROTAGONIST: Preserve exact face, hairstyle, beard, skin tone and body proportions from  Outfit: white fitted T-shirt, black sheer floral overshirt, black trousers, black boots, round glasses and office ID lanyard. One black pistol. Never change identity or generate a female character.
+
+ANTAGONISTS: Consistent black-uniformed, helmeted, masked tactical operatives matching their reference sheet.
+
+ENVIRONMENT: Maintain the exact garage layout, yellow SUV, cracked windshield, motorcycles, sedans, grey Chery, matte-grey sports coupe, wooden crates, metal racks, hazard-striped pillars, concrete stairs and green EXIT doors from the environment reference.
+
+45-SECOND TIMELINE — EXACTLY 15 SHOTS:
+
+00–03: Yellow SUV drifts around a pillar, knocking aside two operatives and stopping near motorcycles.
+
+03–06: Male protagonist bursts through the SUV door in a horizontal leap, twists mid-air and fires toward the upper balcony.
+
+06–09: Lands, performs a shoulder roll and slides behind wooden crates as bullets splinter the wood.
+
+09–12: Returns fire from cover; an upper-level operative falls over the balcony railing.
+
+12–15: Second gunman attacks; protagonist performs a complete backward mid-air backflip over the crate, landing at the staircase.
+
+15–18: Masked attacker charges downstairs; protagonist fires upward, dropping him, then moves upstairs.
+
+18–21: Another operative lunges from metal racks; protagonist delivers a powerful side kick, collapsing the shelving.
+
+21–24: Spots and shoots another balcony gunman.
+
+24–27: Drops flat and slides completely underneath a parked sedan.
+
+27–30: Emerges into a seated slide, pivots and takes down two approaching operatives near cars and motorcycles.
+
+30–33: Eliminates a flanking attacker, takes cover behind a hazard-striped pillar and visibly reloads his pistol.
+
+33–36: Shoots an operative hiding behind the matte-grey sports coupe.
+
+36–39: Sprints onto the coupe's hood and launches himself toward the concrete staircase landing.
+
+39–42: Lands, shoots the final operative waiting at the top of the stairs and runs past him.
+
+42–45: Pushes open the double doors beneath the green EXIT sign and escapes.
+
+CAMERA & AUDIO: Dynamic tracking, low angles, readable wide shots, motivated close-ups and consistent 180-degree screen direction. Original intense Hollywood orchestral-electronic soundtrack with synchronized engines, tire screeches, footsteps, gunfire, impacts, debris, reload sounds and door movement.
+
+FINAL EXECUTION: Preserve all three reference designs, character identity, wardrobe, props and location continuity. Show every action in chronological order with realistic physics, complete movements and visible consequences. No missing scenes, random characters, identity swapping, teleportation, unnecessary VFX or alternative ending. Exactly 45 seconds, ending with the male protagonist escaping through the EXIT doors.

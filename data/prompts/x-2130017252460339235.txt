@@ -1,0 +1,54 @@
+[STYLE LOCK]
+① Cinematic live-action Western European prestige drama, 35mm film look, 16:9 widescreen framing, naturalistic 24fps film cadence.
+② Grounded high-budget European architectural realism, weathered Tuscan limestone masonry, carved dark walnut doors, warm ochre lime-plaster walls, sheer cream linen cloths, antique framed canvases, tactile suede, linen, silk, and tailored wool garments, natural matte pore-level skin texture.
+③ Warm golden morning sunlight balanced against cool shaded limestone foyers and rich olive-ochre interior tones, subtle Kodak Vision3 250D film grain, organic photographic highlight roll-off.
+④ Single uninterrupted fluid Steadicam continuous camera movement for the entire 45 seconds weaving smoothly from courtyard through doorway and stone pillar into the grand hall, strictly zero hard cuts, zero jump cuts, zero dissolves, authentic physical momentum.
+⑤ Lighting Authority: Match the exact golden early-morning outdoor sunlight, cool shaded travertine foyer transition, and warm sun-drenched arched-window interior lighting of @[图片 3](image_3) throughout the entire 45-second continuous take. Warm low-angle golden morning sun filters across the courtyard linen cloths and onto the shoulders and hair of 朱利安; as the camera glides through the carved dark walnut doorway into the vaulted foyer, natural soft architectural daylight transitions smoothly into deeper warm-cool contrast; once past the limestone pillar into the restoration hall, bright warm golden morning light pours obliquely through the tall open arched French windows, carving crisp warm rim highlights along the auburn bun and oat-camel blazer of 索菲亚 and soft atmospheric depth across the oak table and dust motes. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters and the parchment letter strictly using the villa's authentic morning daylight.
+⑥ Realistic Western adult actor facial bone structures and nuanced restrained micro-expressions, zero plastic smoothing, zero artificial beauty filter.
+⑦ Authentic physical weight on billowing linen fabric, heavy walnut door swing, brass coffee tray balance, foreground passersby parallax, and crisp breaking of a red wax seal.
+⑧ Dialogue delivered in crisp, refined natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting through eyes, brow, and subtle posture shifts.
+[参考图锚定]
+- @[图片 3](image_3)：托斯卡纳石砌庭院、雕花深胡桃木大门、拱顶洞石门厅、粗大石灰岩立柱、阳光书画修复大厅、老橡木修复桌、古典油画与敞开拱形木窗的连贯建筑结构与晨光色温权威参考（仅锁定建筑材质与光色，camera angle defined by the shot text only）。
+- @[图片 1](image_1)：欧美男古画修复师朱利安（36岁）的面部身份、深棕微卷短发、浅淡短胡茬、琥珀褐眼眸、米白亚麻挽袖衬衫、焦糖棕麂皮马甲、深卡其西裤、左腕皮带表与深棕牛津靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按托斯卡纳庄园晨光环境重新受光，camera angle defined by the shot text only）。
+- @[图片 2](image_2)：欧美女拍卖总监索菲亚（39岁）的面部身份、栗红棕微卷低盘发、耳际细碎发丝、翠绿眼眸、酒红真丝立领衬衣、暖燕麦驼色细格纹西装外套、高腰深咖西裤与深棕皮靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按托斯卡纳庄园晨光环境重新受光，camera angle defined by the shot text only）。
+- @[图片 4](image_4)：带醒目深朱红圆型火漆印章的米黄羊皮纸折叠密信与复古拉丝黄铜长柄放大镜的外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按实景环境受光，camera angle defined by the shot text only）。
+[GEO场景地板锁]
+- 整条 45 秒视频严格发生在同一座由东向西连贯相通的托斯卡纳复古石砌庄园内：东侧室外为晾挂着奶白亚麻长布与橄榄树的青石板庭院，向西经两级石阶与一扇厚重的雕花深胡桃木大门进入拱顶洞石门厅，门厅西侧经一根粗粝石灰岩大石柱拱门直通宽阔高挑的阳光修复大厅（中央摆放长条老橡木桌与大幅未装框油画），大厅最西侧是一排敞开的高大拱形木窗与随晨风轻拂的米白半透明窗纱，窗外可见柏树碎石车道。
+[空间与站位声明]
+- 动线与镜头接力关系：0.0s–13.8s 摄影机跟随朱利安由东侧庭院步入拱顶门厅；13.8s–18.5s 摄影机丝滑接力改跟身穿深藏青马甲、手端黄铜咖啡壶与白瓷杯托盘的年长欧美男管家穿行门厅并紧贴石灰岩大石柱横扫进入阳光修复大厅；18.5s–27.5s 摄影机揭示大厅橡木桌旁的索菲亚并随她绕桌迎向石拱门；27.5s–45.0s 索菲亚与自拱门赶来的朱利安汇聚并行至敞开拱形木窗旁，汇聚后索菲亚恒定位于画左、朱利安恒定位于画右。
+- 前景实体遮挡与穿行人物清单：0.0s–1.8s 庭院前景飘动的奶白亚麻布遮挡滑出；5.0s–5.8s 1 名穿浅卡其工装、怀抱翠绿橄榄枝的园丁自右向左近距横穿前景；9.0s–10.6s 厚重深胡桃木门框暗壁掠过左半屏；16.8s–17.6s 粗粝石灰岩大石柱近距横扫全屏完成门厅至大厅无缝过渡；21.5s–23.2s 2 名穿深灰帆布围裙的工作人员抬着包布木框油画自左向右横穿前景；38.0s–45.0s 窗边半透明米白窗纱轻拂画左前景。
+- 核心道具连续轨迹：0.0s–30.0s 朱红火漆羊皮密信稳握于朱利安左手（29.5s 换右手递出），30.0s–33.4s 移交索菲亚左手，33.4s–36.5s 索菲亚右手拇指掰开朱红火漆展开阅读，41.5s–45.0s 索菲亚双手平稳折叠信笺；黄铜长柄放大镜 18.5s–23.2s 握于索菲亚右手检画，23.2s 轻放于老橡木桌桌面。
+CLIP — 托斯卡纳庄园·晨光穿房接力（45秒·原生一镜到底·全程零硬切）
+单镜连续拍摄总指令：本片为完整一条 45.0 秒原生一镜到底电影长镜头（ONE single continuous uninterrupted 45-second Steadicam multi-room tracking shot, zero hard cuts, zero shot edits, zero dissolves）。固定 35mm 电影镜头、T2.8 浅景深，摄影机借庭院飘动白麻布、前景横穿路人、深胡桃木门框、石灰岩大石柱与窗纱多层次实景遮挡，从室外庭院丝滑穿门穿柱接力换人直至室内窗边双人近景，无缝串联以下五个连续演进阶段：
+【连续阶段一｜0.0s–9.0s｜白麻布飘拂遮挡滑出 → 侧跟朱利安＋园丁横穿前景｜35mm电影定焦，T2.8，物距3.8m→2.4m】
+前景：0.0s 起幅画面被两幅垂挂在庭院晾绳上、随晨风柔缓鼓荡的奶白色亚麻长布虚焦遮挡大半，前 1.8 秒摄影机从飘动白麻布的缝隙间向左下方丝滑滑出；5.0s–5.8s 一名身穿浅卡其工装、怀抱大束翠绿橄榄枝的园丁自画右向左近距离横穿前景，枝叶与肩背虚焦掠过镜头 0.7 秒随即清空。
+焦点：朱利安（左手稳握带朱红火漆印的米黄羊皮纸密信）步伐利落沿青石板庭院斜走向古宅入口，微卷深棕发丝随晨风微动，神色沉静凝练，前 9 秒全程保持安静行进；6.0s 园丁身影掠过后，摄影机顺势加速贴至朱利安右后侧跟上石阶，朱利安右手推开厚重的雕花深胡桃木大门迈步入内。
+背景：复古托斯卡纳浅黄石墙、苍翠橄榄树冠与敞开的深木大门门洞沿纵深自然展开，庭院远角零星摆放陶土花盆。
+【连续阶段二｜9.0s–18.5s｜厚木门框遮挡穿门 → 拱顶门厅接力换跟端盘管家＋石柱横扫全屏｜35mm电影定焦，T2.8，物距2.4m→1.9m→1.4m】
+前景：9.0s–10.6s 摄影机紧随朱利安跨入门槛，厚重的深胡桃木门框侧壁近距离虚焦抹过画幅左半屏；16.8s–17.6s 摄影机紧贴一根粗粝厚重的石灰岩大厅立柱近距横扫，石柱肌理瞬间实景覆满全屏约 0.6 秒后再自画左顺滑移开。
+焦点：10.6s 朱利安在拱顶洞石门厅长案旁收步半秒，侧头向右侧一名身穿深藏青马甲、双手稳端黄铜咖啡壶与白瓷杯托盘的年长欧美男管家压低嗓音用英文急促交代："Tell Sophia the Geneva buyer moved the inspection up an hour." 13.8s 管家颔首转身快步走向左侧石拱门，摄影机丝滑放弃停在门厅整信的朱利安，改为贴身横移跟拍管家的侧背，连贯带过石柱全屏遮挡直入西侧书画大厅。
+背景：拱顶石门厅的古老挂毯、深色木质边柜与通往书画大厅的宽阔石拱门随流畅横移依次掠过，空气带着柔和景深层次。
+【连续阶段三｜18.5s–27.5s｜石柱滑开揭示阳光画室索菲亚 → 搬画工人抬画框横穿前景｜35mm电影定焦，T2.8，物距3.4m→2.5m】
+前景：18.5s 石灰岩立柱彻底退出画左；21.5s–23.2s 两名身穿深灰帆布围裙的庄园工作人员稳步抬着一幅宽大包布木框油画，自镜头最前景由左向右缓缓横穿经过，虚焦画框竖边与肩背横扫前景 1.4 秒后彻底移出画右。
+焦点：高挑宽阔的修复大厅豁然敞开，索菲亚正立于中央老橡木修复桌旁，右手持黄铜长柄放大镜俯身细检铺在桌面上的复古风景油画；管家快步走近桌右轻放白瓷咖啡杯并凑近低语一句后安静退入后景。23.2s 搬画工人掠过画右的瞬间，索菲亚稳稳把黄铜放大镜轻放在橡木桌面，抬眸微凝，利落绕过橡木桌角朝石拱门快步迎去，同时沉稳冷静用英文开口说："An hour early means he already doubts the provenance."
+背景：高大敞开的拱形落地木窗外浮现翠绿柏树庭院，长桌边缘整齐散落画笔木盒与颜料罐，温润赭黄灰泥墙面与拱顶线条构筑开阔空间。
+【连续阶段四｜27.5s–36.5s｜弧线绕桌双人汇聚 → 侧45度中景递交朱红火漆密信并掰印读信｜35mm电影定焦，T2.8，物距2.5m→1.8m】
+前景：画面右下角掠过老橡木长桌边缘与一只虚焦青铜画架棱角，建立清晰中近层纵深。
+焦点：摄影机顺着索菲亚绕桌的动势流畅画弧前滑，带出恰于此刻大步跨过石拱门迎面赶入的朱利安；两人于大厅中轴线自然汇聚停步（索菲亚稳居画左、朱利安稳居画右），摄影机顺势切至侧 45° 双人中景并平滑拉近。30.0s 朱利安迈近半步，右手把带朱红火漆印的米黄羊皮纸密信平稳递到索菲亚身前，压低嗓音用英文说："Worse. He sent his own notary ahead—and this arrived ten minutes ago." 说话间索菲亚嘴唇自然闭合，目光瞬间锁住朱红火漆；33.4s 索菲亚左手稳接密信，右手拇指干脆利落掰开朱红火漆展开厚实信纸快速扫过两行字，眉骨极轻微一沉，眼底锋芒骤起，全程保持 3.1 秒无台词专注读信。
+背景：大厅深处石拱门与后方门厅纵深清晰可见，远处一名穿深灰围裙的工作人员在壁橱旁静静整理画卷。
+【连续阶段五｜36.5s–45.0s｜转向敞开拱窗压缩双人中近景 → 窗纱拂过前景＋3.5秒静默收束｜35mm电影定焦，T2.8，物距1.8m→1.35m】
+前景：画幅最左侧一缕被微风轻轻托起的半透明米白窗纱缓缓拂过前景边缘，与开场庭院飘动白麻布形成柔和呼应。
+焦点：36.5s 索菲亚握着展开的羊皮信笺转身迈出两步停在敞开的高大拱形木窗旁，朱利安紧跟半步立于她右后肩侧，摄影机顺滑前推压缩至极具张力的双人窗边中近景。38.4s 索菲亚目光越过木窗框投向窗外远处柏树车道，唇角勾出一丝极冷静锋利的浅弧，字字沉稳清晰用英文落定："Good. Let him inspect the decoy first. Open the south vault." 41.5s 台词落定后进入整整 3.5 秒彻底无台词纯画面呼吸：索菲亚嘴唇自然闭合，双手平稳把羊皮信笺对折收拢；朱利安喉结轻滚一下，眼底掠过会意锋芒，侧身望向大厅深处另一扇厚重橡木门，前景米白窗纱随晨风轻柔摆动，单镜稳定保持至 45.0s 自然结束。
+背景：敞开的拱形木窗外托斯卡纳清晨阳光下的柏树碎石车道舒展至远山丘陵，虚化柔和通透。
+[BGM & 声音设计]
+- 现场环境音与动作拟音（全片主体，极富空间流动感）：0.0s–9.0s 室外清新鸟鸣、亚麻长布随晨风轻拍的柔和布声、青石板清晰皮靴脚步声、厚重胡桃木大门开启时的低沉木轴轻响；9.0s–18.5s 迈入室内后环境声瞬间收拢为古石厅特有的温润混响、黄铜咖啡壶与白瓷杯轻轻相碰的一声清脆叮响、远处隐约传来的一两声古典大提琴试音弦声；23.2s 黄铜放大镜轻放橡木桌的一声脆响；33.8s 掰开朱红火漆的一声干脆轻裂声与展开厚羊皮纸的清晰摩挲声；42.0s–45.0s 窗外远处传来老式轿车轮胎碾过碎石车道的细碎沙沙声与清晨鸟鸣。
+- 英文对白精准时间轴（自然精致欧美成年男女声线，口型精准同步）：
+  - `0.0s–10.6s`：无台词，全靠庭院晨风、穿布、园丁穿行与推门入宅建立沉浸呼吸；
+  - `10.6s–13.6s` 朱利安（低沉急促欧美男声）："Tell Sophia the Geneva buyer moved the inspection up an hour."
+  - `23.4s–26.8s` 索菲亚（冷静清冽欧美成熟女声）："An hour early means he already doubts the provenance."
+  - `30.2s–33.4s` 朱利安（压低凝重欧美男声）："Worse. He sent his own notary ahead—and this arrived ten minutes ago."
+  - `38.4s–41.5s` 索菲亚（从容锋利欧美成熟女声）："Good. Let him inspect the decoy first. Open the south vault."
+  - `41.5s–45.0s`：彻底无台词，仅留折纸声、窗纱微风声、远处碎石车道车声与清晨鸟鸣余韵。
+- 极克制配乐：0.0s–18.5s 仅在室内背景隐约垫入极轻、仿若画室留声机流出的单支大提琴慢板轻拨；34.0s 索菲亚掰开火漆读信起，极低音量加入一缕克制的欧洲弦乐悬念和声托住张力，45.0s 随窗外鸟鸣自然淡出，绝不压过环境拟音与对白。
+[NEGATIVE]
+hard cuts, jump cuts, shot edits, scene transitions, split screen, camera cutting to another angle, characters looking directly at the camera, lens stare, neutral grey studio background, white panel dividing lines, flat studio lighting, extra white fill light on faces, plastic airbrushed skin, dark horror lighting, eerie shadows, spooky fog, Regency period bonnets or 18th century ballgowns, copyrighted movie character likeness, floating or disappearing wax-sealed letter, mutated hands or extra fingers when breaking wax seal, sudden teleporting passersby, pressed lips, lip biting, exaggerated theatrical gestures, shaky handheld jitter, subtitles, text overlays, watermarks.

@@ -1,0 +1,7 @@
+A single 45-second one-take 16:9 2D hand-drawn animation, no cuts. A character relay: ten crayon / colored-pencil / marker characters take turns running and leaping through the same space, each transforming into the next in mid-motion.
+image 1-10 = one character each (photos of paper drawings; use only the drawn character, ignore the table and paper edges).
+Keep the hand-drawn line and paper texture: wobbly lines, crayon grain, uneven coloring. Every character keeps exactly the shape, colors and line weight of its reference. No 3D, no redrawing in another style.
+Transformations happen during fast movement; the drawing bends and re-draws itself. No flash, no smoke, no cut.
+[0-40s] about 4 seconds per character, image 1 to image 10 in order; moving right until 22s, one skid-turn, then moving left.
+[40-45s] camera pulls back: all ten side by side in one frame, each doing a small bounce or wave.
+Sound effects only, no music, no dialogue, no text.

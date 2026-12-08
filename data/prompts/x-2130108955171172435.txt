@@ -1,0 +1,440 @@
+STYLE
+Create an exceptionally photorealistic European luxury fashion commercial photographed with an ARRI Alexa 35 aesthetic, premium cinema lenses, natural optical imperfections, delicate film grain, creamy highlight roll-off, sophisticated editorial compositions and authentic physical movement.
+
+The visual world resembles a high-budget French luxury fashion campaign set during an exclusive summer garden reception at a historic European countryside château.
+
+Warm ivory, champagne cream, rich chocolate brown, botanical green, polished gold and soft summer blue dominate the color palette.
+
+Every frame should feel intentionally art-directed, expensive, elegant and effortlessly natural.
+
+NO ON-SCREEN TEXT
+
+No dialogue, narration, subtitles, captions, typography, brand logos, watermarks or end cards.
+
+CRITICAL CONTINUITY
+
+The woman, gentleman, handbag, apple, garden architecture, wardrobe, accessories, sunlight direction and geographical relationships remain identical throughout all 45 seconds.
+
+The dark chocolate-brown handbag is the hero product.
+
+The visual narrative builds anticipation through an archery-inspired fashion tableau, a fast cinematic journey through the garden and an unexpected luxury handbag reveal.
+
+Keep the archery imagery theatrical and symbolic. Use an editorial match cut to connect the garden sequence with the handbag display. No projectile approaches or strikes a person.
+
+CHARACTER AND PRODUCT ASSETS
+
+THE WOMAN
+
+A sophisticated 27-year-old European woman with luminous natural skin, expressive blue eyes, refined cheekbones, softly defined lips and dark blonde hair gathered into a perfectly controlled low bun.
+
+She wears a fitted ivory tailored couture dress with sculptural seams, a defined waist and elegant feminine silhouette.
+
+An oversized circular natural straw hat creates a dramatic architectural silhouette around her face.
+
+Large geometric polished gold statement earrings, minimal makeup, natural eyelashes and understated confidence.
+
+Her expression is composed, intelligent, slightly mischievous and effortlessly aristocratic.
+
+A traditional wooden recurve bow appears as a fashion prop in her portrait.
+
+THE GENTLEMAN
+
+A handsome 34-year-old European gentleman with dark brown neatly combed hair, defined jawline, clean-shaven face and thin vintage optical glasses.
+
+He wears a perfectly fitted dark chocolate-brown double-breasted pinstripe suit, crisp white shirt, understated silk tie, white pocket square and polished brown leather shoes.
+
+He holds one partially eaten pale green apple in his right hand.
+
+His personality is quietly sophisticated, slightly distracted and naturally humorous.
+
+THE HERO HANDBAG
+
+A small structured dark chocolate-brown luxury leather top-handle handbag.
+
+Sculptural trapezoidal silhouette.
+Fine-grain calfskin leather.
+Rich polished chocolate finish.
+Precisely aligned tonal stitching.
+Rounded architectural corners.
+Short structured leather handle.
+Subtle polished gold hardware.
+Elegant minimal construction.
+
+Maintain exactly the same handbag dimensions, material, color, stitching, handle curvature and hardware throughout every appearance.
+
+ENVIRONMENT AND GEOMETRY
+
+A grand historic European countryside château constructed from warm pale limestone.
+
+Beautiful symmetrical French formal gardens, meticulously maintained emerald lawns, tall rectangular hedges, white roses, gravel pathways, classical stone sculptures and elegant French doors.
+
+The woman occupies the open garden lawn.
+
+Two symmetrical tall hedges form a narrow central corridor connecting the lawn to the reception terrace.
+
+Beyond the hedge corridor is an elegant garden party with wrought-iron furniture, white linen tablecloths, champagne glasses and large cream parasols.
+
+The gentleman stands beside the château's French doors.
+
+A discreet horizontal wooden handbag display rail is positioned against the cream limestone wall beside him, visually echoing the archery motif.
+
+Preserve this spatial arrangement throughout.
+
+FIRST FRAME
+
+An oversized circular straw hat fills the upper foreground, its woven texture illuminated by warm afternoon sunlight.
+
+Beyond the brim, the symmetrical château gardens extend toward the distant mansion.
+
+A gentle summer breeze moves the surrounding foliage.
+
+The camera begins an elegant reveal of the woman.
+
+CINEMATOGRAPHY
+
+ARRI Alexa 35 cinematic image characteristics.
+35mm environmental compositions.
+50mm natural perspective portraits.
+85mm intimate facial close-ups.
+100mm macro product photography.
+
+Controlled shallow depth of field.
+Natural lens breathing.
+Smooth stabilized tracking.
+Precise editorial match cuts.
+Realistic directional motion blur.
+Subtle foreground occlusion.
+Deliberate focus transitions.
+
+Maintain elegant camera movement with a clear beginning and ending to every shot.
+
+LIGHTING AND ATMOSPHERE
+
+Warm late-afternoon European summer sunlight arriving consistently from camera-left.
+
+Soft reflected limestone illumination on faces.
+
+Delicate moving shadows from leaves and straw-hat weaving.
+
+Natural skin pores, individual hair strands, authentic fabric folds and subtle highlights across polished leather.
+
+A gentle breeze moves leaves, parasol edges and loose fabric.
+
+No excessive bloom, artificial HDR, exaggerated saturation or plastic skin.
+
+ACTION TIMING
+
+SHOT 01 — 00:00–00:04
+THE ESTATE
+
+35mm cinematic establishing shot.
+
+Begin behind the oversized straw hat and slowly glide sideways, revealing the woman standing alone within the perfectly manicured formal garden.
+
+The distant château appears between symmetrical hedges.
+
+White roses move gently in the foreground.
+
+Sunlight travels across the woven texture of her hat as she turns slightly.
+
+The composition establishes wealth, symmetry and quiet anticipation.
+
+Audio: distant birds, soft wind, rustling leaves and faint garden-party ambience.
+
+SHOT 02 — 00:04–00:08
+THE WOMAN
+
+50mm medium portrait.
+
+The camera performs a restrained forward dolly toward the woman.
+
+She stands confidently with the curved wooden fashion prop beside her.
+
+Her ivory dress catches the sunlight.
+
+A geometric gold earring glints momentarily beneath the straw hat.
+
+She raises her chin slightly and looks toward the distant terrace.
+
+Her expression remains completely composed.
+
+Audio: subtle fabric movement, delicate jewelry movement and the first quiet notes of playful pizzicato strings.
+
+SHOT 03 — 00:08–00:12
+THE APPLE
+
+85mm intimate portrait beside the château terrace.
+
+Introduce the gentleman standing comfortably beside the French doors.
+
+He takes a small bite from a pale green apple.
+
+A gentle crunch breaks the peaceful garden atmosphere.
+
+He casually observes the reception while chewing, completely absorbed in his surroundings.
+
+Behind him, elegant guests converse silently beneath cream parasols.
+
+His glasses catch a soft reflection of the garden.
+
+End on the curved silhouette of the bitten green apple.
+
+SHOT 04 — 00:12–00:16
+THE ANTICIPATION
+
+85mm extreme facial close-up.
+
+Return to the woman beneath her oversized straw hat.
+
+The shadow of the woven brim creates delicate patterns across her forehead.
+
+Her blue eyes become sharply focused.
+
+A curved wooden silhouette occupies the extreme foreground, softly out of focus.
+
+She becomes perfectly still.
+
+One corner of her lips lifts almost imperceptibly.
+
+The surrounding garden ambience gradually recedes.
+
+A single crisp musical accent initiates the next sequence.
+
+SHOT 05 — 00:16–00:21
+THE GARDEN RUSH
+
+35mm exhilarating low-angle forward tracking shot.
+
+The camera suddenly accelerates across the sunlit emerald lawn.
+
+Individual grass blades streak beneath the frame with natural motion blur.
+
+The horizon remains stable while the symmetrical hedge corridor expands rapidly in the distance.
+
+The camera enters between two perfectly trimmed walls of greenery.
+
+Leaves rush past both sides, producing powerful depth and speed.
+
+Brief flashes of sunlight pass through the foliage.
+
+Maintain uninterrupted forward movement and realistic cinematic perspective.
+
+Audio: elegant rushing air, rapidly passing foliage and accelerating orchestral percussion.
+
+SHOT 06 — 00:21–00:25
+THE GARDEN PARTY
+
+35mm continuous forward-moving camera.
+
+Emerge naturally from the hedge corridor into the sophisticated outdoor reception.
+
+The camera glides through an open passage between elegantly arranged garden tables.
+
+A distinguished silver-haired gentleman raises a champagne flute in the foreground.
+
+Sunlight refracts through the champagne, creating a fleeting golden optical flare.
+
+The camera passes the edge of a cream parasol.
+
+The dark-haired gentleman becomes visible beside the French doors, holding his bitten green apple.
+
+The moving edge of the cream parasol completely fills the frame for a seamless natural transition.
+
+Audio: champagne glass clink, distant laughter, moving linen and a sudden reduction in music.
+
+SHOT 07 — 00:25–00:30
+THE UNEXPECTED DELIVERY
+
+50mm elegant profile product composition.
+
+Transition from the cream parasol directly into a matching cream limestone background.
+
+Reveal the dark chocolate-brown handbag hanging by its structured handle from a slender horizontal wooden display rail.
+
+The handbag moves through one small, graceful pendulum swing.
+
+Its weight feels substantial and physically grounded.
+
+The leather handle remains securely supported.
+
+The movement gradually diminishes until the handbag becomes almost completely still.
+
+A warm highlight travels across its curved leather surface.
+
+The background remains clean and softly defocused.
+
+Allow the audience sufficient time to understand the unexpected reveal.
+
+Audio: a soft wooden tap, subtle leather movement and one delicate metallic hardware sound.
+
+SHOT 08 — 00:30–00:34
+THE CRAFTSMANSHIP
+
+100mm cinematic macro product photography.
+
+Begin with an extreme close-up of the precisely stitched chocolate-brown leather.
+
+The camera travels slowly along the curved edge of the handbag.
+
+Rack focus toward the polished gold hardware.
+
+A soft rectangular reflection of the château's French windows moves naturally across the glossy surface.
+
+Continue upward toward the structured handle.
+
+Every material displays authentic texture, subtle imperfections and genuine craftsmanship.
+
+Finish with the complete handbag sharply resolved against the warm limestone.
+
+Audio: restrained strings and delicate leather creaking.
+
+SHOT 09 — 00:34–00:38
+THE CONFUSION
+
+85mm cinematic reaction close-up.
+
+The gentleman pauses midway through bringing the apple toward his mouth.
+
+His eyes move downward.
+
+He lowers the apple slightly and studies the existing bite mark.
+
+His eyebrows draw together almost imperceptibly.
+
+He slowly turns toward the handbag beside him.
+
+His expression evolves from mild confusion into quiet disbelief.
+
+His performance remains restrained, sophisticated and naturally funny.
+
+Avoid exaggerated facial expressions.
+
+Audio: a brief musical pause, distant birds and soft suit fabric movement.
+
+SHOT 10 — 00:38–00:41
+THE ANSWER
+
+85mm intimate portrait of the woman in the original garden position.
+
+She stands beneath the same oversized straw hat.
+
+Her shoulders relax.
+
+The wooden fashion prop rests quietly at her side.
+
+She maintains eye contact toward the terrace.
+
+A subtle, knowing smile appears.
+
+One gold earring moves gently in the breeze.
+
+The camera pushes forward almost imperceptibly.
+
+Audio: a playful pizzicato musical response.
+
+SHOT 11 — 00:41–00:45
+THE SIGNATURE FRAME
+
+50mm medium-wide luxury campaign composition.
+
+Return to the gentleman beside the château's French doors.
+
+The dark chocolate-brown handbag occupies the dominant foreground position on the right third of the frame.
+
+The gentleman stands slightly behind it on the left, still holding his partially eaten green apple.
+
+He looks at the handbag, then across the garden toward the woman.
+
+A small amused smile finally appears.
+
+Perform a slow, precise focus pull from his expression toward the handbag.
+
+The gentleman dissolves into soft natural background blur.
+
+The handbag becomes perfectly sharp.
+
+Warm sunlight defines its sculptural silhouette, polished hardware and fine leather grain.
+
+Hold the final product composition completely steady for the last two seconds.
+
+End on the handbag with a refined orchestral resolution.
+
+No text. No logo. No fade before the final frame.
+
+PHYSICS AND MATERIAL BEHAVIOR
+
+All movement respects gravity, inertia and natural weight.
+
+The handbag retains a rigid structured body while its handle responds subtly to weight.
+
+Leather highlights move according to the relationship between camera, sunlight and surface curvature.
+
+The apple maintains exactly the same shape and bite mark after the initial bite.
+
+Guests move independently and naturally.
+
+Fabric responds subtly to breathing, posture and wind.
+
+The wooden display remains stationary and physically supports the handbag.
+
+PERFORMANCE DIRECTION
+
+The woman communicates confidence through stillness, eye movement and an almost invisible smile.
+
+The gentleman communicates humor through delayed recognition, a slight eyebrow movement and a restrained double take.
+
+Background guests remain absorbed in their own conversations.
+
+No one acknowledges the camera.
+
+AUDIO DESIGN
+
+Original sophisticated chamber-orchestra score featuring playful pizzicato strings, restrained woodwinds and delicate percussion.
+
+00:00–00:12 — Peaceful, elegant summer atmosphere.
+00:12–00:16 — Descending musical intensity and anticipation.
+00:16–00:25 — Accelerating rhythmic movement.
+00:25–00:34 — Refined product reveal with minimal instrumentation.
+00:34–00:41 — Playful musical pauses supporting facial reactions.
+00:41–00:45 — Elegant orchestral resolution.
+
+Layer natural birdsong, distant garden ambience, champagne glass clinks, apple crunch, rushing leaves, soft garment movement and subtle leather sounds.
+
+No spoken words.
+No narration.
+No lyrical vocals.
+
+NEGATIVE CONSTRAINTS AND CONTINUITY LOCKS
+
+No facial identity changes.
+No changing hairstyles.
+No wardrobe changes.
+No inconsistent hat dimensions.
+No duplicated accessories.
+No changing apple color or bite marks.
+No handbag redesign.
+No changing handbag proportions.
+No floating handbag.
+No disconnected handle.
+No morphing objects.
+No object teleportation.
+No deformed hands or fingers.
+No unnatural eye movements.
+No exaggerated comedy.
+No injuries or bodily contact.
+No projectile approaching any guest.
+No inconsistent garden geography.
+No reversed sunlight direction.
+No unnecessary camera shake.
+No random speed ramps.
+No artificial transitions.
+No distorted architecture.
+No plastic skin.
+No excessive beauty filters.
+No cartoon appearance.
+No visible CGI aesthetic.
+No subtitles, typography, logos or watermarks.
+
+FINAL OUTPUT
+
+Exactly 45 seconds of polished, photorealistic luxury fashion advertising with sophisticated visual humor, consistent character identity, premium product photography and an unforgettable final handbag composition.

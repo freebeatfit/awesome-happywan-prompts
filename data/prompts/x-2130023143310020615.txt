@@ -1,0 +1,53 @@
+[STYLE LOCK]
+① Cinematic live-action European luxury jazz-lounge thriller, 35mm anamorphic Hollywood film look, 16:9 widescreen framing, naturalistic 24fps film cadence.
+② Grounded ultra-high-budget Art-Deco architectural realism, fluted brushed-brass columns, ornate geometric railings, tiered crystal chandeliers, dark walnut and polished emerald-green marble surfaces, rich silk, velvet, and tuxedo fabrics, natural matte pore-level skin texture.
+③ Rich nocturnal warm-gold tungsten and deep emerald-teal nocturnal color palette, subtle Kodak Vision3 500T film grain, lush filmic contrast with clean highlights.
+④ Single uninterrupted fluid crane-to-Steadicam continuous camera movement for the entire 45 seconds gliding along the upper mezzanine, plunging vertically past railings and chandelier down into the crowded hall, weaving past guests and waiters, and surging through a parting crowd gap to the bar, strictly zero hard cuts, zero jump cuts, zero dissolves.
+⑤ Lighting Authority: Match the exact nocturnal Art-Deco illumination, color temperature, and warm-cool atmosphere of @场景_欧陆鎏金双层爵士酒廊_空镜.jpg throughout the entire 45-second continuous take. Warm golden practical light from the mezzanine sconces and central tiered crystal chandelier sculpts the platinum-blonde hair and flowing ivory-white silk gown of 维多利亚 against the dark-suited escort on the upper balcony; as the camera plunges downward into the bustling main lounge, rich warm chandelier spill blends with cool deep emerald-teal shadows across tuxedoed guests; at the rear curved cocktail bar, warm amber backlight from the illuminated liquor shelves creates a crisp golden rim highlight along the wavy dark brown hair, jawline, and deep caramel velvet shoulders of 丹尼尔. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters and the bar props strictly using the jazz lounge's practical nocturnal lighting.
+⑥ Realistic Western adult actor facial bone structures and sharp restrained micro-expressions, zero plastic smoothing, zero artificial beauty filter.
+⑦ Authentic physical gravity on crane descent, flowing silk cape motion, bustling gala passersby parallax, smooth whiskey glass set-down, and crisp card slide across polished marble.
+⑧ Dialogue delivered in poised, grounded natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting solely through eyes, brow, and composed posture.
+[参考图锚定]
+- @[图片 1](image_1) ：欧陆复古 Art-Deco 双层挑高爵士酒廊的二楼拉丝铜柱回廊、雕花铜栏杆、多层水晶吊灯、一楼下沉爵士舞台与远端翡翠大理石背光吧台的建筑结构与夜间冷暖光色权威参考（仅锁定建筑空间与光色，camera angle defined by the shot text only）。
+- @[图片 3](image_3)：欧美铂金金发女掌舵人维多利亚（38岁）的面部身份、复古侧分波浪铂金低盘发、灰蓝眼眸、象牙白垂坠真丝长礼服与同色长披肩、左腕祖母绿宽镯与象牙白高跟鞋外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。
+- @[图片 2](image_2)：欧美男对家丹尼尔（41岁）的面部身份、微卷深棕背头、克制短胡茬、灰绿眼眸、深焦糖棕丝绒单排扣晚礼西装、敞领黑色真丝衬衫、炭黑西裤与左腕精钢表外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。
+- @[图片 4](image_4)：吧台桌面哑光黑金属镶暗红烫金徽章贵宾黑卡与厚底棱面水晶威士忌低球杯（内含单块方冰与琥珀酒液）的外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按酒廊实景环境受光，camera angle defined by the shot text only）。
+[GEO场景地板锁]
+- 整条 45 秒视频严格发生在同一座双层挑高的欧陆复古 Art-Deco 鎏金爵士酒廊内：上方北侧为带拉丝黄铜圆柱与几何雕花铜栏杆的二楼环绕回廊（尽头通向私人包厢拱门），中央挑空处垂挂多层暖金水晶大吊灯，下方一楼宽阔大厅中央设有低矮圆形爵士乐队演奏台（三名黑西装乐手演奏萨克斯、低音提琴与鼓刷），周围满布穿深黑晚礼服与深绿丝绒长裙的交谈宾客，大厅南端是一张长条弧形翡翠大理石吧台，吧台后方是高耸的玻璃酒架。
+[空间与站位声明]
+- 立体双层动线与接力关系：0.0s–9.5s 维多利亚居中（象牙白长礼服在深色人群中醒目凸显），前方由一名穿黑领结燕尾服的酒廊领班经理引导、后方紧随两名穿笔挺黑西装的随行，沿二楼回廊自左向右优雅前行；9.5s–18.5s 维多利亚一行拐入二楼右上角包厢门，摄影机脱离二楼沿垂直弧线越过铜栏杆、斜擦水晶吊灯俯冲降落至一楼人眼高度；18.5s–27.5s 领班经理自弧形楼梯疾步走下穿过一楼热闹人群向右赶向吧台方向，摄影机横移跟拍经理穿梭宾客；27.5s–45.0s 领班离画后，前景宾客向两侧微让出一条笔直缝隙，摄影机笔直高速前推直抵弧形翡翠大理石吧台右侧，锁定斜坐于高脚凳、面朝大厅一侧的丹尼尔。
+- 六重前景实体遮挡与穿行人物清单：0.0s–1.4s 二楼近距拉丝黄铜圆柱遮挡滑出；3.0s–9.0s 连续三根拉丝黄铜竖柱与雕花铜栏杆在前景有节奏横掠；11.5s–14.0s 多层水晶吊灯璀璨边缘自前景斜擦掠过；20.5s–21.4s 1 名高举银托盘满载香槟杯的黑马甲侍者自右向左近距横穿前景；24.0s–25.2s 1 对举杯谈笑的晚礼服男女自左向右近距擦过前景；27.8s–29.5s 前景两名宾客向左右各退半步让出中央通道；42.5s–44.5s 1 名侍者肩背极轻划过画右边缘。
+- 核心道具连续轨迹：32.0s–38.2s 丹尼尔坐于吧台前，左手轻转厚底水晶威士忌低球杯后平稳放回翡翠大理石台面，右手食指与中指按住身旁的暗红烫金贵宾黑卡，于 38.5s 顺着光滑大理石台面向左前方轻推两寸滑向酒保方向，停稳在吧台显眼处直至 45.0s。
+CLIP — 鎏金爵士夜·双层回廊俯冲（45秒·原生一镜到底·全程零硬切）
+单镜连续拍摄总指令：本片为完整一条 45.0 秒原生一镜到底三维电影长镜头（ONE single continuous uninterrupted 45-second crane-to-Steadicam multi-tier tracking shot, zero hard cuts, zero shot edits, zero dissolves）。固定 35mm 变形宽银幕镜头、T2.8 电影浅景深，摄影机由二楼铜柱遮挡侧跟起手，垂直俯冲越过雕花栏杆与水晶吊灯直降一楼，穿行香槟侍者与礼服宾客接力跟拍，最后借人群分开缝隙高速前推精准刹停锁死吧台男主，无缝串联以下五个连续演进阶段：
+【连续阶段一｜0.0s–9.5s｜二楼拉丝铜柱遮挡滑出 → 侧跟象牙白礼服维多利亚穿柱廊｜35mm变形宽银幕，T2.8，物距2.2m→2.8m】
+前景：0.0s 起幅画面左半侧被一根紧贴镜头的拉丝黄铜竖柱虚焦遮挡，前 1.4 秒摄影机向右平滑滑出柱后；3.0s–9.0s 二楼边缘的几何雕花铜栏杆与另外两根拉丝铜柱随侧跟依次在最前景虚焦横掠而过，建立强烈节奏感。
+焦点：维多利亚身着象牙白垂坠真丝长礼服配飘逸长披肩，步态从容笔直，由一名穿黑领结的领班经理在前低身引路、两名黑西装随行紧跟半步，沿二楼鎏金回廊自左向右优雅行进；前 3.0 秒纯画面步履呼吸，3.2s 维多利亚目视前方、下巴微抬，冷静低缓用英文交代领班："Clear the private box. Keep the music playing." 领班嘴唇自然闭合立刻微微颔首加快半步，维多利亚一行在 8.8s 优雅拐入二楼右端深色木雕包厢拱门。
+背景：二楼深祖母绿绒布墙面、暖金复古壁灯与暗金几何雕花拱门随稳定侧跟丝滑后移。
+【连续阶段二｜9.5s–18.5s｜脱离二楼越过雕花栏杆 → 斜擦水晶吊灯陡然垂直俯冲展开双层大厅｜35mm变形宽银幕，T2.8，物距2.8m→7.5m→4.5m】
+前景：9.5s 摄影机骤然放开二楼包厢入口，紧贴雕花黄铜栏杆顶沿凌空向下流畅俯冲；11.5s–14.0s 中央多层璀璨水晶吊灯的晶莹棱边自画面右上角近距虚焦斜擦掠过前景，制造令人屏息的三维垂直坠落纵深感。
+焦点：单镜连贯平滑降落，整座双层挑高的鎏金爵士酒廊大厅在镜头中轰然全景展开——中央下沉圆台爵士乐队正沉醉演奏铜管萨克斯与低音提琴，满场身着黑燕尾服与深绿、酒红丝绒晚礼服的宾客摇曳交谈举杯，流光溢彩；16.5s 摄影机流畅降抵一楼人眼高度，顺势向右平稳横摇切入地面跟拍动势。
+背景：一楼深胡桃木墙板、远端高耸的翡翠大理石弧形吧台与二层环绕铜栏杆共同构成宏阔奢华的立体空间。
+【连续阶段三｜18.5s–27.5s｜落地接力横移跟拍疾步领班 → 香槟侍者与礼服宾客接连横穿前景遮挡｜35mm变形宽银幕，T2.8，物距3.2m→2.4m】
+前景：20.5s–21.4s 一名高举银托盘满载香槟杯的黑马甲侍者自画右向左近距离横穿前景，晶莹香槟杯与肩背虚焦刷过画幅 0.9 秒；24.0s–25.2s 一对举杯谈笑的晚礼服男女自画左向右近距离擦身横过前景，深色丝绒礼服轮廓扫过镜头 1.1 秒随即清空。
+焦点：18.5s 镜头稳稳接住刚从弧形大理石楼梯疾步走下的黑领结领班经理，紧贴其侧前方横移穿梭在热闹酒廊人群之中；经理步履匆忙、神色紧绷，22.0s 穿过香槟侍者间隙的瞬间侧身向身旁一名穿白衬衫黑马甲的酒保压低嗓音急促用英文喊道："Sterling's upstairs—tell the bar to hold the reserve bottle!" 酒保点头转身，领班经理随即于 27.0s 快步转出画右。
+背景：中央爵士演奏台铜管乐手、摇曳宾客群像与远端弧形翡翠大理石吧台的玻璃酒架在流畅横移中呈现饱满电影浅景深虚化。
+【连续阶段四｜27.5s–36.5s｜人群缝隙豁然分开 → 镜头高速流畅前推直穿大厅锁死吧台男主丹尼尔｜35mm变形宽银幕，T2.8，物距4.8m→1.4m】
+前景：27.8s–29.5s 前景两名举杯交谈的燕尾服宾客恰好相视一笑向左右各退半步，在密集人群中让出一条清晰笔直的视觉夹道，两人的虚焦肩背分别掠向画左与画右边缘。
+焦点：摄影机敏锐抓住这一通道缝隙，在零中断连续运动中流畅加速笔直前推，穿过宾客夹道一路丝滑疾驰直奔远端翡翠大理石吧台！景别在 8 秒内自人群大厅中全景一路平滑压紧至弧形吧台右侧的侧 45° 中近景——身穿深焦糖棕丝绒晚礼西装的丹尼尔正神态松弛地斜坐于高脚凳上，左手轻转厚底水晶威士忌低球杯，神情淡定从容，嘴角挂着一丝似有若无的冷静弧度。
+背景：吧台后方高耸通透的琥珀色玻璃酒架与错落摆放的复古水晶酒瓶在极浅景深中化为璀璨柔美的焦外圆斑。
+【连续阶段五｜36.5s–45.0s｜吧台一米处平滑刹停近景 → 轻推暗红烫金黑卡＋3.7秒仰望二楼静默收束｜35mm变形宽银幕，T2.8，物距1.4m→1.15m】
+前景：画左底角虚焦的翡翠大理石吧台边缘与一只高脚香槟杯稳稳压住前景；42.5s–44.5s 一名侍者深色西装肩背极轻划过画右边缘留出片场呼吸。
+焦点：36.5s 摄影机在丹尼尔身侧一米处精准丝滑减速刹停于极具压迫与魅力的吧台近景。丹尼尔从容不迫地左手把水晶威士忌杯平稳放回翡翠大理石台面，右手食指与中指轻轻按住身旁的暗红烫金贵宾黑卡，于 38.2s 顺着光滑大理石台面向左前方优雅推出两寸滑向酒保方向，同时用磁性低沉的欧美男声从容吐出英文："No need to hold it. Send the bottle up to her box—on my tab." 41.3s 台词完毕后进入整整 3.7 秒彻底无台词纯画面呼吸：丹尼尔嘴唇自然闭合，慢条斯理仰起头、眼神锋利带笑精准望向二楼鎏金包厢方向，眉尾极轻微一挑，单镜平稳定格呼吸至 45.0s 自然收尾。
+背景：琥珀色璀璨玻璃酒架与远方大厅摇曳的宾客及暖金吊灯柔美虚化，层次通透高级。
+[BGM & 声音设计]
+- 现场音乐与立体流动环境声（全片主体，极富双层空间真实感）：一楼中央乐队现场演奏的优雅低沉复古爵士乐（柔缓铜管萨克斯主奏＋沉稳拨弦低音提琴＋细密爵士鼓刷沙沙声）贯穿全片并随摄影机空间高低真实改变声场——0.0s–9.5s 在二楼回廊偏克制带轻微厅堂混响，9.5s–18.5s 垂直俯冲下大厅瞬间音乐与宾客低沉谈笑、香槟杯轻碰声自然扑面饱满展开，27.5s–36.5s 极速穿人群逼近吧台时周遭人声随距离流畅收束；37.0s 厚底水晶威士忌杯轻放翡翠大理石台面的一声厚重清脆磕响；38.5s 金属黑卡滑过大理石台面的短促利落轻擦声。
+- 英文对白精准时间轴（自然精致欧美成年男女声线，口型精准同步）：
+  - `0.0s–3.2s`：无台词，仅二楼细高跟清脆步履声、衣袂轻响与楼下隐约爵士铜管声；
+  - `3.2s–6.1s` 维多利亚（冷冽高贵欧美成熟女声）："Clear the private box. Keep the music playing."
+  - `22.0s–25.2s` 领班经理（焦灼压低欧美男声）："Sterling's upstairs—tell the bar to hold the reserve bottle!"
+  - `38.2s–41.3s` 丹尼尔（磁性松弛低沉欧美男声）："No need to hold it. Send the bottle up to her box—on my tab."
+  - `41.3s–45.0s`：彻底无台词，仅留柔缓爵士萨克斯长音余韵、细密鼓刷声与远处零星酒杯轻碰声。
+- 配乐纪律：全部音乐均由现场一楼爵士乐队真实发声，不另叠吵杂罐头配乐，确保高级电影感与人声绝对清晰。
+[NEGATIVE]
+hard cuts, jump cuts, shot edits, scene transitions, split screen, camera cutting to another angle, characters looking directly at the camera, lens stare, neutral grey studio background, white panel dividing lines, flat studio lighting, extra white fill light on faces, plastic airbrushed skin, weapons, swords, knives, blood, violence, fighting, Japanese kimono, yellow tracksuit, neon club strobe lights, copyrighted movie character likeness, floating or disappearing metal VIP card, mutated hands or extra fingers, sudden teleporting guests, pressed lips, lip biting, exaggerated theatrical gestures, shaky handheld jitter, subtitles, text overlays, watermarks.

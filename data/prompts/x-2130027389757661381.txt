@@ -1,0 +1,65 @@
+[STYLE LOCK]
+① Cinematic live-action European sunlit espionage drama, 35mm anamorphic film look, 16:9 widescreen framing, naturalistic 24fps film cadence.
+② Grounded vibrant Mediterranean architectural realism, hand-painted Portuguese blue-and-white azulejo tiles, weathered copper cookware, translucent amber beaded doorway curtain, red-and-white checkered bistro linens, warm limestone street columns, tactile washed linen, canvas, terracotta cotton, and vintage leather textures, natural matte pore-level skin texture.
+③ Warm golden Mediterranean afternoon sunlight contrasting cool shaded tiled bistro interiors and crisp cobalt-blue tile accents, subtle Kodak Vision3 250D film grain, organic photographic contrast.
+④ Single uninterrupted nimble Steadicam continuous camera movement for the entire 38 seconds weaving smoothly from bustling kitchen through beaded curtain, crowded round tables, green wooden doors, and sunlit street colonnade, strictly zero hard cuts, zero jump cuts, zero dissolves.
+⑤ Lighting Authority: Match the exact warm golden Lisbon afternoon sunlight, cozy shaded tiled dining room daylight, and bright sunlit stone arcade transition of @场景_里斯本花砖餐馆至拱廊露台_空镜.jpg throughout the entire 38-second continuous take. Warm kitchen tungsten accents blend smoothly with bright natural daylight pouring through the open forest-green French doors onto the blue-and-white azulejo tiles and dining tables; warm afternoon Mediterranean sun highlights the wavy dark hair and navy linen sleeves of 马泰奥 and catches the bright warm terracotta-orange jacket and dark brown bob hair of 卡米尔 as she steps out into the sunlit limestone arcade. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters, the kraft paper pouch, and the caramel leather satchel strictly using the bistro and sunlit Lisbon street ambient daylight.
+⑥ Realistic Western European adult actor facial bone structures and sharp effortless micro-expressions, zero plastic smoothing, zero artificial beauty filter.
+⑦ Authentic physical motion on swaying beaded doorway strands, rising kitchen steam, diners passing bottles, smooth covert pouch slip into leather bag, and vintage yellow streetcar rolling past in the background.
+⑧ Dialogue delivered in relaxed, witty natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting through subtle eye contact and composed expression.
+
+[参考图锚定]
+- @场景_里斯本花砖餐馆至拱廊露台_空镜.jpg：里斯本复古小酒馆温暖后厨、半透明琥珀串珠门帘、青白花砖圆桌大堂、墨绿木框落地大门与室外阳光石灰岩石柱老街拱廊的连贯建筑结构与地中海午后光色权威参考（仅锁定建筑与环境光色，camera angle defined by the shot text only）。
+- @角色_男主厨马泰奥_三视图.jpg：南欧男主厨马泰奥（42岁）的面部身份、带银丝深黑短卷发、短胡须、深棕眼眸、敞领挽袖深藏青麻布衬衫、深橄榄绿帆布半身厨师围裙、深灰长裤与棕色工装短靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按里斯本餐馆实景环境重新受光，camera angle defined by the shot text only）。
+- @角色_女信使卡米尔_三视图.jpg：法裔南欧女信使卡米尔（32岁）的面部身份、齐颌深褐微卷波波短发、深褐眼眸、暖陶土橙短款工装帆布夹克、米白细罗纹背心、领口玳瑁框太阳镜、浅水洗直筒牛仔裤与复古白板鞋外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按里斯本餐馆与阳光老街环境重新受光，camera angle defined by the shot text only）。
+- @道具_牛皮纸暗袋与焦糖邮差包_设定图.jpg：麻绳绕扣的复古厚牛皮纸折叠小暗袋与卡米尔斜挎的做旧焦糖棕植鞣皮小号邮差包外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按实景环境受光，camera angle defined by the shot text only）。
+
+[GEO场景地板锁]
+- 整条 38 秒视频严格发生在同一座由内向外贯通相连的里斯本老街复古小酒馆及其门前石柱拱廊：最内侧为挂着铜锅与蒸腾白雾的狭窄后厨，穿过挂有半透明复古琥珀色串珠门帘的拱门进入贴满青白葡式花砖、密布红白格桌布圆木桌的热闹餐馆大堂，穿过敞开的墨绿木框落地大门直达门外阳光充沛的浅黄石灰岩石柱老街拱廊与墨绿铁艺露台咖啡座，远方为斜坡青石板老街与驶过的明黄色复古电车。
+
+[空间与站位声明]
+- 动线与镜头接力关系：0.0s–13.8s 摄影机紧随马泰奥由狭窄后厨拨帘步入热闹圆桌大堂完成上菜与藏袋；13.8s–14.6s 借穿白衬衫高举红酒托盘的男侍者近距横穿全前景完成无缝镜头接力，切由卡米尔接管镜头焦点；14.6s–31.0s 摄影机紧随暖陶土橙短夹克的卡米尔穿行圆桌顺手取袋装包、迈出墨绿木门混入拉行李游客群并骤然向左穿石灰岩石柱脱队；31.0s–38.0s 卡米尔停步于阳光石柱露台铁艺桌旁（前景），马泰奥恰立于后景餐馆敞开拱门边端着浓缩咖啡杯，两人隔柱遥相对视。
+- 七重前景实体遮挡与穿行人物清单：1.0s–1.8s 1 名穿白围裙端盘的年轻帮厨自右向左横穿后厨前景；4.5s–6.0s 挂在拱门的半透明琥珀色串珠门帘随手拨动近距拂过镜头；9.2s–10.6s 邻桌食客互相递过橄榄油瓶与红酒杯的手臂横掠画面下前景；13.8s–14.6s 1 名穿白衬衫举银托盘红酒杯的男侍者自右向左近距横扫全前景实现主角交接；17.2s–18.0s 1 名起身让座的欧美食客肩背掠过右前景；23.8s–24.5s 墨绿木框落地大门厚重门边近距抹过画左；29.8s–30.5s 粗粝浅黄石灰岩拱廊大石柱近距横扫全屏完成脱队收束。
+- 核心道具连续轨迹：0.0s–11.8s 麻绳绕扣牛皮纸小暗袋紧压在马泰奥左手木盘的热铜锅旁；11.8s 马泰奥放上铜锅的同时左手极自然地把牛皮纸暗袋滑藏在紧邻空圆桌的红白格餐巾褶皱下；18.5s–21.5s 卡米尔行经空圆桌步履不停，左手顺势掀餐巾一角夹起牛皮纸暗袋，利落塞进左腰斜挎的焦糖棕皮邮差包并合上黄铜扣，31.0s–38.0s 左手稳稳轻按腰侧皮包。
+
+CLIP — 里斯本小酒馆·穿帘交接（38秒·原生一镜到底·全程零硬切）
+
+单镜连续拍摄总指令：本片为完整一条 38.0 秒原生一镜到底灵动电影长镜头（ONE single continuous uninterrupted 38-second agile Steadicam tracking shot, zero hard cuts, zero shot edits, zero dissolves）。固定 35mm 变形宽银幕镜头、T2.8 浅景深，摄影机由烟火后厨起手，穿过摇曳半透明串珠门帘、喧闹圆桌食客手臂遮挡、红酒侍者全屏接力换主角、墨绿木门与游客人流，最终借石灰岩石柱全屏横扫落定阳光露台，无缝串联以下五个连续演进阶段：
+
+【连续阶段一｜0.0s–7.5s｜烟火后厨帮厨横穿 → 马泰奥拨开琥珀串珠门帘步入花砖大堂｜35mm变形宽银幕，T2.8，物距1.8m→2.4m】
+前景：0.0s 起幅灶台蒸腾白雾缭绕前景左下角，1.0s–1.8s 一名穿白围裙端餐盘的帮厨自画右向左近距横穿虚焦掠过前景；4.5s–6.0s 挂在拱门上的半透明复古琥珀色串珠门帘被手拨开后近距拂过镜头，摇曳珠串虚焦扫过画幅。
+焦点：42 岁马泰奥左手稳稳托着铺红白格餐巾的木质餐盘（盛着热气腾腾的铜锅海鲜，锅旁紧压着麻绳绕扣的牛皮纸折叠小暗袋），右手从容拨开串珠门帘大步迈出后厨进入餐馆大堂，全程 7.5 秒保持利落安静行进，浓眉下眼神沉静扫过满座大堂。
+背景：墙面悬挂的复古铜锅、贴满青白葡式手绘花砖的大堂墙面与密密麻麻谈笑用餐的欧美食客随穿过门帘豁然展开。
+
+【连续阶段二｜7.5s–15.5s｜穿圆桌手臂递瓶遮挡 → 上锅滑藏暗袋＋红酒侍者横扫全屏接力换卡米尔｜35mm变形宽银幕，T2.8，物距2.5m→2.1m】
+前景：9.2s–10.6s 近处圆桌两位欧美食客互相递过深绿橄榄油瓶与红酒杯的手臂横向掠过画面下前景，形成真实紧凑的生活遮挡层次；13.8s–14.6s 一名穿白衬衫高举银托盘红酒杯的男侍者自画右向左近距横扫全前景 0.8 秒。
+焦点：马泰奥穿梭圆桌走到靠窗木桌旁，10.8s 稳稳放下热铜锅，微微俯身对食客笑着用轻松自然的英文说："Careful, the copper pan is hot." 说话的同一秒，他左手极顺滑地将盘边那只麻绳牛皮纸暗袋滑藏在紧邻空圆桌的红白格餐巾折角下，随即转身端空木盘退回；14.6s 红酒侍者身影一闪出画左，镜头丝滑完成接力换角——正戴着玳瑁框太阳镜、身穿醒目暖陶土橙短款工装夹克、斜挎焦糖棕皮邮差包的卡米尔恰推门步入大堂人群。
+背景：青白花砖墙面、木框黑板菜单与喧闹举杯的圆桌食客在连续横移中充满地中海午后生机。
+
+【连续阶段三｜15.5s–23.5s｜人群错身顺走暗袋装包 → 摘镜与马泰奥擦肩吐出暗号｜35mm变形宽银幕，T2.8，物距2.2m→1.9m】
+前景：17.2s–18.0s 一名刚用完餐起身让座的欧美食客虚焦肩背自画右近距擦过前景随即移开。
+焦点：卡米尔步伐轻盈穿过密集圆桌，18.5s 行经那张空圆桌时丝毫不停步，左手极其自然地顺势掀起红白格餐巾折角夹起麻绳牛皮纸暗袋，连贯利落地塞进左腰焦糖棕皮邮差包并扣牢黄铜旋扣；20.6s 她右手潇洒摘下玳瑁框太阳镜随手挂在米白领口，恰与回身擦肩而过的马泰奥短暂错身，眼神极轻一碰，压低嗓音用俏皮冷静英文吐出暗号："Table four still owes you the espresso." 说话间马泰奥嘴唇自然闭合、眼神微扬掠过一丝默契随即退入大堂后方。
+背景：满座谈笑的餐馆大堂与敞开的墨绿木框落地大门沿前景纵深清晰通透。
+
+【连续阶段四｜23.5s–31.0s｜穿墨绿木门步出阳光石柱拱廊 → 混入拉箱游客群后骤然向左穿石柱脱队｜35mm变形宽银幕，T2.8，物距2.4m→3.6m→1.6m】
+前景：23.8s–24.5s 摄影机紧随卡米尔迈出敞开的墨绿木框落地大门，厚重墨绿门框竖边近距虚焦抹过画左半屏；29.8s–30.5s 摄影机紧贴一根粗粝厚重的浅黄石灰岩拱廊大石柱近距横扫，石柱表面实景覆满全屏约 0.6 秒后再丝滑滑开。
+焦点：24.5s 镜头豁然步入明媚阳光下的里斯本石柱老街拱廊，迎面涌来三四名拖着拉杆行李箱、戴草帽聊天的欧美游客人群；卡米尔先神色自若顺着人流并行两秒，27.8s 突然脚步一转猛然向左骤然脱离人群，敏捷穿过两根粗大浅黄石灰岩石柱之间甩开人流，摄影机紧随其转向动势丝滑带过石柱全屏遮挡。
+背景：复古浅黄石砌拱廊、青白花砖外墙与远方阳光斑驳的青石板斜坡老街随快步穿柱流转铺展。
+
+【连续阶段五｜31.0s–38.0s｜石柱滑开落定阳光露台 → 隔柱遥应＋明黄老电车滑过3.2秒静默收束｜35mm变形宽银幕，T2.8，物距2.1m→1.45m】
+前景：31.0s 石灰岩大石柱彻底移出画左，前景左边缘保留一只虚焦墨绿铁艺咖啡桌边角与白瓷咖啡碟压住画面层次。
+焦点：卡米尔稳稳停步于阳光露台铁艺桌旁，摄影机平滑压紧至侧 45° 纵深中近景——卡米尔位于画右前景，透过后方敞开拱门清晰可见马泰奥正手端一小杯浓缩咖啡闲适倚门而立。32.2s 马泰奥微笑微微扬杯，隔空用从容幽默英文遥应："On the house. Don't miss the yellow tram." 34.8s 台词落定后进入整整 3.2 秒彻底无台词纯画面呼吸：卡米尔嘴唇自然闭合、唇角极轻勾起一抹冷静笑意，左手稳稳轻按腰侧扣好的焦糖棕皮邮差包，深褐眼眸转望画外老街方向，单镜平稳定格呼吸至 38.0s 自然结束。
+背景：35.0s–38.0s 远景青石板斜坡老街上，一辆经典复古明黄色里斯本老电车伴着午后清风缓缓横向滑过画面后景，充满浓郁南欧电影质感。
+
+[BGM & 声音设计]
+- 现场环境音与动作拟音（全片主体，烟火气与空间流动感极强）：0.0s–6.0s 后厨铜锅轻微滋啦烹煎声、厨房人声低语、串珠门帘被拨开时清脆细密的“哗啦”碰撞声；6.0s–23.8s 迈入餐馆大堂后的热闹杯盘轻碰、食客隐约谈笑声、10.8s 铜锅放上木桌的一声稳重轻顿、19.5s 亚麻餐巾轻掀与皮包黄铜扣“咔哒”轻合声；24.0s–38.0s 步出大门后混响瞬间打开为开阔阳光街声、游客行李箱滚轮碾过石板路的轻响、远处海风微鸣，以及 35.2s–38.0s 明黄色复古电车滑过老街时两声极清脆悦耳的复古铜铃“叮叮”声与轨道轻隆隆声。
+- 英文对白精准时间轴（轻松俏皮、地道欧美成年男女声线，口型精准同步）：
+  - `0.0s–10.8s`：无台词，全靠后厨滋啦声、穿串珠帘与圆桌穿行建立视听快感；
+  - `10.8s–13.0s` 马泰奥（温和带笑南欧男声）："Careful, the copper pan is hot."
+  - `21.2s–23.4s` 卡米尔（利落俏皮冷静女声）："Table four still owes you the espresso."
+  - `32.2s–34.8s` 马泰奥（从容幽默男声）："On the house. Don't miss the yellow tram."
+  - `34.8s–38.0s`：彻底无台词，仅留清脆老电车铜铃叮叮声、轨道轻响与午后老街微风余韵。
+- 极克制配乐：餐馆大堂内部隐约透出一缕轻快克制的古典尼龙弦吉他南欧轻弹（仿若小酒馆角落真实音响传出），迈出拱廊后自然变远减弱，绝不盖过串珠帘响、电车铃声与对白。
+
+[NEGATIVE]
+hard cuts, jump cuts, shot edits, scene transitions, split screen, camera cutting to another angle, characters looking directly at the camera, lens stare, neutral grey studio background, white panel dividing lines, flat studio lighting, extra white fill light on faces, plastic airbrushed skin, dark gloomy Hong Kong neon alley, rain, night scene, weapons, guns, blood, violence, horror atmosphere, copyrighted movie character likeness, floating or disappearing kraft paper pouch, mutated hands or extra fingers when hiding or taking pouch, sudden teleporting tourists, pressed lips, lip biting, exaggerated theatrical gestures, shaky handheld jitter, subtitles, text overlays, watermarks.

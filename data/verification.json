@@ -1,0 +1,1053 @@
+{
+  "fal-eagle-huntress": {
+    "status": "found",
+    "creator": "fal",
+    "source_url": "https://fal.ai/learn/devs/happywan",
+    "videos": [
+      {
+        "url": "https://ir7z8qsacw4tk54b.public.blob.vercel-storage.com/happy-wan/example-eagle-huntress.mp4",
+        "width": 1280,
+        "height": 548,
+        "duration": 45.042
+      }
+    ],
+    "language": "en",
+    "checked_at": "2026-12-08"
+  },
+  "fal-birthday-sighting": {
+    "status": "found",
+    "creator": "fal",
+    "source_url": "https://fal.ai/learn/devs/happywan",
+    "videos": [
+      {
+        "url": "https://ir7z8qsacw4tk54b.public.blob.vercel-storage.com/happy-wan/example-vhs-birthday.mp4",
+        "width": 960,
+        "height": 720,
+        "duration": 45.042
+      }
+    ],
+    "language": "en",
+    "checked_at": "2026-12-08"
+  },
+  "fal-lantern-market": {
+    "status": "found",
+    "creator": "fal",
+    "source_url": "https://fal.ai/learn/devs/happywan",
+    "videos": [
+      {
+        "url": "https://ir7z8qsacw4tk54b.public.blob.vercel-storage.com/happy-wan/example-lantern-market.mp4",
+        "width": 1280,
+        "height": 548,
+        "duration": 45.042
+      }
+    ],
+    "language": "en",
+    "checked_at": "2026-12-08"
+  },
+  "gh-nawusijia-watchmaker": {
+    "status": "found",
+    "creator": "nawusijia",
+    "source_url": "https://github.com/nawusijia/happywan-test",
+    "videos": [
+      {
+        "url": "https://github.com/nawusijia/happywan-test/releases/download/v1.0/happywan_longtake_45s_1080p.mp4",
+        "width": 1920,
+        "height": 1080,
+        "duration": 45.056
+      }
+    ],
+    "language": "zh-CN",
+    "checked_at": "2026-12-08"
+  },
+  "2130072985025261939": {
+    "status": "found",
+    "creator": "blyth_ai",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130072931938037760/img/SdrY9AEOOEWSXMbD.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130072931938037760/vid/avc1/1920x1080/QfUqPCaYNzIiATXb.mp4?tag=29",
+        "duration": 34.041,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 13
+  },
+  "2130177214079717744": {
+    "status": "found",
+    "creator": "Xaroon_x",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/media/HY_o3sxW4AAAVEA.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130176918498504704/vid/avc1/1920x1080/HfE--AIec8WANwMS.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1672,
+        "height": 941
+      }
+    ],
+    "language": "en",
+    "prompt": "YELLOW HAVOC — THE LAST ESCAPE\n\nCreate an exactly 45-second, 16:9, ultra-photorealistic Hollywood action-thriller video. Target 60 FPS. One continuous cinematic sequence with internal shot transitions.\n\nREFERENCE LOCKS\n\n- = Male protagonist identity.\n- = Tactical antagonist character sheet.\n= Underground garage environment sheet.\n\nPROTAGONIST: Preserve exact face, hairstyle, beard, skin tone and body proportions from  Outfit: white fitted T-shirt, black sheer floral overshirt, black trousers, black boots, round glasses and office ID lanyard. One black pistol. Never change identity or generate a female character.\n\nANTAGONISTS: Consistent black-uniformed, helmeted, masked tactical operatives matching their reference sheet.\n\nENVIRONMENT: Maintain the exact garage layout, yellow SUV, cracked windshield, motorcycles, sedans, grey Chery, matte-grey sports coupe, wooden crates, metal racks, hazard-striped pillars, concrete stairs and green EXIT doors from the environment reference.\n\n45-SECOND TIMELINE — EXACTLY 15 SHOTS:\n\n00–03: Yellow SUV drifts around a pillar, knocking aside two operatives and stopping near motorcycles.\n\n03–06: Male protagonist bursts through the SUV door in a horizontal leap, twists mid-air and fires toward the upper balcony.\n\n06–09: Lands, performs a shoulder roll and slides behind wooden crates as bullets splinter the wood.\n\n09–12: Returns fire from cover; an upper-level operative falls over the balcony railing.\n\n12–15: Second gunman attacks; protagonist performs a complete backward mid-air backflip over the crate, landing at the staircase.\n\n15–18: Masked attacker charges downstairs; protagonist fires upward, dropping him, then moves upstairs.\n\n18–21: Another operative lunges from metal racks; protagonist delivers a powerful side kick, collapsing the shelving.\n\n21–24: Spots and shoots another balcony gunman.\n\n24–27: Drops flat and slides completely underneath a parked sedan.\n\n27–30: Emerges into a seated slide, pivots and takes down two approaching operatives near cars and motorcycles.\n\n30–33: Eliminates a flanking attacker, takes cover behind a hazard-striped pillar and visibly reloads his pistol.\n\n33–36: Shoots an operative hiding behind the matte-grey sports coupe.\n\n36–39: Sprints onto the coupe's hood and launches himself toward the concrete staircase landing.\n\n39–42: Lands, shoots the final operative waiting at the top of the stairs and runs past him.\n\n42–45: Pushes open the double doors beneath the green EXIT sign and escapes.\n\nCAMERA & AUDIO: Dynamic tracking, low angles, readable wide shots, motivated close-ups and consistent 180-degree screen direction. Original intense Hollywood orchestral-electronic soundtrack with synchronized engines, tire screeches, footsteps, gunfire, impacts, debris, reload sounds and door movement.\n\nFINAL EXECUTION: Preserve all three reference designs, character identity, wardrobe, props and location continuity. Show every action in chronological order with realistic physics, complete movements and visible consequences. No missing scenes, random characters, identity swapping, teleportation, unnecessary VFX or alternative ending. Exactly 45 seconds, ending with the male protagonist escaping through the EXIT doors.",
+    "likes": 230
+  },
+  "2129118308989616544": {
+    "status": "found",
+    "creator": "shitunote",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129117805207588864/img/AE7tIx8q4RD2p9dR.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129117805207588864/vid/avc1/1920x1080/L6423NKeSgk0uCc5.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "zh",
+    "prompt": "",
+    "likes": 22
+  },
+  "2129144827178782968": {
+    "status": "found",
+    "creator": "akiyoshisan",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129144523989405696/img/mQewDCtUNh5lw-fB.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129144523989405696/vid/avc1/720x1280/10H1vsLHQQQhmF9n.mp4?tag=29",
+        "duration": 45.041,
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "language": "ja",
+    "prompt": "",
+    "likes": 10
+  },
+  "2129167970412929462": {
+    "status": "found",
+    "creator": "peter6759",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129167321860378624/img/vbiLV-0f_A_Sa9Nj.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129167321860378624/vid/avc1/2206x946/ReP9fCCDJU6MRhIe.mp4?tag=29",
+        "duration": 21.041,
+        "width": 2206,
+        "height": 946
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 83
+  },
+  "2129198755140468867": {
+    "status": "found",
+    "creator": "caravfxaigc",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129197614478577665/img/Ew2d2bxjEDCZXDPO.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129197614478577665/vid/avc1/1470x630/CVECfD2LxpZk4mGM.mp4?tag=29",
+        "duration": 38.733,
+        "width": 1470,
+        "height": 630
+      }
+    ],
+    "language": "zh",
+    "prompt": "",
+    "likes": 295
+  },
+  "2129209861837902157": {
+    "status": "found",
+    "creator": "bmx_ai13",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129209768225202176/img/CBKR6oXTAUMm5mWF.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129209768225202176/vid/avc1/1280x720/xyo36Rrb-G2I5_dx.mp4?tag=29",
+        "duration": 45.055,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 19
+  },
+  "2129211787186937898": {
+    "status": "found",
+    "creator": "CrazyKaomei",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129209806305263616/img/J0By_-31dbyB94uL.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129209806305263616/vid/avc1/1920x1080/nUyLBTfMQ8-jdDst.mp4?tag=29",
+        "duration": 45.055,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "zh",
+    "prompt": "",
+    "likes": 31
+  },
+  "2129247319342166516": {
+    "status": "found",
+    "creator": "ailker",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129247179873173505/img/RNYxe6bvKqvvkrqr.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129247179873173505/vid/avc1/1280x720/Na-EdGciwVwj10eE.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 374
+  },
+  "2129330451081056282": {
+    "status": "found",
+    "creator": "purrdoom",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129330215050702848/img/igcksTuMpCRZh_0-.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129330215050702848/vid/avc1/1920x1080/7_3OmhSX9KLS5mj2.mp4?tag=29",
+        "duration": 25.583,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 60
+  },
+  "2129357492165693793": {
+    "status": "found",
+    "creator": "madmadhere",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129357186447142913/img/fCkopp2WDqNGRvx2.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129357186447142913/vid/avc1/1678x720/CF84zxB5fIz95ciY.mp4?tag=14",
+        "duration": 45.041,
+        "width": 2206,
+        "height": 946
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 381
+  },
+  "2129363479937405438": {
+    "status": "found",
+    "creator": "adilinthewild",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129363280653099008/img/tPgNfUh1-mOBBKHk.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129363280653099008/vid/avc1/1920x1080/Ma-VVUDCrVfm4Pz7.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 1986
+  },
+  "2129366841030328730": {
+    "status": "found",
+    "creator": "EHuanglu",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129364339929083904/img/8J6-1aPlFqQFgYnB.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129364339929083904/vid/avc1/1920x1080/bg-ZHyRTIBm5Mcox.mp4?tag=29",
+        "duration": 42.068,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 13527
+  },
+  "2129371182948569104": {
+    "status": "found",
+    "creator": "adilinthewild",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129370852177412096/img/s_fgD2R7r3CF1Zom.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129370852177412096/vid/avc1/2206x946/j6_C8xWpTqATlaiO.mp4?tag=29",
+        "duration": 45.041,
+        "width": 2206,
+        "height": 946
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 626
+  },
+  "2129374863567855761": {
+    "status": "found",
+    "creator": "akiyoshisan",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129371816854786049/img/qJhwXb7u0vdlKvZm.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129371816854786049/vid/avc1/1280x720/k_nsNt82h7JK3VKd.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "ja",
+    "prompt": "",
+    "likes": 10
+  },
+  "2129375101103784168": {
+    "status": "missing post"
+  },
+  "2129398013223428562": {
+    "status": "found",
+    "creator": "MaAyyoub",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129397447201878016/img/OEhlbMKAaldZGi5b.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129397447201878016/vid/avc1/2206x946/iFMhh0nnrMkmdFVp.mp4?tag=29",
+        "duration": 30.041,
+        "width": 2206,
+        "height": 946
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 101
+  },
+  "2129413632870216115": {
+    "status": "found",
+    "creator": "hellorob",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129411715695865856/img/UxE8EM8ud7vqoLNd.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129411715695865856/vid/avc1/1280x720/OjeKEfS4a6iCAZ84.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 38
+  },
+  "2129425663941922951": {
+    "status": "found",
+    "creator": "niki2ai",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129424324797054976/img/UBaL7cVwqmQhr1pp.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129424324797054976/vid/avc1/1920x1080/0_sFQX8qizIbxJd6.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "zh",
+    "prompt": "",
+    "likes": 26
+  },
+  "2129428896974340323": {
+    "status": "found",
+    "creator": "SyntaxDiffusion",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129428879135608832/img/_N7yZW3c3i2yP7Qm.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129428879135608832/vid/avc1/1678x720/f5vdmDCTJnQrz7Vl.mp4?tag=29",
+        "duration": 45.056,
+        "width": 1678,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 295
+  },
+  "2129436996221169996": {
+    "status": "found",
+    "creator": "vladimircherner",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129436735499108352/img/viaxgcV1Ip9rasbU.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129436735499108352/vid/avc1/1080x1920/dJznBeAbgVA-qAdx.mp4?tag=29",
+        "duration": 158.848,
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "language": "en",
+    "prompt": "GLOBAL STYLE NOTES:\n• lighting_philosophy: Heavy overcast sky acts as one huge soft top light, no direct sun; diffused daylight wraps the towers with soft shadows under armour plates; drifting dust and light ground haze soften the background; the only practicals are the Mech's cyan eye slits and the orange core glowing in its palm.\n• color_grade: Ungraded camera-original footage shot on ARRI Alexa 35 in LogC4, no LUT, no colour grading, no film emulation. Flat low-contrast log image: lifted milky blacks with full shadow detail, soft rolled-off highlights with no clipping in the sky, muted desaturated colours, neutral daylight white balance, even exposure in every shot.\n• setting: Dense canyon of grey glass and stone skyscrapers, a wide four-lane avenue with crosswalks, yellow taxis, a glass bus shelter on the left sidewalk, midday, overcast, chunks of facade and sheets of paper falling through the air.\n• ambience: Giant metal footsteps shaking the ground, grinding servo whine, cracking concrete, shattering glass, falling debris, deep roars of the Beast, distant car alarms, wind carrying dust. No music, score, musical stings or sung vocals.\n• characters:\n  character_1: the Mech, a 60-metre heavily armoured humanoid war robot, barrel chest, huge shoulders, thick segmented arms, crimson red armour plates scratched and chipped to grey metal at the edges, dark gunmetal joints and pistons, narrow helmet head with two glowing cyan eye slits, a large round battle-worn steel shield strapped to its LEFT forearm, a circular orange energy core set in its RIGHT palm. Keep identical in every shot.\n  character_2: the Beast, a 60-metre four-legged kaiju with a hulking rhino-like body, rough grey-brown rocky hide caked in dust, a crown of thick curved brown horns sweeping back over its head and shoulders like a fan, small glowing red eyes, long muscular forelimbs ending in five-fingered clawed hands. Keep identical in every shot.\n• camera_character: heavy cinema camera on cranes, dollies and a drone; every impact sends a brief, very subtle shudder through the frame, never swaying.\n• blocking: the Mech holds screen-left and the Beast screen-right along the avenue axis, 40 to 80 metres apart until they collide.\n• location_map: the avenue runs from the foreground into depth between tower walls that frame screen-left and screen-right; the bus shelter stands on the left sidewalk.\nSHOT:\n• shot_type: Shot 1 of 6, 0 to 5s, 30 seconds total, 16:9, extreme wide shot.\n• camera_angle: Low Angle, camera at street level on the left sidewalk, about 35° looking up between the towers.\n• azimuth: three-quarter 45° to the Mech's back as it falls.\n• camera_motion: crane down with a tilt down from the sky to the street, following the falling Mech.\n• lens: 84° classic wide, towers converge steeply, no focal drift mid-shot.\nACTIONS:\n• action_visual: The Mech flies backwards across the sky between two towers, clips a facade and smashes it apart, then crashes back-first onto the avenue right behind the bus shelter, crushing its roof; glass bursts outward and a dust wave rolls over the sidewalk with a deafening metal crash. The Mech's cyan eye slits flicker as it pushes itself up on one arm.\n(CUT TO)\nSHOT:\n• shot_type: Shot 2 of 6, 5 to 9s, 30 seconds total, 16:9, close-up of the Beast's head.\n• camera_angle: Low Angle, camera at the height of the Beast's jaw, about 20° looking up.\n• azimuth: three-quarter 45° on the Beast's right side.\n• camera_motion: slow push in through drifting dust toward its eye.\n• lens: 29° short telephoto, horns stacked against the compressed towers, no focal drift mid-shot.\nACTIONS:\n• action_visual: The Beast lowers its horned head, its red eye locks on the Mech off-screen left, nostrils blast dust, and it lets out a long rumbling roar; the horns sway and shed grit.\n(CUT TO)\nSHOT:\n• shot_type: Shot 3 of 6, 9 to 14s, 30 seconds total, 16:9, extreme wide aerial view of the intersection.\n• camera_angle: High Angle, drone about 150 metres above the street, about 70° looking down.\n• camera_motion: drone descends while drifting forward along the avenue.\n• lens: 84° classic wide, no focal drift mid-shot.\nACTIONS:\n• action_visual: Tiny yellow taxis swerve below; the Mech steps from the left into the intersection raising its round shield; the Beast charges in from the top right, ploughing through the corner of a building, facade debris bursting along its path.\n(CUT TO)\nSHOT:\n• shot_type: Shot 4 of 6, 14 to 19s, 30 seconds total, 16:9, wide view down the avenue.\n• camera_angle: Low Angle, camera at the height of the Mech's knee just behind its right leg, about 10° looking up.\n• azimuth: back three-quarter 135° behind the Mech.\n• camera_motion: lateral truck right past the armoured leg, revealing the avenue.\n• lens: 24mm wide equivalent, deep avenue perspective, no focal drift mid-shot.\nACTIONS:\n• action_visual: The Mech plants its feet and the asphalt cracks under each heavy foot; down the avenue the Beast gallops toward camera on all fours, roaring, dust exploding from its feet, growing in the frame.\n(CUT TO)\nSHOT:\n• shot_type: Shot 5 of 6, 19 to 25s, 30 seconds total, 16:9, medium shot of both at the impact.\n• camera_angle: Eye Level with the Mech's chest from mid-air, level.\n• azimuth: profile 90° to the clash axis.\n• camera_motion: arc 40° around the clash from right to left.\n• lens: 47° standard normal, no focal drift mid-shot.\nACTIONS:\n• action_visual: The Beast rams its horned head into the round shield; the Mech slides back two steps, feet carving trenches in the asphalt, sparks and grit burst off the shield rim; the Mech drives its shoulder into the shield, cyan eyes flaring, and with a grinding servo whine stops the Beast.\n• reaction: The Beast's head jerks back, horns rattling, claws scraping the road.\n(CUT TO)\nSHOT:\n• shot_type: Shot 6 of 6, 25 to 30s, 30 seconds total, 16:9, medium close-up of the Mech's right hand opening to a low wide view.\n• camera_angle: Low Angle, camera at the height of the Mech's waist, about 30° looking up.\n• azimuth: three-quarter 45° on the Mech's right side.\n• camera_motion: fast dolly back combined with a crane up as the fist travels.\n• lens: 24mm wide equivalent, no focal drift mid-shot.\nACTIONS:\n• action_visual: The Mech spreads its heavy right fingers toward the camera and the orange core in its palm ignites with crackling heat; it clenches a fist, glow leaking between the knuckles, and drives an uppercut into the Beast's jaw; the Beast is lifted and thrown out of frame right in a burst of dust; the Mech stands tall between the towers, shield lowered, dust settling around it.",
+    "likes": 19
+  },
+  "2129489337427567012": {
+    "status": "found",
+    "creator": "pan_dot_hironi3",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129489312710635520/img/S5k2kegU_Yoegvmb.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129489312710635520/vid/avc1/1280x720/Sj-FP6ZWgS0vc2Pe.mp4?tag=29",
+        "duration": 47.541,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "ja",
+    "prompt": "",
+    "likes": 15
+  },
+  "2129514196308246939": {
+    "status": "found",
+    "creator": "Mayz1169",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129512517663936512/img/511PyqYL0QnaWhis.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129512517663936512/vid/avc1/1080x1216/nYYpuAOeysdbXX4_.mp4?tag=29",
+        "duration": 45.042,
+        "width": 1080,
+        "height": 1216
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 46
+  },
+  "2129519801521578478": {
+    "status": "found",
+    "creator": "AlphaByPablo",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129519170677080064/img/a7JBcGpznw-Ph2oX.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129519170677080064/vid/avc1/1280x544/95FEemcvmlDukkB9.mp4?tag=14",
+        "duration": 44.941,
+        "width": 1280,
+        "height": 544
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 0
+  },
+  "2129529184385126715": {
+    "status": "found",
+    "creator": "Naonekozamurai",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129528794730110976/img/SBf8JKoCnJsonkAd.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129528794730110976/vid/avc1/3840x2160/3I5ugNcU3K_HhKvV.mp4?tag=29",
+        "duration": 30.066,
+        "width": 3840,
+        "height": 2160
+      }
+    ],
+    "language": "ja",
+    "prompt": "",
+    "likes": 43
+  },
+  "2129534312806810063": {
+    "status": "found",
+    "creator": "leaf_sanren",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129534288433758209/img/JBJfbNvmumnwPw8s.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129534288433758209/vid/avc1/720x1280/VQ13kHr26OYlxK9Z.mp4?tag=29",
+        "duration": 9,
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "language": "zh",
+    "prompt": "",
+    "likes": 24
+  },
+  "2129566862677872762": {
+    "status": "found",
+    "creator": "Stellakjbk",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129562505588756480/img/_oec-3PQmw0-lWse.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129562505588756480/vid/avc1/2560x1440/SGSGLlsxgFtZYYiT.mp4?tag=29",
+        "duration": 36.432,
+        "width": 2560,
+        "height": 1440
+      }
+    ],
+    "language": "zh",
+    "prompt": "",
+    "likes": 36
+  },
+  "2129585019492638957": {
+    "status": "found",
+    "creator": "AITutorZone",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129584897673097216/img/TtqQgSB84LA5QOpQ.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129584897673097216/vid/avc1/1280x720/6Zs2GfrV-MvOVGTi.mp4?tag=14",
+        "duration": 45.041,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 3
+  },
+  "2129667644642963519": {
+    "status": "found",
+    "creator": "ozansihay",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129667175417823232/img/uW6z-n6Ti1zIapjE.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129667175417823232/vid/avc1/1920x1080/9rML2vZ-TKAlah68.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "tr",
+    "prompt": "",
+    "likes": 190
+  },
+  "2129679508509011993": {
+    "status": "found",
+    "creator": "ozansihay",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129678191866396672/img/TF0oxJrjIJUhnurh.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129678191866396672/vid/avc1/1920x1080/zkDHQMV7mLqznMn4.mp4?tag=29",
+        "duration": 41.458,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 77
+  },
+  "2129689985930678461": {
+    "status": "found",
+    "creator": "influencer_seo",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129689506160975872/img/JjYma-1AMd_9lkd2.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129689506160975872/vid/avc1/2206x946/GbottGCrvBFEcoEy.mp4?tag=29",
+        "duration": 45.041,
+        "width": 2206,
+        "height": 946
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 7
+  },
+  "2129690014271565932": {
+    "status": "missing post"
+  },
+  "2129701535634559250": {
+    "status": "missing post"
+  },
+  "2129702181750358455": {
+    "status": "missing post"
+  },
+  "2129702325921173649": {
+    "status": "found",
+    "creator": "ailker",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129702212565704704/img/hA6lKQ3Zya-JiTws.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129702212565704704/vid/avc1/1280x720/E_C-B2poMUi1wc16.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 38
+  },
+  "2129703982604185998": {
+    "status": "found",
+    "creator": "axultan",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129702314852405248/img/YUDzCugdRjSCMTxR.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129702314852405248/vid/avc1/1920x1080/hipRuLahzj2Qgdw4.mp4?tag=29",
+        "duration": 36,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 1075
+  },
+  "2129704107997094396": {
+    "status": "missing post"
+  },
+  "2129721506502791650": {
+    "status": "found",
+    "creator": "adilinthewild",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129717449088208896/img/G0PUGc9cEZHQQcE_.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129717449088208896/vid/avc1/2206x946/uodbJWu3AefxA_pm.mp4?tag=29",
+        "duration": 42.708,
+        "width": 2206,
+        "height": 946
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 492
+  },
+  "2129784212362264751": {
+    "status": "found",
+    "creator": "wquguru",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129773164721020928/img/bMqTWIQFdjwbuT8i.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129773164721020928/vid/avc1/720x1280/_bV8cQzDoFuCmbZ3.mp4?tag=29",
+        "duration": 45.041,
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "language": "zh",
+    "prompt": "",
+    "likes": 52
+  },
+  "2129923000984015019": {
+    "status": "found",
+    "creator": "martinleblanc",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129921800125517824/img/S3-RfECL7y9S4aKH.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129921800125517824/vid/avc1/1920x1080/hemKKchHG_Z_GXZb.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "a lost girl runs through the forest. she hears wolves in the distance. she takes out a glowing jewel and says she will make sure she gets it back. extreme close up of jewel. then focus back to the girl's face as she notices the wolves. she puts the jewel back and runs. shots of her jumping over fallen tree. she arrives at a large castle. It looks empty. As she approaches the door, it opens by itself. The girl is frightened, but she tells herself, it's ok.\n\naction sequence. fantasy. night time.\n\nanimation. extreme close ups. alternative camera angles. Wide angle shots.",
+    "likes": 259
+  },
+  "2129973905750446383": {
+    "status": "found",
+    "creator": "BubbleBrain",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129973237094535168/img/jxA9ia3MFuqooqcR.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129973237094535168/vid/avc1/720x1280/NkfWIa1zDI8b1d_s.mp4?tag=29",
+        "duration": 25.041,
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "language": "en",
+    "prompt": "Extreme Emotional Contrast — Beat-Synchronized Facial Performance\n\nCreate a dramatic close-up facial performance featuring extreme emotional contrast, with exaggerated expressions and precisely beat-synchronized movements. A single character in a single continuous frame. No split screens.\n\nStrictly follow the uploaded character reference {{Mixed 1}}. The character must remain the exact same person throughout the entire video, with identical facial structure, facial features, hairstyle, and identity. No face swapping or identity changes. The outfit must precisely match {{Mixed 2}}.\n\nVideo Specifications & Cinematography\n\nAspect ratio: 9:16 vertical.\nDuration: 25 seconds.\nResolution: Ultra-high-definition 4K.\nLocked-off camera with a frontal head-and-shoulders close-up, allowing the character's face to dominate the frame.\nClean, solid-color studio background.\nHighly realistic and finely detailed skin texture.\nExaggerated facial expressions with intense theatrical energy and an extreme emotional contrast between the first and second halves.\n\nEvery head tilt, upward or downward head movement, subtle shoulder and neck movement, and carefully choreographed hand gesture must be precisely synchronized with the musical beats and sound effects. Transitions should feel explosive yet fluid, natural, and physically coherent.\n\nThe character remains completely silent throughout. No dialogue, spoken words, vocalizations, or sung lyrics.\n\n1. Lighting Design — Synchronized with the Musical and Emotional Transition\n\n0–12s: Bright, warm, soft-white beauty studio lighting against a clean, pale gray-white background. The lighting emphasizes an innocent, delicate, and irresistibly sweet atmosphere.\n\n12–13s: As the music abruptly stops with a vinyl record scratch, the lighting rapidly dims and the color temperature shifts dramatically toward colder tones.\n\n13–25s: At the exact moment of the explosive bass drop, the lighting instantly transforms into high-contrast, cold-toned, low-key cinematic lighting, with a dramatic overhead side key light. The background falls into deep, cool charcoal gray. Sculptural shadows across the brow ridge, eye sockets, and cheeks create an intensely intimidating presence. Sharp, icy catchlights emerge in the character's eyes.\n\n2. Background Music & Beat-Synchronized Sound Design\n\nThe entire soundtrack consists exclusively of instrumental music and sound effects. No singing, narration, dialogue, or human vocals.\n\nThe rhythmic accents must be exceptionally distinct and precisely synchronized with the character's performance.\n\n0–10s: A delicate, crystalline music-box melody accompanied by playful xylophone notes, evoking an innocent, whimsical fairy-tale atmosphere. A bright, bell-like chime marks every 2.5-second interval.\n\n10–12s: The music-box melody suddenly becomes detuned and distorted. Its tempo stretches and slows unnaturally, while a deep, ominous drone gradually emerges underneath.\n\n12–13s: A harsh vinyl record scratch abruptly cuts off the music, followed by half a second of absolute silence. A single, thunderously heavy heartbeat then strikes: THUMP!\n\n13–23s: A devastating, earth-shattering dark bass drop erupts, transitioning into an intensely oppressive dark electronic trap soundtrack, featuring piercing string glissandos, distorted sub-bass, and powerful timpani percussion. A sharp, crushing drum impact lands every 2.5 seconds.\n\n23–25s: All percussion abruptly stops with one final cold, sharp impact, leaving only a low, eerie, lingering string resonance.\n\n3. Detailed 25-Second Beat-Synchronized Performance Choreography\n\n0–2.5s | Crystalline Introduction — Innocent Little Bunny\nAs the sweet music-box melody begins, the character looks directly into the camera under bright, warm studio lighting.\n\nHer eyes are wide, clear, and luminous. The corners of her lips gently curl upward into a delicate smile. She blinks twice with exaggerated innocence and curiosity, radiating an utterly harmless, pure, and endearing charm.\n\n2.5–5s | Bright Chime — Exaggerated Sweet Head Tilt\n\nPrecisely on the crystalline chime, she playfully tilts her head dramatically to the left.\nHer expression instantly blossoms into an exceptionally radiant, wide, toothy smile. Her eyes and eyebrows curve into joyful crescents, conveying pure happiness, warmth, and complete vulnerability.\n\n5–7.5s | Playful Rhythmic Accent — Adorable Cheek-Cupping Pose\n\nFollowing the playful musical beat, she turns her head slightly toward the right.\n\nBoth hands rise naturally, with her fingertips gently resting along the lower edges of her cheeks, framing her face in an adorable cheek-cupping gesture.\nShe dramatically puckers her lips into a playful pout, followed by an exaggerated, cheerful blink. Her expression becomes overwhelmingly cute and sweet.\n\n7.5–10s | Ascending High Notes — Delighted Mouth-Covering Laughter\n\nAs the music-box melody rises in pitch, both hands move naturally upward to gently cover her mouth.\n\nHer eyes become even brighter and more expressive, curving into delighted crescents. Her shoulders sway playfully with her excitement.\n\nShe appears to be laughing silently with overwhelming sweetness, innocence, and delicate vulnerability.\n10–12s | Distorted, Slowing Music Box — The Smile Gradually Dies\n\nThe music-box melody suddenly becomes unsettlingly detuned and slows to an unnatural tempo.\n\nHer hands gradually lower and disappear from the frame.\n\nHer radiant smile abruptly freezes, then slowly fades, as though every trace of warmth is being drained from her face, frame by frame.\n\nThe tenderness in her eyes disappears completely, replaced by a hollow, cold, emotionless stare.\nHer head slowly returns to an upright, centered position as she locks her gaze directly onto the camera without blinking.\n\nThe emotional transition should feel deeply unsettling, as if an entirely different personality is emerging beneath the same face.\n\n12–13s | Record Scratch & Heavy Heartbeat — Menacing Head-Lowering Anticipation\n\nAs the piercing record scratch cuts into absolute silence, the studio lighting rapidly darkens.\n\nShe suddenly lowers her forehead and deeply tucks her chin toward her chest in one sharp, deliberate movement.\n\nHer hair falls naturally along the sides of her face, without obscuring her eyes or facial features.\n\nFrom beneath her lowered brow, she fiercely raises her gaze toward the camera. Her dark, icy eyes lock onto the lens with an intensely threatening stare.\n\nThe atmosphere becomes dangerously tense, as though something sinister is about to erupt.\n13–15.5s | Explosive Bass Drop — Violent Head Lift & Sinister Grin\n\nAt the exact instant the earth-shattering bass drop erupts and the cold, dramatic lighting snaps into place, she sharply raises her chin and throws her head slightly backward.\n\nHer previously harmless expression completely shatters, revealing an aggressively exaggerated, sinister grin.\n\nOne corner of her mouth pulls dramatically upward into a wicked, asymmetrical smile. Her brows lower intensely, while her eyes radiate arrogance, menace, and unrestrained confidence.\n\nThe transformation must feel sudden, explosive, and psychologically striking, achieved entirely through acting, facial expression, and lighting.\n\n15.5–18s | Crushing Drum Impact — Unsettling 45-Degree Head Tilt & Obsessive Stare\n\nPrecisely on the heavy drum impact, she tilts her head dramatically to one side at nearly 45 degrees, with an eerie, unsettling elegance.\nHer eyes suddenly widen to an almost obsessive intensity, yet remain completely devoid of warmth.\n\nA dangerous, disturbingly delighted smile lingers across her lips.\n\nShe maintains unwavering eye contact with the camera, staring with predatory focus, as though she has just locked onto her prey.\n\n18–20.5s | Piercing Strings & Heavy Beat — Lip Wipe, Raised Eyebrow & Contempt\n\nIn synchronization with a piercing string accent and heavy drum strike, she slowly raises one hand.\n\nWith the outer edge of her thumb, she casually and provocatively brushes across the corner of her lips before naturally lowering her hand.\nAt the same time, one eyebrow rises dramatically, and her chin lifts with arrogant superiority.\n\nShe looks down toward the camera with an intensely contemptuous, dismissive villainous expression, as though everything before her is beneath her.\n\n20.5–23s | Escalating Percussion — Intimidating Forward Lean & Unhinged Villainous Laughter\n\nAs the percussion becomes increasingly rapid and intense, she noticeably leans her shoulders and upper body toward the camera, dramatically increasing her intimidating presence.\n\nHer eyes narrow sharply, revealing a fleeting glimmer of dangerous amusement.\n\nShe then tilts her head slightly backward and erupts into an exaggerated, unrestrained, chilling villainous laugh.\nThe laughter must remain completely silent, conveyed exclusively through facial expressions, mouth movements, eye intensity, and natural shoulder movement.\n\nHer smile is wildly expressive, while her gaze remains razor-sharp and threatening.\n\n23–25s | Final Cold Impact — Instant Emotional Shutdown & Icy Freeze\n\nAt the exact moment of the final sharp, cold impact, every trace of her unhinged laughter disappears instantaneously.\n\nHer head slowly returns to a perfectly centered, upright position.\n\nHer face becomes almost entirely expressionless.\nHer gaze pierces directly into the camera like an icy blade, with only the faintest suggestion of menace lingering at the corners of her lips.\n\nHold this cold, intimidating, nearly motionless expression until the final frame, while the eerie string resonance gradually fades away.\n\n4. Strict Constraints & Negative Prompt\n\nOnly one character in one continuous frame. No split screens, collages, grids, multi-panel layouts, or picture-in-picture effects.\n\nMaintain absolute character consistency throughout the entire video: the same face, facial structure, facial features, hairstyle, outfit, and identity.\n\nNo facial morphing, identity drift, flickering, anatomical distortion, or inconsistent facial proportions.\n\nThe dark emotional transformation must be achieved exclusively through exaggerated facial acting, eye expressions, body language, and cinematic lighting.\nDo not introduce blood, masks, supernatural transformations, demonic facial features, exaggerated special-effects makeup, or additional accessories.\n\nThe character's hair must remain consistent with the reference image and must not obscure important facial features.\n\nLocked-off camera throughout. No zooming, dolly movements, panning, tilting, camera shake, cuts, or scene transitions.\n\nMaintain a clean, solid-color studio background, transitioning only from pale gray-white to deep, cool charcoal gray through lighting changes.\n\nAll hand gestures must be anatomically correct, with five naturally formed fingers on each hand.\n\nCheek-cupping, mouth-covering, and lip-wiping gestures must feature realistic physical contact, without clipping, intersecting geometry, or fingers merging into the face or lips.\n\nAll facial movements must remain anatomically plausible, even when expressions are highly exaggerated.\n\nEvery major expression change, head movement, gesture, and lighting transition must be precisely synchronized with its designated musical beat or sound effect.\nNo dialogue, speech, audible laughter, human vocalizations, voice-over, singing, or lyrics.\nInstrumental music and sound effects only.\nNo subtitles, captions, watermarks, logos, typography, or any on-screen text.\nOverall Creative Direction: An extreme transformation from disarming, fairy-tale sweetness to cold, psychologically intimidating villainous charisma. Prioritize photorealism, expressive facial acting, impeccable character consistency, explosive rhythmic synchronization, cinematic lighting, and a deeply unsettling emotional contrast — all within a single uninterrupted 25-second close-up shot.",
+    "likes": 125
+  },
+  "2129975796445970693": {
+    "status": "found",
+    "creator": "alibaba_cloud",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/2129975625544814592/pu/img/EDUBLfGJtkQid_gf.jpg",
+        "url": "https://video.twimg.com/ext_tw_video/2129975625544814592/pu/vid/avc1/1280x720/X1VTl-jXUHOfZb_r.mp4?tag=12",
+        "duration": 168.88,
+        "width": 3840,
+        "height": 2160
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 217
+  },
+  "2129977577762894143": {
+    "status": "found",
+    "creator": "PJaccetturo",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129977207040978952/img/3Ij6jmY9Olb5UK3_.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129977207040978952/vid/avc1/1920x816/3FwTzZosB6vjy_Bt.mp4?tag=29",
+        "duration": 115.333,
+        "width": 1920,
+        "height": 816
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 1057
+  },
+  "2129977593625784754": {
+    "status": "found",
+    "creator": "PJaccetturo",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129833282443595777/img/jY0CzaPHCaSGrg8x.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129833282443595777/vid/avc1/2206x946/S6hccrbPvb1CElqx.mp4?tag=29",
+        "duration": 15.061,
+        "width": 2206,
+        "height": 946
+      }
+    ],
+    "language": "en",
+    "prompt": "[DEATH - SHOW ME - P1 SC2-A - EXT. HOSPITAL GARDEN, LATE AFTERNOON, GOLDEN BACKLIGHT - THE FLOWER - 15s - 4 SHOTS, \nCAMERA B DOLLY AND SLIDER, ANAMORPHIC, 180 RULE, NEW ANGLE EVERY SHOT - v2]\n@Image1 - Death. Character appearance only. Ignore the grey background, split panels and the wooden staff.\n@Image2 - Jessie, age 7. Character appearance only: exact face, freckles, soft pink knit beanie, lavender pajamas with white piping, cream knit cardigan, white hospital wristband on her RIGHT wrist. Ignore the white background and split panels.\n@Image3 - Hospital garden. Environment and layout only, never copy framing: red-brick hospital wing, one big shade tree, a green park bench under it, mown lawn, flower beds.\n@Image4 - The daisy. Its exact look and setting only: a single daisy with pure white petals and a yellow centre on a thin stem, alone in the grass. The petals stay pure white in every shot, never tinted orange or gold by the sunlight.\n@Image5 - Lighting and grade reference only, never copy framing or the child in it: low warm sun behind the tree, rim light, glowing grass. Her hair in this image is not used; Jessie always wears the pink beanie.\n@Image6 - IV pole with a fluid bag. Prop appearance only. Ignore the white background and the figure.\n@Image7 - Scythe. Prop appearance only. Ignore the grey background and the figure.\nLOOK: Real 35mm film, daylight-balanced 250-speed colour negative grain; photographed, never rendered, never CGI. Native 21:9, 2.39:1, vintage 2x anamorphic, rectilinear, each lens locked for its whole shot, wide open. Elongated VERTICAL oval highlights on the sun glints through the leaves; edge falloff, gentle barrel curve, natural vignette, soft halation around the sun. \nFLARE LOCK: at most one faint thin warm-orange horizontal streak off the sun, SHOT 1 only, kept high in the leaves above both characters, never crossing a face, Death's skull or his hood. SHOTS 2, 3 and 4 have no flare at all.\nLIGHTING: Grade of @Image5. One source: the low late-afternoon sun just above the horizon, behind the tree and behind both characters. Contre-jour: warm rim light on the edge of Jessie's beanie, cardigan and cheek, and on the edge of Death's hood and skull; the sides of them facing camera sit in soft warm shade, faces still readable with catchlights. The grass glows backlit, pollen and dust float in the sun shafts. Never flat midday light, never overcast.\nREALISM: Real child's skin, pores, freckles, slightly pale, tired eyes that are brighter today. Real lawn with clover and uneven blades. Death is real weathered bone and worn, dusty black velvet that drags in the grass.\nGEOGRAPHY AND 180 LOCK: The daisy grows alone in the lawn between them. Jessie crouches on frame LEFT of the daisy, her IV pole standing beside her on her left, her left hand holding it. Death crouches on frame RIGHT of the daisy, facing her across it, his long frame folded awkwardly onto his heels, robe pooled on the grass. The tree and the sun are behind them, centred between them. The camera stays on the open-lawn side of the line between Jessie and Death for every shot and never crosses: Jessie always looks frame RIGHT, Death always looks frame LEFT. Nobody switches places.\nPROPS LOCK: Exactly ONE daisy, ONE IV pole, ONE scythe. The scythe from @Image7 lies flat in the grass behind Death, set down and forgotten, never held in this scene. The IV line runs from the bag down to the back of her right hand.\nCONTINUITY LOCK: Exactly ONE Jessie and ONE Death, never doubled, no other people, no nurses, no patients on the bench. Death's eye sockets stay dark; nothing glows. Death's skull is rigid bone: no jaw movement, no facial expression.\nCOSTUME LOCK: Jessie as @Image2 with the pink beanie on in every shot. Death as @Image1 with the hood up, every shot.\nCAMERA B, ABSOLUTE: Photoreal live-action cinema, native 21:9, 2.39:1, vintage 2x anamorphic. Coverage across focal lengths: 35mm (63 degree FOV) wide, 85mm (29 degree) close-ups, 50mm (47 degree) two-shot. Smooth dolly and slider, a gentle handheld breath, no shake. Every shot finds a NEW perspective, a different height, distance and axis, never a similar angle twice. 180 RULE as above; screen direction holds across every cut. Motivated rack focus. No zoom. HARD CUTS. No cloning.\nBRIEF: Jessie, 7, is finally well enough to go outside. Death has followed her out, the way he follows her everywhere now, still unsure why he hasn't taken her. She is showing him something; he doesn't know what a flower is for. When he copies her and smells it, it is the first thing he has ever smelled, and it stops him. The audience feels wonder, then warmth, with a small laugh at how seriously he does it. Register: gentle, sunlit, tender, lightly comic, never cute, never horror.\nWHO IS WHO: Jessie, the small girl in the pink beanie and cream cardigan, always frame LEFT. Death, the hooded skeleton in the black robe, always frame RIGHT.\nVOICES (text only): JESSIE: a small, clear seven-year-old voice, soft and a little hoarse from the hospital, bright and matter-of-fact, the way a child gives instructions; never precocious, never theatrical.\nDIALOGUE LOCK: this one line is the only speech in the clip, exactly as written, no ad-libs, spoken in SHOT 4:1. Jessie: English: {Come back tomorrow. We'll do another thing.}Death never speaks.\nACTING TASK:Jessie - GOAL: teach her visitor something good. OBSTACLE: he is stiff and doesn't get it. TACTIC: show him, then wait for him to copy her. Her eyes check his reaction the whole time. Natural blinking, small swallows, breath visible in her shoulders.\nDeath - GOAL: understand what she is doing. OBSTACLE: he has never had a body that feels anything. TACTIC: copy her exactly, slowly and seriously, like a student. His acting lives in posture, hesitation and his hands: a pause before he leans in, a small held stillness after. No skull turns except where written, no nods, no tilts.\nSHOT 1 (0-4s) - THE FLOWER - WIDE, 35mm, 63 degree, LOW at lawn level from the open-lawn side, three-quarter view toward the tree and the sun, a slow lateral slider drift. Everything visible in the very first frame: Jessie crouched on frame LEFT holding her IV pole, Death crouched on frame RIGHT facing her, the single daisy in the grass between them, the scythe lying in the grass behind Death, the tree, bench and brick hospital wing behind them, the sun low behind the tree. Focus locked on the daisy and Jessie, camera 3 m away; blades of grass in the foreground melt into soft blur. Jessie leans in toward the daisy and points at it with her free hand. Death looks down at it, uncertain.\nSHOT 2 (4-7s) - SHE SMELLS IT - CLOSE-UP, 85mm, 29 degree, at her eye level from slightly in front of her, a slow push on the slider. Focus locked on her face and the daisy, camera 1.2 m away; the sun behind her blooms into soft halation and vertical ovals in the leaves. In order, each step its own beat: she bends to the daisy; her eyes close; she takes one slow deep breath in through her nose; a small satisfied smile; her eyes open and flick frame RIGHT to Death, checking that he is watching.\nSHOT 3 (7-11s) - HE COPIES HER - MEDIUM CLOSE-UP, 85mm, 29 degree, LOW at flower height on the near side, looking slightly up at Death across the soft daisy in the foreground, a slow lateral dolly. Focus starts on the daisy, then racks to his skull as he leans in. A thin warm rim on the edge of his hood and cheekbone; the daisy's petals stay pure white. In order, each step its own beat: Death hesitates; he leans down, stiff and careful, his whole body folding toward the flower; his skull stops a few centimetres above it; his robe shoulders rise once, slowly, with an exaggerated inhale; then he goes completely still. A long held beat: the first thing he has ever smelled. His bony fingers on his knee curl very slightly. Pollen drifts across the backlight.\nSHOT 4 (11-15s) - COME BACK TOMORROW - TWO-SHOT, MEDIUM, 50mm, 47 degree, at their crouched height from a new axis further round on the open-lawn side, a very slow dolly push. Focus on both, camera 2.5 m away; the daisy sits soft in the low foreground between them, the sun flaring warm behind the tree. Death is still bent over the daisy, motionless; a thin warm rim of sun runs along the top of his skull and brow so the skull reads clearly inside the hood, never lost in shadow. Jessie watches him, delighted, then says line 1, bright and simple, as if it is obvious: English: {Come back tomorrow. We'll do another thing.} Death slowly lifts his skull from the flower and turns it a little toward her, frame LEFT. He does not answer. Hold on the two of them crouched in the grass.\nSOUND: <light breeze through the leaves>, <distant birdsong>, <faint hospital air-conditioning hum from the brick wing>, <grass brushing against velvet as Death folds down>, <her soft breathing and one deep sniff>, <his long slow inhale, dry and quiet>, <the IV bag tubing tapping the pole>. No music, no score, no subtitles, no on-screen text.\nSTRICTLY EXCLUDE: no other people; no Death speaking; no jaw or skull animation beyond the written head lift; no scythe in his hands; no beanie removed; no extra flowers picked or held; no second daisy; no readable text anywhere; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.",
+    "likes": 13
+  },
+  "2129977597060960366": {
+    "status": "found",
+    "creator": "PJaccetturo",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129833334721376256/img/rOJT8ofodxqDNnzS.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129833334721376256/vid/avc1/2206x946/yYK04Ci4OXGBwuhH.mp4?tag=29",
+        "duration": 14.058,
+        "width": 2206,
+        "height": 946
+      }
+    ],
+    "language": "en",
+    "prompt": "[DEATH - SHOW ME - P2 SC4-C - EXT. GARDEN WEDDING DANCE FLOOR, NIGHT, STRING LIGHTS - LATE 20s WEDDING - 10s - 4 SHOTS, HANDHELD, ANAMORPHIC, 180 RULE, NEW ANGLE EVERY SHOT - v2]\n@Image1 - Death. Character appearance only. Ignore the grey background, split panels and the wooden staff; no staff or scythe in this scene.\n@Image2 - Jessie, late 20s, the bride. Character appearance only: exact face, long light brown hair half up, simple white lace wedding dress, short veil. Ignore the white background and split panels.\n@Image3 - Garden wedding venue at night. Environment and layout only, never copy framing: wooden dance floor under rows of warm string lights, trees and a white tent at the edges, deep night beyond.\n@Image4 - Lighting, grade and mood reference only, never copy framing or the people in it.\nLOOK: A frame from a large-budget live-action feature, photographed, never rendered, never CGI. Native 21:9, 2.39:1, vintage 2x anamorphic glass, wide open, shallow depth of field. Elongated VERTICAL oval bokeh on every string-light bulb behind them; edge falloff, gentle barrel curve, natural vignette, soft halation on the bulbs. Real 35mm film, tungsten-balanced 500-speed colour negative grain.\nLIGHTING: Grade of @Image3 and @Image4. Night. The only light is the warm string lights overhead and around the floor, a soft warm top light on faces, a warm rim on Jessie's veil and on the edge of Death's hood and skull, deep dark beyond the lights. Faces readable with catchlights. Never flat, never daylight.\nREALISM: Real skin, freckles, flushed happy cheeks, a few loose strands of hair. Real lace and tulle with weight. Guests are soft, dark, out of focus shapes dancing in the background, never sharp, never looking at camera. Death is real weathered bone and worn black velvet.\nGEOGRAPHY AND 180 LOCK: Jessie is always frame LEFT of Death, Death always frame RIGHT. He starts at the dark edge of the dance floor; she comes to him and pulls him into the light. The camera stays on the dance-floor side and never crosses: screen direction holds across every cut.\nCONTINUITY LOCK: Exactly ONE Jessie and ONE Death, never doubled. Background guests stay soft and anonymous; no one reacts to Death. Death's eye sockets stay dark; nothing glows. Death's skull is rigid bone: no jaw movement, no facial expression.\nCOSTUME LOCK: Jessie as @Image2. Death as @Image1, hood up.\nCAMERA, HANDHELD THROUGHOUT: Photoreal live-action cinema, native 21:9, 2.39:1, vintage 2x anamorphic. Real operator-held camera moving among the dancers like a wedding shooter: constant organic shake and breathing, a slight bob with the operator's steps, quick imperfect reframes that land a beat late, focus that hunts and breathes. Never locked off, never gimbal-smooth, never violent. Lenses: 35mm (63 degree FOV) wide, 50mm (47 degree) medium, 85mm (29 degree) close. Every shot a NEW perspective. HARD CUTS. No zoom. No cloning.\nBRIEF: Her wedding, late twenties. Death has been at every big moment of her life, always at the edge. Tonight she won't let him stay there. She drags him onto the dance floor, and he is terrible at it: he steps on her feet the whole song, and she doesn't care. Register: warm, romantic, gently comic, never horror.\nWHO IS WHO: Jessie, the bride in white, frame LEFT. Death, the hooded skeleton in the black robe, frame RIGHT.\nDIALOGUE: None. Nobody speaks.\nVOICE: Jessie only, never words: a delighted laugh when he steps on her foot.\nACTING TASK:Jessie - GOAL: get him into her life, properly, tonight. TACTIC: take both his hands and walk backwards, pulling, smiling at him until he gives in.\nDeath - GOAL: stay out of the way. OBSTACLE: she won't let go. TACTIC: lean back and resist politely, then give up and dance stiffly, watching his own feet, getting it wrong with great concentration.\nSHOT 1 (0-3s) - WIDE, 35mm, 63 degree, handheld at chest height from the edge of the crowd, only one soft out-of-focus shoulder at the very edge of frame, guests dancing with their backs mostly to camera. Everything visible in the first frame: the dance floor under the string lights, soft guests dancing, Death standing alone at the dark edge of the floor at frame RIGHT, half out of the light. Jessie, frame LEFT, in her dress, sees him and starts toward him.\nSHOT 2 (3-5.5s) - MEDIUM, 50mm, 47 degree, handheld at the edge of the floor, a new axis. Focus on their hands. Jessie takes both of his bony hands in hers and leans back, pulling. Death leans back the other way, resisting, then lets himself be pulled one stiff step into the light.\nSHOT 3 (5.5-7.5s) - CLOSE, 85mm, 29 degree, handheld at floor level among the feet, the wooden boards and string-light reflections in the soft foreground. Her white satin shoes and the hem of her dress; his heavy dark boot under the black robe lands squarely on top of her satin toes and presses down; her foot jerks and lifts.\nSHOT 4 (7.5-10s) - TWO-SHOT, MEDIUM CLOSE, 50mm, 47 degree, handheld from one side only with small drifts, never circling, string-light bokeh behind. Jessie stays frame LEFT and Death frame RIGHT for the whole shot. She winces, then bursts out laughing and keeps dancing with him, her hand on his shoulder. Death looks down at his feet, then at her, and keeps going stiffly. Hold.\nSOUND: <the murmur of a party>, <glasses clinking somewhere>, <shoes shuffling on wooden boards>, <a soft thud of his boot>, <her surprised laugh>, <velvet and tulle brushing>. No music, no score, no subtitles, no on-screen text.\nSTRICTLY EXCLUDE: no guest looking at Death or at camera; no sharp background faces; no words; no kiss; no scythe or staff; no readable signs; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.",
+    "likes": 6
+  },
+  "2129983974374298028": {
+    "status": "found",
+    "creator": "morphedai",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129983865041072128/img/xBDEkCSAO4nemVFF.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129983865041072128/vid/avc1/1080x1920/pNGy4cZN5I4CEMz1.mp4?tag=29",
+        "duration": 15.041,
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 1
+  },
+  "2129986368831197639": {
+    "status": "found",
+    "creator": "morphedai",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129986292809404416/img/8hltm0hLFrrTPa7g.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129986292809404416/vid/avc1/1280x720/ob7mWGaBdOHMKxqB.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 0
+  },
+  "2129991220868813283": {
+    "status": "found",
+    "creator": "simonecanciello",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129991178175074304/img/KqSvXZc1FVFRm6hH.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129991178175074304/vid/avc1/720x1280/kj39UJMcnF4if96E.mp4?tag=29",
+        "duration": 10.03,
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "language": "en",
+    "prompt": "Create a hyper-realistic 10-second vertical 9:16 fitness video featuring the woman from {image1}.\n\nUse {image1} as the exclusive reference for her identity, facial features, body proportions, skin texture, hairstyle and outfit.\n\nSetting: a real commercial gym with dark walls, black rubber flooring, silver exercise machines, mirrors and slightly harsh overhead lighting.\n\n0:00–0:03.7: Medium shot. She stands sideways, gradually rotates her torso toward the camera, slightly lifts her tank top and points toward her obliques while naturally contracting her abs.\n\n0:03.7–0:08.2: Hard cut. She holds a black dumbbell in one hand, raises her opposite arm above her head and performs controlled lateral bends with realistic muscle contractions and weight distribution.\n\n0:08.2–0:10: Hard cut to a wider shot. She places her free hand behind her head and performs another lateral bend. End naturally mid-movement.\n\nVisuals: authentic iPhone footage, natural skin pores, subtle perspiration, realistic muscle movement, imperfect framing, natural shadows and clothing deformation. Maintain consistent character identity across all shots.\n\nAudio: realistic gym ambience, distant machines, metallic weight clinking, ventilation, clothing rustling and natural breathing.\n\nNo dialogue, music, captions, beauty filters, cinematic effects or artificial skin smoothing.\n\nThe result must look like genuine smartphone footage of a real fitness influencer.",
+    "likes": 495
+  },
+  "2129996935050539457": {
+    "status": "found",
+    "creator": "EricKerArt",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129996148366602242/img/nsvdEpkQ0SubeSsR.jpg",
+        "url": "https://video.twimg.com/amplify_video/2129996148366602242/vid/avc1/1280x720/INdHDKgb1HC_b5Xk.mp4?tag=29",
+        "duration": 30.041,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "Sunny late summer afternoon on a narrow coastal footpath in Brittany, France, winding along the top of a cliff through bright yellow blooming gorse and heather. Deep blue sky with a few white clouds, sparkling turquoise sea below, pink granite rocks, warm golden natural light, gentle sea breeze moving the gorse. Shot on 16mm film with natural grain, warm natural colors, 1990s French auteur cinema style, no music. \nCamera: handheld throughout, operated by a single camera operator walking with the actors, slight natural sway and small breathing movements, loose documentary framing, never stabilized. Multiple cuts between angles: walking shots from the front and from behind on the path, two-shots, over-the-shoulder shots, and closer shots on their faces, edited with the rhythm of the conversation.\nAll dialogue is spoken in French, with natural native French pronunciation, a relaxed conversational rhythm and clear diction.Characters: MARGOT, a 25-year-old French woman with shoulder-length chestnut hair blowing in the wind, wearing a navy and white striped sailor sweater and light beige trousers, canvas espadrilles. LÉO, a 23-year-old French man with short dark tousled hair, wearing a loose white linen shirt with rolled sleeves and grey trousers, hands in his pockets, canvas espadrilles.Margot and Léo walk one behind the other along the narrow path between the gorse bushes, then side by side when the path widens.\nMARGOT (curious, teasing, in French): \"Alors, Solène ? Tu l'as rappelée ?\"\nLÉO (evasive, in French): \"Non. Elle voulait aller à Bréhat samedi. Mais samedi, Claire arrive par le train de quatorze heures.\"\nMARGOT (amused, precise, in French): \"Donc tu vas chercher Claire à la gare, et tu penses à Solène tout l'après-midi.\"\nLÉO (defensive, in French): \"Je n'ai pas dit ça.\"\nMARGOT (casually, without looking at him, in French): \"Et si Claire ne venait pas ?\"Léo stops walking on the path.\nLÉO (in French): \"Pourquoi tu dis ça ?\"\nMARGOT (turning back to him, calm, in French): \"Elle m'a appelée hier soir.\"Silence. \nLéo stands still among the yellow gorse, stunned, the wind in his hair. Margot gives him a small enigmatic smile, turns and keeps walking ahead along the cliff path. Léo watches her go, then slowly follows. The final image lingers on the two figures on the winding path above the sea.\nNatural acting, realistic gestures and subtle facial expressions, spontaneous and talkative mood. Live direct sound: sea breeze in the microphone, distant waves crashing below, seagulls, insects buzzing in the gorse, footsteps on the dry path.",
+    "likes": 19
+  },
+  "2130007220029198754": {
+    "status": "found",
+    "creator": "akxstcyy",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130001984430456833/img/-xKM5i9noGuxvouW.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130001984430456833/vid/avc1/1080x1918/wRR4CZ02F3g-YnMj.mp4?tag=29",
+        "duration": 5.038,
+        "width": 1080,
+        "height": 1918
+      }
+    ],
+    "language": "en",
+    "prompt": "Create a raw 5-second vertical 9:16 iPhone front-camera video of the young woman from {image1}.\n\nUse {image1} as the sole reference for her face, skin pores, hair, necklace, nose stud, and pink lace tank top.\n\nSetting: casual bedroom with warm off-white walls, dark curtains, and soft ambient indoor lighting. Slight handheld camera tilt.\n\n0:00-0:01.8: Close-up selfie angle. She looks casually into the lens, tilts her head slightly, and rests her cheek on her hand with a relaxed expression.\n\n0:01.8-0:03.5: She drops her hand, cracks a subtle knowing smile, and tucks a strand of hair behind her ear while glancing down and back up.\n\n0:03.5-0:05.0: Slight natural phone wobble as she shifts posture, parts her lips softly, and holds eye contact with a faint smirk.\n\nVisuals: authentic iPhone front-camera grain, natural bedroom shadows, slight low-light softness, realistic hair physics. No studio lighting, no beauty filter, no plastic skin, no captions or text.\n\nAudio: subtle room tone and light clothing movement.",
+    "likes": 205
+  },
+  "2130008117144592696": {
+    "status": "found",
+    "creator": "hckinz",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130001258396409856/img/CClHjYkKtIbBi2TB.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130001258396409856/vid/avc1/1920x1080/ZV74natfi86dcE9U.mp4?tag=29",
+        "duration": 45.055,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "PEEL ME OFF THE WALL / Millennium Laser Records\n45-Second Commercial Music Video | Director's Cue Lines\nGenerate a 45.00-second, 3840×2160, 16:9, 24fps music video for a four-member K-pop girl group. The characters are four original adult Asian women. @Audio1 is placed at zero point, driving the dance and visible lip movements at the original speed and audio. The camera focus is full-frame equivalent. All timecode is in minutes:seconds:frames, with the rightmost frame being the first frame of the next shot; frame numbers start from 0.\nWhen generating each shot, input the overall control for this version along with the \"screen\" and \"editing\" for that shot. Use the same reference set for the same character, stage, and title. Multiple frames can be generated for adjacent shots to overlap and edit together; the delivery length is trimmed according to the in/out points in the table. Eye contact, micro-expressions, quick steps, and the position of light spots can be added within the frame. Lyrics follow the uploaded audio track; device noise or flash is only lightly addressed.\nWhoever owns the camera decides who's in the group photo.\nA. Black bangs, short leather jacket, and square-toed boots; B. Platinum short hair, silver jacket, and ice blue narrow-rimmed glasses; C. Dark brown wet hair, bone white top, and pink resin bracelet; D. High ponytail, wide-leg pants, and chrome silver star clip.\nA walk-in transparent CD case was set up, with a record stand in front of the wall; the main camera used a 16:9 aspect ratio to shoot full-body shots, while B's MiniDV provided a 4:3 internal frame. The photos in the photo booth were taken from the real expressions reflected in the mirror. The rainbow colors moved along the edges of the object, while the eyes and skin tones remained clear.\nThe hand holding the DV, the lid hinge, and the hot powder pull tab on the upper right corner should all be on the same side. Synchronize the fluorescent and silver film tracking only with the necessary props; character expressions, minor mistakes in the DV footage, and selfie positioning can be improvised.\nPlace the existing chrome silver label original on the viewer's side. Ensure it remains intact and legible. When peeling it off, simultaneously output the adhesive backing and contact shadow, leaving the original scratches on the box lid in place.\nEditing anchor points: 16.208 seconds F389 Low frequencies thin out, hands and eyes take over the picture / 25.417 seconds F610 A foot lands, the stage or shadow changes accordingly / 44.750 seconds F1074 The last corner of the sticker pops off\n01 Pink Pulling Ears 00:00:00 — 00:02:00 48 frames / 2.000 seconds\nThe footage is taken at 100mm macro, with the lens sliding horizontally parallel to the transparent CD case lid. Scratches only become visible when a narrow white strip of light sweeps across them; the focus first shifts to the upper right corner where the hot pink pull tab is raised by one millimeter, then moves to A on the inside of the lid. The lid is flipped up from the hinge, and B, reflected in the image, is holding an ice-blue MiniDV.\nThe music is edited starting from frame 0. A pink pull ear flashes by, leaving a spatial memory for the end credits; the edge of the box lid moves upwards out of the frame, and the next shot enters from the same side.\n02 Album liner notes (shot 00:02:00 — 00:04:06) 54 frames / 2.250 seconds\nThe image is a 35mm side view, medium close-up, showing A's square-toed boots descending along the spine of the ice-blue box. The real person's black leather jacket overlaps with the shoulder line printed on the silver inner page, except that the boot toes detach from the paper's outline when they touch the ground. In the background, B raises the DV camera from her waist; a soft light illuminates A's glance at her, with a bright silver reflection remaining on the side of her face.\nThe editing uses the rebound of the boot tip to cause the camera to pan upwards. The moment B raises the viewfinder, she cuts to her 4:3 in-camera shot along the same line of sight.\n03 My friend bumped the camera and it tilted. 00:04:06 — 00:06:07 49 frames / 2.042 seconds\nScene B is a 4:3 MiniDV subjective shot, with deep indigo on both sides of the frame. A short servo zoom pushes from A's boot tip to her eyes, and A smiles as she catches the current lyrics. D's silver star clip approaches the fisheye lens from the right side, and she tilts her head to squeeze into the frame, briefly obscuring half of A's shoulder.\nBefore D exits, he instructs B to place the DV camera on the transparent stand beside the round platform, leaving his hands free to enter the synchronized dance. The star clip blooms into a frame of cool white highlight in its original position, with the main camera positioned on the same side of D's shoulder.\n04 Shoulder-to-shoulder movement (8 counts) 00:06:07 — 00:11:02 115 frames / 4.792 seconds\nThe image is a 28mm frontal 16:9 full-body shot. D is at the tip of a circular record stand, B and C are offset on either side, and A is still on the inner edge. D's right hand hooks onto his left shoulder, his elbow is extended horizontally, he steps forward, claps his hands in front of his chest, flips his wrist outward, and steps back, lowering his hips. The four figures complete one set of eight counts, with A initially only following along with his shoulders and toes. Ice-blue rim lighting separates the four bodies from the side, while soft lighting on their faces remains in the same direction.\nThe editing fixes the three clear points of contact—the heel of the palm, the foot, and the gaze—following the original sound. The eighth beat maintains the composition, and D's open palm becomes the starting shape for the next shot.\n05 Headshot Singing Continuation 00:11:02 — 00:13:23 69 frames / 2.875 seconds\nThe image is fixed at a 75mm front view. D opens the ice-blue photo booth with her palm, and the camera stops outside the booth. B pushes down her narrow-rimmed glasses, C peers into the sharp focal plane from behind her shoulder, and D finally tosses out a ponytail; the figures enter and exit with half a step, singing along. As each person leaves, a thermal paper tray next to the booth displays a frame of their expression, with each person's face corresponding to a photograph.\nThe editing places the photo at the final shot of the action, while the printed strip continues its downward movement. The last frame leaves a blank space, cutting to the profile of A within the blank border.\n06 The Late Fourth Frame 00:13:23 — 00:16:05 54 frames / 2.250 seconds\nThe image, at 85mm, gently pans to A's profile. She is framed by a narrow window within a foreground acrylic box, while a printed portrait on the wall gazes straight ahead. A raises her eyes at the end of a realistic human voice, her left shoulder slightly lifting off the paper. On the right side of the image, C's translucent pink bracelet enters her field of vision, the acrylic refraction falling on her collar rather than her eyes.\nThe cut follows A's line of sight to C's hand. 16.2 seconds before, the push-in shot and busy graphics stop, and as the music thins out, a quiet two-person shot begins.\n07 One earphone 00:16:05 — 00:19:22 89 frames / 3.708 seconds\nThe scene is a 65mm level close-up of two people, keeping both faces readable. C takes off a silver wired earphone and hands it to A with her palm facing up. A pink resin bracelet slides down her wrist and stops at the base of her palm. A looks at the earphone first, then at C, takes the earphone and presses it to one ear; C takes a half step back, making room for her at the record player entrance. In the background, D's foot is still lightly tapping.\nThe editing of the background music, with its thinning low frequencies, leaves ample room for the shifting of gazes and the interplay of fingertips. The headphone cable falls between the two, tracing the curve of the line to the silver disc.\n08 Through the Silver Reflection 00:19:22 — 00:22:20 70 frames / 2.917 seconds\nThe image is a 50mm close-up. C's loosened headphone cord forms an arc at the bottom edge of the frame; this arc is matched with the grooves on the laser disc surface of the stage side wall. In the reflection, A walks from left to right, and the camera glides slightly along the bright edge of the disc, following her from the same side after passing through the reflection. The scene expands from the narrow box-ridge corridor to the entire circular stage.\nThe editing maintains spatial relationships with a continuous pacing. It allows a red-blue contrast that splits only along the edge of the highlight, and then immediately merges back together after A exits the acrylic.\n09 Just a Glimmer of Light 00:22:20 — 00:25:10 62 frames / 2.583 seconds\nThe camera uses a 24mm short jib arm positioned on the side of the record stand closest to point A. The opening shot is a full-body shot from a high angle, with points B, C, and D extending outwards along the grooves of the record stand, leaving a diamond-shaped front. The camera arm dips along the silver circular line and gently lifts the axis, ending with a side shot of point A's right boot close to the ground at the edge of the stand. The ground light is gradually obscured by the sole of the boot, leaving only a final line of cool white reflection.\nThe editing and music build up tension by narrowing the visible light, and gaps are still visible in the final frame. In the next shot, frame 610, the four people land, and the stage position remains unchanged.\n10 A enters the main screen 00:25:10 — 00:30:05 115 frames / 4.792 seconds\nThe shot is a 24mm low-angle full-body shot. In the first frame, A steps firmly, knees bent to bear weight; simultaneously, a bright line expands from the groove of a transparent record along the edge of the boot into a digital pulse. The camera pauses briefly as it lands, then stabilizes. A leads a series of eight shoulder taps, B and C step back to the side, and D opens his arms from the back; silver paper folds in the wind, and the four faces, hands, and boot soles remain clearly visible.\nEdit to approximately 25.40 seconds for a synchronized low-frequency return. The pulse's reflection naturally extinguishes; let the next camera movement begin from the direction of the wrist flick at point A.\n11. Surrounding Four-Color Refraction 00:30:05 — 00:34:03 94 frames / 3.917 seconds\nThe camera, positioned 32mm chest height, completes a 360° loop around A and the dance circle, as the four continue singing and dancing. A transparent box ridge passes through the foreground from near to far; only when it passes the edges of these solid objects do the hairpins and bracelets produce tri-color refraction. In the latter half of the loop, B moves to the side closer to the camera, picks up the DV camera from its stand, and extends it towards A. As they circle back to the starting position, A's hand falls into the foreground.\nThe editing can be slightly accelerated in the middle of the loop to preserve the peak of the arm movement and the actual landing speed. Match and cut to the circular lens mount of the camera body in B's hand.\n12 Changing Camera Operators 00:34:03 — 00:37:03 72 frames / 3.000 seconds\nThe camera pans at 50mm, showing B's narrow-rimmed glasses reflected on the DV's flip screen. A takes the camera from B, slips his right hand into the wrist strap, and flips the screen to face himself with his left. B steps from his original shooting position onto the record stand, facing his own lens for the first time; C pulls D in from behind.\nThe editing handover occurs at the short, abrupt end of the music. A's thumb touches the record button, switching to the new cameraman's 4:3 subjective shot, while B's steps remain consistent.\n13 This time all four characters are in the frame 00:37:03 — 00:40:13 82 frames / 3.417 seconds\nThe scene is a 4:3 wide-angle selfie. A extends her arm, first letting B take center stage, then subtly turns her wrist to include herself, C, and D. They move closer, their eyes sparkling, shoulders touching, gestures slightly off-center, as they finish singing the current phrase; allowing for a small, unexpected shot that steals the spotlight. The backlight of the small screen illuminates their eyes, and the pink strip lights in the distance always create a continuous ring of reflections.\nWith a flick of his wrist, Editor A paused the image briefly, framing a four-person shot. He then swept the bright edge of the die-cut photo paper across the edges of the frame, revealing the box lid and original sticker for the next shot.\n14 First time seeing the title clearly 00:40:13 — 00:42:00 35 frames / 1.458 seconds\nThe screen faces the transparent box with the lid locked. The Y2K logo is affixed to the audience side, occupying about two-thirds of the screen, and the two lines \"PEEL ME / OFF THE WALL\" are clearly visible; the metallic silver lettering, ice-blue border, and hot pink pull tab are located in the upper right corner. The eyes of four people are visible above the title. A's gaze moves from the audience to the pull tab; the scratch from the opening reappears on the same edge.\nFirst, carefully read the labels, then arrange the foreground hand to enter the frame from the right, following the line of sight of A. Maintain letter spacing and the plane of the box lid here.\n15. Tear the title off the screen 00:42:00 — 00:44:18 66 frames / 2.750 seconds\nThe camera locks on. From the viewer's perspective, a hand outside the glass pinches a pink pull tab and peels it off from the upper right to the lower left. First, the edges of the sticker are revealed, then the silver-gray adhesive backing and a small laser rainbow. The contact shadow slides to the left along the peeling boundary, and two lines of text bend along with the sticker. As the text is removed, A's outstretched palm and the entrances left by B, C, and D are revealed.\nThe editing speed follows the later musical phrases, leaving only the last corner of the tape attached at frame 1073. The master tape of the song is preserved, and any added friction sounds from the tape back are only subtle embellishments.\n16 You Come In Too 00:44:18 — 00:45:00 6 frames / 0.250 seconds\nThe scene maintains the same fixed shot. Finally, the plastic corner pops off in frame 1074, revealing A's outstretched hand in full, with his fingers in an inviting gesture; the four people smile and look into the eyes of the audience, while a faint silver light shines through the transparent box lid.\nThe camera maintains the inviting pose for the last five frames after editing, without adding any new actions. The screen cuts to black at 45:00.",
+    "likes": 33
+  },
+  "2130013025180733886": {
+    "status": "found",
+    "creator": "omidaziz",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130012079277162496/img/bQAIrFWReIe9HlAJ.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130012079277162496/vid/avc1/1280x1440/O8a4wnlAMaWKx7R-.mp4?tag=29",
+        "duration": 15.041,
+        "width": 1280,
+        "height": 1440
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 177
+  },
+  "2130017252460339235": {
+    "status": "found",
+    "creator": "Arvin010717",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130015972497252352/img/KVpfcY4YOekePUFq.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130015972497252352/vid/avc1/1280x720/Feax9gJ0gW4ZPNNv.mp4?tag=29",
+        "duration": 45.066,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "[STYLE LOCK]\n① Cinematic live-action Western European prestige drama, 35mm film look, 16:9 widescreen framing, naturalistic 24fps film cadence.\n② Grounded high-budget European architectural realism, weathered Tuscan limestone masonry, carved dark walnut doors, warm ochre lime-plaster walls, sheer cream linen cloths, antique framed canvases, tactile suede, linen, silk, and tailored wool garments, natural matte pore-level skin texture.\n③ Warm golden morning sunlight balanced against cool shaded limestone foyers and rich olive-ochre interior tones, subtle Kodak Vision3 250D film grain, organic photographic highlight roll-off.\n④ Single uninterrupted fluid Steadicam continuous camera movement for the entire 45 seconds weaving smoothly from courtyard through doorway and stone pillar into the grand hall, strictly zero hard cuts, zero jump cuts, zero dissolves, authentic physical momentum.\n⑤ Lighting Authority: Match the exact golden early-morning outdoor sunlight, cool shaded travertine foyer transition, and warm sun-drenched arched-window interior lighting of @[图片 3](image_3) throughout the entire 45-second continuous take. Warm low-angle golden morning sun filters across the courtyard linen cloths and onto the shoulders and hair of 朱利安; as the camera glides through the carved dark walnut doorway into the vaulted foyer, natural soft architectural daylight transitions smoothly into deeper warm-cool contrast; once past the limestone pillar into the restoration hall, bright warm golden morning light pours obliquely through the tall open arched French windows, carving crisp warm rim highlights along the auburn bun and oat-camel blazer of 索菲亚 and soft atmospheric depth across the oak table and dust motes. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters and the parchment letter strictly using the villa's authentic morning daylight.\n⑥ Realistic Western adult actor facial bone structures and nuanced restrained micro-expressions, zero plastic smoothing, zero artificial beauty filter.\n⑦ Authentic physical weight on billowing linen fabric, heavy walnut door swing, brass coffee tray balance, foreground passersby parallax, and crisp breaking of a red wax seal.\n⑧ Dialogue delivered in crisp, refined natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting through eyes, brow, and subtle posture shifts.\n[参考图锚定]\n- @[图片 3](image_3)：托斯卡纳石砌庭院、雕花深胡桃木大门、拱顶洞石门厅、粗大石灰岩立柱、阳光书画修复大厅、老橡木修复桌、古典油画与敞开拱形木窗的连贯建筑结构与晨光色温权威参考（仅锁定建筑材质与光色，camera angle defined by the shot text only）。\n- @[图片 1](image_1)：欧美男古画修复师朱利安（36岁）的面部身份、深棕微卷短发、浅淡短胡茬、琥珀褐眼眸、米白亚麻挽袖衬衫、焦糖棕麂皮马甲、深卡其西裤、左腕皮带表与深棕牛津靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按托斯卡纳庄园晨光环境重新受光，camera angle defined by the shot text only）。\n- @[图片 2](image_2)：欧美女拍卖总监索菲亚（39岁）的面部身份、栗红棕微卷低盘发、耳际细碎发丝、翠绿眼眸、酒红真丝立领衬衣、暖燕麦驼色细格纹西装外套、高腰深咖西裤与深棕皮靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按托斯卡纳庄园晨光环境重新受光，camera angle defined by the shot text only）。\n- @[图片 4](image_4)：带醒目深朱红圆型火漆印章的米黄羊皮纸折叠密信与复古拉丝黄铜长柄放大镜的外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按实景环境受光，camera angle defined by the shot text only）。\n[GEO场景地板锁]\n- 整条 45 秒视频严格发生在同一座由东向西连贯相通的托斯卡纳复古石砌庄园内：东侧室外为晾挂着奶白亚麻长布与橄榄树的青石板庭院，向西经两级石阶与一扇厚重的雕花深胡桃木大门进入拱顶洞石门厅，门厅西侧经一根粗粝石灰岩大石柱拱门直通宽阔高挑的阳光修复大厅（中央摆放长条老橡木桌与大幅未装框油画），大厅最西侧是一排敞开的高大拱形木窗与随晨风轻拂的米白半透明窗纱，窗外可见柏树碎石车道。\n[空间与站位声明]\n- 动线与镜头接力关系：0.0s–13.8s 摄影机跟随朱利安由东侧庭院步入拱顶门厅；13.8s–18.5s 摄影机丝滑接力改跟身穿深藏青马甲、手端黄铜咖啡壶与白瓷杯托盘的年长欧美男管家穿行门厅并紧贴石灰岩大石柱横扫进入阳光修复大厅；18.5s–27.5s 摄影机揭示大厅橡木桌旁的索菲亚并随她绕桌迎向石拱门；27.5s–45.0s 索菲亚与自拱门赶来的朱利安汇聚并行至敞开拱形木窗旁，汇聚后索菲亚恒定位于画左、朱利安恒定位于画右。\n- 前景实体遮挡与穿行人物清单：0.0s–1.8s 庭院前景飘动的奶白亚麻布遮挡滑出；5.0s–5.8s 1 名穿浅卡其工装、怀抱翠绿橄榄枝的园丁自右向左近距横穿前景；9.0s–10.6s 厚重深胡桃木门框暗壁掠过左半屏；16.8s–17.6s 粗粝石灰岩大石柱近距横扫全屏完成门厅至大厅无缝过渡；21.5s–23.2s 2 名穿深灰帆布围裙的工作人员抬着包布木框油画自左向右横穿前景；38.0s–45.0s 窗边半透明米白窗纱轻拂画左前景。\n- 核心道具连续轨迹：0.0s–30.0s 朱红火漆羊皮密信稳握于朱利安左手（29.5s 换右手递出），30.0s–33.4s 移交索菲亚左手，33.4s–36.5s 索菲亚右手拇指掰开朱红火漆展开阅读，41.5s–45.0s 索菲亚双手平稳折叠信笺；黄铜长柄放大镜 18.5s–23.2s 握于索菲亚右手检画，23.2s 轻放于老橡木桌桌面。\nCLIP — 托斯卡纳庄园·晨光穿房接力（45秒·原生一镜到底·全程零硬切）\n单镜连续拍摄总指令：本片为完整一条 45.0 秒原生一镜到底电影长镜头（ONE single continuous uninterrupted 45-second Steadicam multi-room tracking shot, zero hard cuts, zero shot edits, zero dissolves）。固定 35mm 电影镜头、T2.8 浅景深，摄影机借庭院飘动白麻布、前景横穿路人、深胡桃木门框、石灰岩大石柱与窗纱多层次实景遮挡，从室外庭院丝滑穿门穿柱接力换人直至室内窗边双人近景，无缝串联以下五个连续演进阶段：\n【连续阶段一｜0.0s–9.0s｜白麻布飘拂遮挡滑出 → 侧跟朱利安＋园丁横穿前景｜35mm电影定焦，T2.8，物距3.8m→2.4m】\n前景：0.0s 起幅画面被两幅垂挂在庭院晾绳上、随晨风柔缓鼓荡的奶白色亚麻长布虚焦遮挡大半，前 1.8 秒摄影机从飘动白麻布的缝隙间向左下方丝滑滑出；5.0s–5.8s 一名身穿浅卡其工装、怀抱大束翠绿橄榄枝的园丁自画右向左近距离横穿前景，枝叶与肩背虚焦掠过镜头 0.7 秒随即清空。\n焦点：朱利安（左手稳握带朱红火漆印的米黄羊皮纸密信）步伐利落沿青石板庭院斜走向古宅入口，微卷深棕发丝随晨风微动，神色沉静凝练，前 9 秒全程保持安静行进；6.0s 园丁身影掠过后，摄影机顺势加速贴至朱利安右后侧跟上石阶，朱利安右手推开厚重的雕花深胡桃木大门迈步入内。\n背景：复古托斯卡纳浅黄石墙、苍翠橄榄树冠与敞开的深木大门门洞沿纵深自然展开，庭院远角零星摆放陶土花盆。\n【连续阶段二｜9.0s–18.5s｜厚木门框遮挡穿门 → 拱顶门厅接力换跟端盘管家＋石柱横扫全屏｜35mm电影定焦，T2.8，物距2.4m→1.9m→1.4m】\n前景：9.0s–10.6s 摄影机紧随朱利安跨入门槛，厚重的深胡桃木门框侧壁近距离虚焦抹过画幅左半屏；16.8s–17.6s 摄影机紧贴一根粗粝厚重的石灰岩大厅立柱近距横扫，石柱肌理瞬间实景覆满全屏约 0.6 秒后再自画左顺滑移开。\n焦点：10.6s 朱利安在拱顶洞石门厅长案旁收步半秒，侧头向右侧一名身穿深藏青马甲、双手稳端黄铜咖啡壶与白瓷杯托盘的年长欧美男管家压低嗓音用英文急促交代：\"Tell Sophia the Geneva buyer moved the inspection up an hour.\" 13.8s 管家颔首转身快步走向左侧石拱门，摄影机丝滑放弃停在门厅整信的朱利安，改为贴身横移跟拍管家的侧背，连贯带过石柱全屏遮挡直入西侧书画大厅。\n背景：拱顶石门厅的古老挂毯、深色木质边柜与通往书画大厅的宽阔石拱门随流畅横移依次掠过，空气带着柔和景深层次。\n【连续阶段三｜18.5s–27.5s｜石柱滑开揭示阳光画室索菲亚 → 搬画工人抬画框横穿前景｜35mm电影定焦，T2.8，物距3.4m→2.5m】\n前景：18.5s 石灰岩立柱彻底退出画左；21.5s–23.2s 两名身穿深灰帆布围裙的庄园工作人员稳步抬着一幅宽大包布木框油画，自镜头最前景由左向右缓缓横穿经过，虚焦画框竖边与肩背横扫前景 1.4 秒后彻底移出画右。\n焦点：高挑宽阔的修复大厅豁然敞开，索菲亚正立于中央老橡木修复桌旁，右手持黄铜长柄放大镜俯身细检铺在桌面上的复古风景油画；管家快步走近桌右轻放白瓷咖啡杯并凑近低语一句后安静退入后景。23.2s 搬画工人掠过画右的瞬间，索菲亚稳稳把黄铜放大镜轻放在橡木桌面，抬眸微凝，利落绕过橡木桌角朝石拱门快步迎去，同时沉稳冷静用英文开口说：\"An hour early means he already doubts the provenance.\"\n背景：高大敞开的拱形落地木窗外浮现翠绿柏树庭院，长桌边缘整齐散落画笔木盒与颜料罐，温润赭黄灰泥墙面与拱顶线条构筑开阔空间。\n【连续阶段四｜27.5s–36.5s｜弧线绕桌双人汇聚 → 侧45度中景递交朱红火漆密信并掰印读信｜35mm电影定焦，T2.8，物距2.5m→1.8m】\n前景：画面右下角掠过老橡木长桌边缘与一只虚焦青铜画架棱角，建立清晰中近层纵深。\n焦点：摄影机顺着索菲亚绕桌的动势流畅画弧前滑，带出恰于此刻大步跨过石拱门迎面赶入的朱利安；两人于大厅中轴线自然汇聚停步（索菲亚稳居画左、朱利安稳居画右），摄影机顺势切至侧 45° 双人中景并平滑拉近。30.0s 朱利安迈近半步，右手把带朱红火漆印的米黄羊皮纸密信平稳递到索菲亚身前，压低嗓音用英文说：\"Worse. He sent his own notary ahead—and this arrived ten minutes ago.\" 说话间索菲亚嘴唇自然闭合，目光瞬间锁住朱红火漆；33.4s 索菲亚左手稳接密信，右手拇指干脆利落掰开朱红火漆展开厚实信纸快速扫过两行字，眉骨极轻微一沉，眼底锋芒骤起，全程保持 3.1 秒无台词专注读信。\n背景：大厅深处石拱门与后方门厅纵深清晰可见，远处一名穿深灰围裙的工作人员在壁橱旁静静整理画卷。\n【连续阶段五｜36.5s–45.0s｜转向敞开拱窗压缩双人中近景 → 窗纱拂过前景＋3.5秒静默收束｜35mm电影定焦，T2.8，物距1.8m→1.35m】\n前景：画幅最左侧一缕被微风轻轻托起的半透明米白窗纱缓缓拂过前景边缘，与开场庭院飘动白麻布形成柔和呼应。\n焦点：36.5s 索菲亚握着展开的羊皮信笺转身迈出两步停在敞开的高大拱形木窗旁，朱利安紧跟半步立于她右后肩侧，摄影机顺滑前推压缩至极具张力的双人窗边中近景。38.4s 索菲亚目光越过木窗框投向窗外远处柏树车道，唇角勾出一丝极冷静锋利的浅弧，字字沉稳清晰用英文落定：\"Good. Let him inspect the decoy first. Open the south vault.\" 41.5s 台词落定后进入整整 3.5 秒彻底无台词纯画面呼吸：索菲亚嘴唇自然闭合，双手平稳把羊皮信笺对折收拢；朱利安喉结轻滚一下，眼底掠过会意锋芒，侧身望向大厅深处另一扇厚重橡木门，前景米白窗纱随晨风轻柔摆动，单镜稳定保持至 45.0s 自然结束。\n背景：敞开的拱形木窗外托斯卡纳清晨阳光下的柏树碎石车道舒展至远山丘陵，虚化柔和通透。\n[BGM & 声音设计]\n- 现场环境音与动作拟音（全片主体，极富空间流动感）：0.0s–9.0s 室外清新鸟鸣、亚麻长布随晨风轻拍的柔和布声、青石板清晰皮靴脚步声、厚重胡桃木大门开启时的低沉木轴轻响；9.0s–18.5s 迈入室内后环境声瞬间收拢为古石厅特有的温润混响、黄铜咖啡壶与白瓷杯轻轻相碰的一声清脆叮响、远处隐约传来的一两声古典大提琴试音弦声；23.2s 黄铜放大镜轻放橡木桌的一声脆响；33.8s 掰开朱红火漆的一声干脆轻裂声与展开厚羊皮纸的清晰摩挲声；42.0s–45.0s 窗外远处传来老式轿车轮胎碾过碎石车道的细碎沙沙声与清晨鸟鸣。\n- 英文对白精准时间轴（自然精致欧美成年男女声线，口型精准同步）：\n  - `0.0s–10.6s`：无台词，全靠庭院晨风、穿布、园丁穿行与推门入宅建立沉浸呼吸；\n  - `10.6s–13.6s` 朱利安（低沉急促欧美男声）：\"Tell Sophia the Geneva buyer moved the inspection up an hour.\"\n  - `23.4s–26.8s` 索菲亚（冷静清冽欧美成熟女声）：\"An hour early means he already doubts the provenance.\"\n  - `30.2s–33.4s` 朱利安（压低凝重欧美男声）：\"Worse. He sent his own notary ahead—and this arrived ten minutes ago.\"\n  - `38.4s–41.5s` 索菲亚（从容锋利欧美成熟女声）：\"Good. Let him inspect the decoy first. Open the south vault.\"\n  - `41.5s–45.0s`：彻底无台词，仅留折纸声、窗纱微风声、远处碎石车道车声与清晨鸟鸣余韵。\n- 极克制配乐：0.0s–18.5s 仅在室内背景隐约垫入极轻、仿若画室留声机流出的单支大提琴慢板轻拨；34.0s 索菲亚掰开火漆读信起，极低音量加入一缕克制的欧洲弦乐悬念和声托住张力，45.0s 随窗外鸟鸣自然淡出，绝不压过环境拟音与对白。\n[NEGATIVE]\nhard cuts, jump cuts, shot edits, scene transitions, split screen, camera cutting to another angle, characters looking directly at the camera, lens stare, neutral grey studio background, white panel dividing lines, flat studio lighting, extra white fill light on faces, plastic airbrushed skin, dark horror lighting, eerie shadows, spooky fog, Regency period bonnets or 18th century ballgowns, copyrighted movie character likeness, floating or disappearing wax-sealed letter, mutated hands or extra fingers when breaking wax seal, sudden teleporting passersby, pressed lips, lip biting, exaggerated theatrical gestures, shaky handheld jitter, subtitles, text overlays, watermarks.",
+    "likes": 14
+  },
+  "2130023143310020615": {
+    "status": "found",
+    "creator": "Arvin010717",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130022520250384384/img/2U-fh0BNe5TbmSdG.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130022520250384384/vid/avc1/1920x1080/PnUcNZcDxrYSftJ4.mp4?tag=29",
+        "duration": 45.066,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "[STYLE LOCK]\n① Cinematic live-action European luxury jazz-lounge thriller, 35mm anamorphic Hollywood film look, 16:9 widescreen framing, naturalistic 24fps film cadence.\n② Grounded ultra-high-budget Art-Deco architectural realism, fluted brushed-brass columns, ornate geometric railings, tiered crystal chandeliers, dark walnut and polished emerald-green marble surfaces, rich silk, velvet, and tuxedo fabrics, natural matte pore-level skin texture.\n③ Rich nocturnal warm-gold tungsten and deep emerald-teal nocturnal color palette, subtle Kodak Vision3 500T film grain, lush filmic contrast with clean highlights.\n④ Single uninterrupted fluid crane-to-Steadicam continuous camera movement for the entire 45 seconds gliding along the upper mezzanine, plunging vertically past railings and chandelier down into the crowded hall, weaving past guests and waiters, and surging through a parting crowd gap to the bar, strictly zero hard cuts, zero jump cuts, zero dissolves.\n⑤ Lighting Authority: Match the exact nocturnal Art-Deco illumination, color temperature, and warm-cool atmosphere of @场景_欧陆鎏金双层爵士酒廊_空镜.jpg throughout the entire 45-second continuous take. Warm golden practical light from the mezzanine sconces and central tiered crystal chandelier sculpts the platinum-blonde hair and flowing ivory-white silk gown of 维多利亚 against the dark-suited escort on the upper balcony; as the camera plunges downward into the bustling main lounge, rich warm chandelier spill blends with cool deep emerald-teal shadows across tuxedoed guests; at the rear curved cocktail bar, warm amber backlight from the illuminated liquor shelves creates a crisp golden rim highlight along the wavy dark brown hair, jawline, and deep caramel velvet shoulders of 丹尼尔. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters and the bar props strictly using the jazz lounge's practical nocturnal lighting.\n⑥ Realistic Western adult actor facial bone structures and sharp restrained micro-expressions, zero plastic smoothing, zero artificial beauty filter.\n⑦ Authentic physical gravity on crane descent, flowing silk cape motion, bustling gala passersby parallax, smooth whiskey glass set-down, and crisp card slide across polished marble.\n⑧ Dialogue delivered in poised, grounded natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting solely through eyes, brow, and composed posture.\n[参考图锚定]\n- @[图片 1](image_1) ：欧陆复古 Art-Deco 双层挑高爵士酒廊的二楼拉丝铜柱回廊、雕花铜栏杆、多层水晶吊灯、一楼下沉爵士舞台与远端翡翠大理石背光吧台的建筑结构与夜间冷暖光色权威参考（仅锁定建筑空间与光色，camera angle defined by the shot text only）。\n- @[图片 3](image_3)：欧美铂金金发女掌舵人维多利亚（38岁）的面部身份、复古侧分波浪铂金低盘发、灰蓝眼眸、象牙白垂坠真丝长礼服与同色长披肩、左腕祖母绿宽镯与象牙白高跟鞋外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。\n- @[图片 2](image_2)：欧美男对家丹尼尔（41岁）的面部身份、微卷深棕背头、克制短胡茬、灰绿眼眸、深焦糖棕丝绒单排扣晚礼西装、敞领黑色真丝衬衫、炭黑西裤与左腕精钢表外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按爵士酒廊夜间环境重新受光，camera angle defined by the shot text only）。\n- @[图片 4](image_4)：吧台桌面哑光黑金属镶暗红烫金徽章贵宾黑卡与厚底棱面水晶威士忌低球杯（内含单块方冰与琥珀酒液）的外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按酒廊实景环境受光，camera angle defined by the shot text only）。\n[GEO场景地板锁]\n- 整条 45 秒视频严格发生在同一座双层挑高的欧陆复古 Art-Deco 鎏金爵士酒廊内：上方北侧为带拉丝黄铜圆柱与几何雕花铜栏杆的二楼环绕回廊（尽头通向私人包厢拱门），中央挑空处垂挂多层暖金水晶大吊灯，下方一楼宽阔大厅中央设有低矮圆形爵士乐队演奏台（三名黑西装乐手演奏萨克斯、低音提琴与鼓刷），周围满布穿深黑晚礼服与深绿丝绒长裙的交谈宾客，大厅南端是一张长条弧形翡翠大理石吧台，吧台后方是高耸的玻璃酒架。\n[空间与站位声明]\n- 立体双层动线与接力关系：0.0s–9.5s 维多利亚居中（象牙白长礼服在深色人群中醒目凸显），前方由一名穿黑领结燕尾服的酒廊领班经理引导、后方紧随两名穿笔挺黑西装的随行，沿二楼回廊自左向右优雅前行；9.5s–18.5s 维多利亚一行拐入二楼右上角包厢门，摄影机脱离二楼沿垂直弧线越过铜栏杆、斜擦水晶吊灯俯冲降落至一楼人眼高度；18.5s–27.5s 领班经理自弧形楼梯疾步走下穿过一楼热闹人群向右赶向吧台方向，摄影机横移跟拍经理穿梭宾客；27.5s–45.0s 领班离画后，前景宾客向两侧微让出一条笔直缝隙，摄影机笔直高速前推直抵弧形翡翠大理石吧台右侧，锁定斜坐于高脚凳、面朝大厅一侧的丹尼尔。\n- 六重前景实体遮挡与穿行人物清单：0.0s–1.4s 二楼近距拉丝黄铜圆柱遮挡滑出；3.0s–9.0s 连续三根拉丝黄铜竖柱与雕花铜栏杆在前景有节奏横掠；11.5s–14.0s 多层水晶吊灯璀璨边缘自前景斜擦掠过；20.5s–21.4s 1 名高举银托盘满载香槟杯的黑马甲侍者自右向左近距横穿前景；24.0s–25.2s 1 对举杯谈笑的晚礼服男女自左向右近距擦过前景；27.8s–29.5s 前景两名宾客向左右各退半步让出中央通道；42.5s–44.5s 1 名侍者肩背极轻划过画右边缘。\n- 核心道具连续轨迹：32.0s–38.2s 丹尼尔坐于吧台前，左手轻转厚底水晶威士忌低球杯后平稳放回翡翠大理石台面，右手食指与中指按住身旁的暗红烫金贵宾黑卡，于 38.5s 顺着光滑大理石台面向左前方轻推两寸滑向酒保方向，停稳在吧台显眼处直至 45.0s。\nCLIP — 鎏金爵士夜·双层回廊俯冲（45秒·原生一镜到底·全程零硬切）\n单镜连续拍摄总指令：本片为完整一条 45.0 秒原生一镜到底三维电影长镜头（ONE single continuous uninterrupted 45-second crane-to-Steadicam multi-tier tracking shot, zero hard cuts, zero shot edits, zero dissolves）。固定 35mm 变形宽银幕镜头、T2.8 电影浅景深，摄影机由二楼铜柱遮挡侧跟起手，垂直俯冲越过雕花栏杆与水晶吊灯直降一楼，穿行香槟侍者与礼服宾客接力跟拍，最后借人群分开缝隙高速前推精准刹停锁死吧台男主，无缝串联以下五个连续演进阶段：\n【连续阶段一｜0.0s–9.5s｜二楼拉丝铜柱遮挡滑出 → 侧跟象牙白礼服维多利亚穿柱廊｜35mm变形宽银幕，T2.8，物距2.2m→2.8m】\n前景：0.0s 起幅画面左半侧被一根紧贴镜头的拉丝黄铜竖柱虚焦遮挡，前 1.4 秒摄影机向右平滑滑出柱后；3.0s–9.0s 二楼边缘的几何雕花铜栏杆与另外两根拉丝铜柱随侧跟依次在最前景虚焦横掠而过，建立强烈节奏感。\n焦点：维多利亚身着象牙白垂坠真丝长礼服配飘逸长披肩，步态从容笔直，由一名穿黑领结的领班经理在前低身引路、两名黑西装随行紧跟半步，沿二楼鎏金回廊自左向右优雅行进；前 3.0 秒纯画面步履呼吸，3.2s 维多利亚目视前方、下巴微抬，冷静低缓用英文交代领班：\"Clear the private box. Keep the music playing.\" 领班嘴唇自然闭合立刻微微颔首加快半步，维多利亚一行在 8.8s 优雅拐入二楼右端深色木雕包厢拱门。\n背景：二楼深祖母绿绒布墙面、暖金复古壁灯与暗金几何雕花拱门随稳定侧跟丝滑后移。\n【连续阶段二｜9.5s–18.5s｜脱离二楼越过雕花栏杆 → 斜擦水晶吊灯陡然垂直俯冲展开双层大厅｜35mm变形宽银幕，T2.8，物距2.8m→7.5m→4.5m】\n前景：9.5s 摄影机骤然放开二楼包厢入口，紧贴雕花黄铜栏杆顶沿凌空向下流畅俯冲；11.5s–14.0s 中央多层璀璨水晶吊灯的晶莹棱边自画面右上角近距虚焦斜擦掠过前景，制造令人屏息的三维垂直坠落纵深感。\n焦点：单镜连贯平滑降落，整座双层挑高的鎏金爵士酒廊大厅在镜头中轰然全景展开——中央下沉圆台爵士乐队正沉醉演奏铜管萨克斯与低音提琴，满场身着黑燕尾服与深绿、酒红丝绒晚礼服的宾客摇曳交谈举杯，流光溢彩；16.5s 摄影机流畅降抵一楼人眼高度，顺势向右平稳横摇切入地面跟拍动势。\n背景：一楼深胡桃木墙板、远端高耸的翡翠大理石弧形吧台与二层环绕铜栏杆共同构成宏阔奢华的立体空间。\n【连续阶段三｜18.5s–27.5s｜落地接力横移跟拍疾步领班 → 香槟侍者与礼服宾客接连横穿前景遮挡｜35mm变形宽银幕，T2.8，物距3.2m→2.4m】\n前景：20.5s–21.4s 一名高举银托盘满载香槟杯的黑马甲侍者自画右向左近距离横穿前景，晶莹香槟杯与肩背虚焦刷过画幅 0.9 秒；24.0s–25.2s 一对举杯谈笑的晚礼服男女自画左向右近距离擦身横过前景，深色丝绒礼服轮廓扫过镜头 1.1 秒随即清空。\n焦点：18.5s 镜头稳稳接住刚从弧形大理石楼梯疾步走下的黑领结领班经理，紧贴其侧前方横移穿梭在热闹酒廊人群之中；经理步履匆忙、神色紧绷，22.0s 穿过香槟侍者间隙的瞬间侧身向身旁一名穿白衬衫黑马甲的酒保压低嗓音急促用英文喊道：\"Sterling's upstairs—tell the bar to hold the reserve bottle!\" 酒保点头转身，领班经理随即于 27.0s 快步转出画右。\n背景：中央爵士演奏台铜管乐手、摇曳宾客群像与远端弧形翡翠大理石吧台的玻璃酒架在流畅横移中呈现饱满电影浅景深虚化。\n【连续阶段四｜27.5s–36.5s｜人群缝隙豁然分开 → 镜头高速流畅前推直穿大厅锁死吧台男主丹尼尔｜35mm变形宽银幕，T2.8，物距4.8m→1.4m】\n前景：27.8s–29.5s 前景两名举杯交谈的燕尾服宾客恰好相视一笑向左右各退半步，在密集人群中让出一条清晰笔直的视觉夹道，两人的虚焦肩背分别掠向画左与画右边缘。\n焦点：摄影机敏锐抓住这一通道缝隙，在零中断连续运动中流畅加速笔直前推，穿过宾客夹道一路丝滑疾驰直奔远端翡翠大理石吧台！景别在 8 秒内自人群大厅中全景一路平滑压紧至弧形吧台右侧的侧 45° 中近景——身穿深焦糖棕丝绒晚礼西装的丹尼尔正神态松弛地斜坐于高脚凳上，左手轻转厚底水晶威士忌低球杯，神情淡定从容，嘴角挂着一丝似有若无的冷静弧度。\n背景：吧台后方高耸通透的琥珀色玻璃酒架与错落摆放的复古水晶酒瓶在极浅景深中化为璀璨柔美的焦外圆斑。\n【连续阶段五｜36.5s–45.0s｜吧台一米处平滑刹停近景 → 轻推暗红烫金黑卡＋3.7秒仰望二楼静默收束｜35mm变形宽银幕，T2.8，物距1.4m→1.15m】\n前景：画左底角虚焦的翡翠大理石吧台边缘与一只高脚香槟杯稳稳压住前景；42.5s–44.5s 一名侍者深色西装肩背极轻划过画右边缘留出片场呼吸。\n焦点：36.5s 摄影机在丹尼尔身侧一米处精准丝滑减速刹停于极具压迫与魅力的吧台近景。丹尼尔从容不迫地左手把水晶威士忌杯平稳放回翡翠大理石台面，右手食指与中指轻轻按住身旁的暗红烫金贵宾黑卡，于 38.2s 顺着光滑大理石台面向左前方优雅推出两寸滑向酒保方向，同时用磁性低沉的欧美男声从容吐出英文：\"No need to hold it. Send the bottle up to her box—on my tab.\" 41.3s 台词完毕后进入整整 3.7 秒彻底无台词纯画面呼吸：丹尼尔嘴唇自然闭合，慢条斯理仰起头、眼神锋利带笑精准望向二楼鎏金包厢方向，眉尾极轻微一挑，单镜平稳定格呼吸至 45.0s 自然收尾。\n背景：琥珀色璀璨玻璃酒架与远方大厅摇曳的宾客及暖金吊灯柔美虚化，层次通透高级。\n[BGM & 声音设计]\n- 现场音乐与立体流动环境声（全片主体，极富双层空间真实感）：一楼中央乐队现场演奏的优雅低沉复古爵士乐（柔缓铜管萨克斯主奏＋沉稳拨弦低音提琴＋细密爵士鼓刷沙沙声）贯穿全片并随摄影机空间高低真实改变声场——0.0s–9.5s 在二楼回廊偏克制带轻微厅堂混响，9.5s–18.5s 垂直俯冲下大厅瞬间音乐与宾客低沉谈笑、香槟杯轻碰声自然扑面饱满展开，27.5s–36.5s 极速穿人群逼近吧台时周遭人声随距离流畅收束；37.0s 厚底水晶威士忌杯轻放翡翠大理石台面的一声厚重清脆磕响；38.5s 金属黑卡滑过大理石台面的短促利落轻擦声。\n- 英文对白精准时间轴（自然精致欧美成年男女声线，口型精准同步）：\n  - `0.0s–3.2s`：无台词，仅二楼细高跟清脆步履声、衣袂轻响与楼下隐约爵士铜管声；\n  - `3.2s–6.1s` 维多利亚（冷冽高贵欧美成熟女声）：\"Clear the private box. Keep the music playing.\"\n  - `22.0s–25.2s` 领班经理（焦灼压低欧美男声）：\"Sterling's upstairs—tell the bar to hold the reserve bottle!\"\n  - `38.2s–41.3s` 丹尼尔（磁性松弛低沉欧美男声）：\"No need to hold it. Send the bottle up to her box—on my tab.\"\n  - `41.3s–45.0s`：彻底无台词，仅留柔缓爵士萨克斯长音余韵、细密鼓刷声与远处零星酒杯轻碰声。\n- 配乐纪律：全部音乐均由现场一楼爵士乐队真实发声，不另叠吵杂罐头配乐，确保高级电影感与人声绝对清晰。\n[NEGATIVE]\nhard cuts, jump cuts, shot edits, scene transitions, split screen, camera cutting to another angle, characters looking directly at the camera, lens stare, neutral grey studio background, white panel dividing lines, flat studio lighting, extra white fill light on faces, plastic airbrushed skin, weapons, swords, knives, blood, violence, fighting, Japanese kimono, yellow tracksuit, neon club strobe lights, copyrighted movie character likeness, floating or disappearing metal VIP card, mutated hands or extra fingers, sudden teleporting guests, pressed lips, lip biting, exaggerated theatrical gestures, shaky handheld jitter, subtitles, text overlays, watermarks.",
+    "likes": 34
+  },
+  "2130024356038201846": {
+    "status": "found",
+    "creator": "patrickassale",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130023724971651073/img/vYuYKy0YWywLruXa.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130023724971651073/vid/avc1/1280x1280/5WkXvCNUhvWwWHBs.mp4?tag=29",
+        "duration": 24.024,
+        "width": 1280,
+        "height": 1280
+      }
+    ],
+    "language": "en",
+    "prompt": "One continuous static shot, no cuts. A person looks directly at the camera and counts from one to ten, holding up the corresponding number of fingers as they say each number.",
+    "likes": 5
+  },
+  "2130027389757661381": {
+    "status": "found",
+    "creator": "Arvin010717",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130027007413268480/img/lB3MheGnlrNb7QA4.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130027007413268480/vid/avc1/1920x1080/tmMBzz-vHITSGr0S.mp4?tag=29",
+        "duration": 38.066,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "[STYLE LOCK]\n① Cinematic live-action European sunlit espionage drama, 35mm anamorphic film look, 16:9 widescreen framing, naturalistic 24fps film cadence.\n② Grounded vibrant Mediterranean architectural realism, hand-painted Portuguese blue-and-white azulejo tiles, weathered copper cookware, translucent amber beaded doorway curtain, red-and-white checkered bistro linens, warm limestone street columns, tactile washed linen, canvas, terracotta cotton, and vintage leather textures, natural matte pore-level skin texture.\n③ Warm golden Mediterranean afternoon sunlight contrasting cool shaded tiled bistro interiors and crisp cobalt-blue tile accents, subtle Kodak Vision3 250D film grain, organic photographic contrast.\n④ Single uninterrupted nimble Steadicam continuous camera movement for the entire 38 seconds weaving smoothly from bustling kitchen through beaded curtain, crowded round tables, green wooden doors, and sunlit street colonnade, strictly zero hard cuts, zero jump cuts, zero dissolves.\n⑤ Lighting Authority: Match the exact warm golden Lisbon afternoon sunlight, cozy shaded tiled dining room daylight, and bright sunlit stone arcade transition of @场景_里斯本花砖餐馆至拱廊露台_空镜.jpg throughout the entire 38-second continuous take. Warm kitchen tungsten accents blend smoothly with bright natural daylight pouring through the open forest-green French doors onto the blue-and-white azulejo tiles and dining tables; warm afternoon Mediterranean sun highlights the wavy dark hair and navy linen sleeves of 马泰奥 and catches the bright warm terracotta-orange jacket and dark brown bob hair of 卡米尔 as she steps out into the sunlit limestone arcade. Ignore the neutral studio background and flat studio lighting of the character and prop reference sheets completely; relight both characters, the kraft paper pouch, and the caramel leather satchel strictly using the bistro and sunlit Lisbon street ambient daylight.\n⑥ Realistic Western European adult actor facial bone structures and sharp effortless micro-expressions, zero plastic smoothing, zero artificial beauty filter.\n⑦ Authentic physical motion on swaying beaded doorway strands, rising kitchen steam, diners passing bottles, smooth covert pouch slip into leather bag, and vintage yellow streetcar rolling past in the background.\n⑧ Dialogue delivered in relaxed, witty natural English with accurate lip synchronization; listener keeps lips naturally closed while reacting through subtle eye contact and composed expression.\n\n[参考图锚定]\n- @场景_里斯本花砖餐馆至拱廊露台_空镜.jpg：里斯本复古小酒馆温暖后厨、半透明琥珀串珠门帘、青白花砖圆桌大堂、墨绿木框落地大门与室外阳光石灰岩石柱老街拱廊的连贯建筑结构与地中海午后光色权威参考（仅锁定建筑与环境光色，camera angle defined by the shot text only）。\n- @角色_男主厨马泰奥_三视图.jpg：南欧男主厨马泰奥（42岁）的面部身份、带银丝深黑短卷发、短胡须、深棕眼眸、敞领挽袖深藏青麻布衬衫、深橄榄绿帆布半身厨师围裙、深灰长裤与棕色工装短靴外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按里斯本餐馆实景环境重新受光，camera angle defined by the shot text only）。\n- @角色_女信使卡米尔_三视图.jpg：法裔南欧女信使卡米尔（32岁）的面部身份、齐颌深褐微卷波波短发、深褐眼眸、暖陶土橙短款工装帆布夹克、米白细罗纹背心、领口玳瑁框太阳镜、浅水洗直筒牛仔裤与复古白板鞋外观参考（多视图三分屏参考图，彻底忽略图中的浅灰米色棚拍底色、白色分割线与棚拍平光，严格按里斯本餐馆与阳光老街环境重新受光，camera angle defined by the shot text only）。\n- @道具_牛皮纸暗袋与焦糖邮差包_设定图.jpg：麻绳绕扣的复古厚牛皮纸折叠小暗袋与卡米尔斜挎的做旧焦糖棕植鞣皮小号邮差包外观与比例参考（彻底忽略图中的浅灰棚拍底色与棚拍平光，严格按实景环境受光，camera angle defined by the shot text only）。\n\n[GEO场景地板锁]\n- 整条 38 秒视频严格发生在同一座由内向外贯通相连的里斯本老街复古小酒馆及其门前石柱拱廊：最内侧为挂着铜锅与蒸腾白雾的狭窄后厨，穿过挂有半透明复古琥珀色串珠门帘的拱门进入贴满青白葡式花砖、密布红白格桌布圆木桌的热闹餐馆大堂，穿过敞开的墨绿木框落地大门直达门外阳光充沛的浅黄石灰岩石柱老街拱廊与墨绿铁艺露台咖啡座，远方为斜坡青石板老街与驶过的明黄色复古电车。\n\n[空间与站位声明]\n- 动线与镜头接力关系：0.0s–13.8s 摄影机紧随马泰奥由狭窄后厨拨帘步入热闹圆桌大堂完成上菜与藏袋；13.8s–14.6s 借穿白衬衫高举红酒托盘的男侍者近距横穿全前景完成无缝镜头接力，切由卡米尔接管镜头焦点；14.6s–31.0s 摄影机紧随暖陶土橙短夹克的卡米尔穿行圆桌顺手取袋装包、迈出墨绿木门混入拉行李游客群并骤然向左穿石灰岩石柱脱队；31.0s–38.0s 卡米尔停步于阳光石柱露台铁艺桌旁（前景），马泰奥恰立于后景餐馆敞开拱门边端着浓缩咖啡杯，两人隔柱遥相对视。\n- 七重前景实体遮挡与穿行人物清单：1.0s–1.8s 1 名穿白围裙端盘的年轻帮厨自右向左横穿后厨前景；4.5s–6.0s 挂在拱门的半透明琥珀色串珠门帘随手拨动近距拂过镜头；9.2s–10.6s 邻桌食客互相递过橄榄油瓶与红酒杯的手臂横掠画面下前景；13.8s–14.6s 1 名穿白衬衫举银托盘红酒杯的男侍者自右向左近距横扫全前景实现主角交接；17.2s–18.0s 1 名起身让座的欧美食客肩背掠过右前景；23.8s–24.5s 墨绿木框落地大门厚重门边近距抹过画左；29.8s–30.5s 粗粝浅黄石灰岩拱廊大石柱近距横扫全屏完成脱队收束。\n- 核心道具连续轨迹：0.0s–11.8s 麻绳绕扣牛皮纸小暗袋紧压在马泰奥左手木盘的热铜锅旁；11.8s 马泰奥放上铜锅的同时左手极自然地把牛皮纸暗袋滑藏在紧邻空圆桌的红白格餐巾褶皱下；18.5s–21.5s 卡米尔行经空圆桌步履不停，左手顺势掀餐巾一角夹起牛皮纸暗袋，利落塞进左腰斜挎的焦糖棕皮邮差包并合上黄铜扣，31.0s–38.0s 左手稳稳轻按腰侧皮包。\n\nCLIP — 里斯本小酒馆·穿帘交接（38秒·原生一镜到底·全程零硬切）\n\n单镜连续拍摄总指令：本片为完整一条 38.0 秒原生一镜到底灵动电影长镜头（ONE single continuous uninterrupted 38-second agile Steadicam tracking shot, zero hard cuts, zero shot edits, zero dissolves）。固定 35mm 变形宽银幕镜头、T2.8 浅景深，摄影机由烟火后厨起手，穿过摇曳半透明串珠门帘、喧闹圆桌食客手臂遮挡、红酒侍者全屏接力换主角、墨绿木门与游客人流，最终借石灰岩石柱全屏横扫落定阳光露台，无缝串联以下五个连续演进阶段：\n\n【连续阶段一｜0.0s–7.5s｜烟火后厨帮厨横穿 → 马泰奥拨开琥珀串珠门帘步入花砖大堂｜35mm变形宽银幕，T2.8，物距1.8m→2.4m】\n前景：0.0s 起幅灶台蒸腾白雾缭绕前景左下角，1.0s–1.8s 一名穿白围裙端餐盘的帮厨自画右向左近距横穿虚焦掠过前景；4.5s–6.0s 挂在拱门上的半透明复古琥珀色串珠门帘被手拨开后近距拂过镜头，摇曳珠串虚焦扫过画幅。\n焦点：42 岁马泰奥左手稳稳托着铺红白格餐巾的木质餐盘（盛着热气腾腾的铜锅海鲜，锅旁紧压着麻绳绕扣的牛皮纸折叠小暗袋），右手从容拨开串珠门帘大步迈出后厨进入餐馆大堂，全程 7.5 秒保持利落安静行进，浓眉下眼神沉静扫过满座大堂。\n背景：墙面悬挂的复古铜锅、贴满青白葡式手绘花砖的大堂墙面与密密麻麻谈笑用餐的欧美食客随穿过门帘豁然展开。\n\n【连续阶段二｜7.5s–15.5s｜穿圆桌手臂递瓶遮挡 → 上锅滑藏暗袋＋红酒侍者横扫全屏接力换卡米尔｜35mm变形宽银幕，T2.8，物距2.5m→2.1m】\n前景：9.2s–10.6s 近处圆桌两位欧美食客互相递过深绿橄榄油瓶与红酒杯的手臂横向掠过画面下前景，形成真实紧凑的生活遮挡层次；13.8s–14.6s 一名穿白衬衫高举银托盘红酒杯的男侍者自画右向左近距横扫全前景 0.8 秒。\n焦点：马泰奥穿梭圆桌走到靠窗木桌旁，10.8s 稳稳放下热铜锅，微微俯身对食客笑着用轻松自然的英文说：\"Careful, the copper pan is hot.\" 说话的同一秒，他左手极顺滑地将盘边那只麻绳牛皮纸暗袋滑藏在紧邻空圆桌的红白格餐巾折角下，随即转身端空木盘退回；14.6s 红酒侍者身影一闪出画左，镜头丝滑完成接力换角——正戴着玳瑁框太阳镜、身穿醒目暖陶土橙短款工装夹克、斜挎焦糖棕皮邮差包的卡米尔恰推门步入大堂人群。\n背景：青白花砖墙面、木框黑板菜单与喧闹举杯的圆桌食客在连续横移中充满地中海午后生机。\n\n【连续阶段三｜15.5s–23.5s｜人群错身顺走暗袋装包 → 摘镜与马泰奥擦肩吐出暗号｜35mm变形宽银幕，T2.8，物距2.2m→1.9m】\n前景：17.2s–18.0s 一名刚用完餐起身让座的欧美食客虚焦肩背自画右近距擦过前景随即移开。\n焦点：卡米尔步伐轻盈穿过密集圆桌，18.5s 行经那张空圆桌时丝毫不停步，左手极其自然地顺势掀起红白格餐巾折角夹起麻绳牛皮纸暗袋，连贯利落地塞进左腰焦糖棕皮邮差包并扣牢黄铜旋扣；20.6s 她右手潇洒摘下玳瑁框太阳镜随手挂在米白领口，恰与回身擦肩而过的马泰奥短暂错身，眼神极轻一碰，压低嗓音用俏皮冷静英文吐出暗号：\"Table four still owes you the espresso.\" 说话间马泰奥嘴唇自然闭合、眼神微扬掠过一丝默契随即退入大堂后方。\n背景：满座谈笑的餐馆大堂与敞开的墨绿木框落地大门沿前景纵深清晰通透。\n\n【连续阶段四｜23.5s–31.0s｜穿墨绿木门步出阳光石柱拱廊 → 混入拉箱游客群后骤然向左穿石柱脱队｜35mm变形宽银幕，T2.8，物距2.4m→3.6m→1.6m】\n前景：23.8s–24.5s 摄影机紧随卡米尔迈出敞开的墨绿木框落地大门，厚重墨绿门框竖边近距虚焦抹过画左半屏；29.8s–30.5s 摄影机紧贴一根粗粝厚重的浅黄石灰岩拱廊大石柱近距横扫，石柱表面实景覆满全屏约 0.6 秒后再丝滑滑开。\n焦点：24.5s 镜头豁然步入明媚阳光下的里斯本石柱老街拱廊，迎面涌来三四名拖着拉杆行李箱、戴草帽聊天的欧美游客人群；卡米尔先神色自若顺着人流并行两秒，27.8s 突然脚步一转猛然向左骤然脱离人群，敏捷穿过两根粗大浅黄石灰岩石柱之间甩开人流，摄影机紧随其转向动势丝滑带过石柱全屏遮挡。\n背景：复古浅黄石砌拱廊、青白花砖外墙与远方阳光斑驳的青石板斜坡老街随快步穿柱流转铺展。\n\n【连续阶段五｜31.0s–38.0s｜石柱滑开落定阳光露台 → 隔柱遥应＋明黄老电车滑过3.2秒静默收束｜35mm变形宽银幕，T2.8，物距2.1m→1.45m】\n前景：31.0s 石灰岩大石柱彻底移出画左，前景左边缘保留一只虚焦墨绿铁艺咖啡桌边角与白瓷咖啡碟压住画面层次。\n焦点：卡米尔稳稳停步于阳光露台铁艺桌旁，摄影机平滑压紧至侧 45° 纵深中近景——卡米尔位于画右前景，透过后方敞开拱门清晰可见马泰奥正手端一小杯浓缩咖啡闲适倚门而立。32.2s 马泰奥微笑微微扬杯，隔空用从容幽默英文遥应：\"On the house. Don't miss the yellow tram.\" 34.8s 台词落定后进入整整 3.2 秒彻底无台词纯画面呼吸：卡米尔嘴唇自然闭合、唇角极轻勾起一抹冷静笑意，左手稳稳轻按腰侧扣好的焦糖棕皮邮差包，深褐眼眸转望画外老街方向，单镜平稳定格呼吸至 38.0s 自然结束。\n背景：35.0s–38.0s 远景青石板斜坡老街上，一辆经典复古明黄色里斯本老电车伴着午后清风缓缓横向滑过画面后景，充满浓郁南欧电影质感。\n\n[BGM & 声音设计]\n- 现场环境音与动作拟音（全片主体，烟火气与空间流动感极强）：0.0s–6.0s 后厨铜锅轻微滋啦烹煎声、厨房人声低语、串珠门帘被拨开时清脆细密的“哗啦”碰撞声；6.0s–23.8s 迈入餐馆大堂后的热闹杯盘轻碰、食客隐约谈笑声、10.8s 铜锅放上木桌的一声稳重轻顿、19.5s 亚麻餐巾轻掀与皮包黄铜扣“咔哒”轻合声；24.0s–38.0s 步出大门后混响瞬间打开为开阔阳光街声、游客行李箱滚轮碾过石板路的轻响、远处海风微鸣，以及 35.2s–38.0s 明黄色复古电车滑过老街时两声极清脆悦耳的复古铜铃“叮叮”声与轨道轻隆隆声。\n- 英文对白精准时间轴（轻松俏皮、地道欧美成年男女声线，口型精准同步）：\n  - `0.0s–10.8s`：无台词，全靠后厨滋啦声、穿串珠帘与圆桌穿行建立视听快感；\n  - `10.8s–13.0s` 马泰奥（温和带笑南欧男声）：\"Careful, the copper pan is hot.\"\n  - `21.2s–23.4s` 卡米尔（利落俏皮冷静女声）：\"Table four still owes you the espresso.\"\n  - `32.2s–34.8s` 马泰奥（从容幽默男声）：\"On the house. Don't miss the yellow tram.\"\n  - `34.8s–38.0s`：彻底无台词，仅留清脆老电车铜铃叮叮声、轨道轻响与午后老街微风余韵。\n- 极克制配乐：餐馆大堂内部隐约透出一缕轻快克制的古典尼龙弦吉他南欧轻弹（仿若小酒馆角落真实音响传出），迈出拱廊后自然变远减弱，绝不盖过串珠帘响、电车铃声与对白。\n\n[NEGATIVE]\nhard cuts, jump cuts, shot edits, scene transitions, split screen, camera cutting to another angle, characters looking directly at the camera, lens stare, neutral grey studio background, white panel dividing lines, flat studio lighting, extra white fill light on faces, plastic airbrushed skin, dark gloomy Hong Kong neon alley, rain, night scene, weapons, guns, blood, violence, horror atmosphere, copyrighted movie character likeness, floating or disappearing kraft paper pouch, mutated hands or extra fingers when hiding or taking pouch, sudden teleporting tourists, pressed lips, lip biting, exaggerated theatrical gestures, shaky handheld jitter, subtitles, text overlays, watermarks.",
+    "likes": 23
+  },
+  "2130029424154116363": {
+    "status": "found",
+    "creator": "alien_insurance",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130029251726303233/img/Sehe5g788h1QTMaC.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130029251726303233/vid/avc1/1920x1080/y41GtyhhLGjMmVtW.mp4?tag=29",
+        "duration": 8.041,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "Night, a narrow rain-soaked alley lit by pink and teal neon. A woman in a black leather jacket and a man in a grey hoodie fight hand to hand. He throws a spinning kick; she ducks under it, drives an elbow into his ribs and a palm strike to his chest. He flies back into a stack of wooden crates that burst apart, splinters and rain spraying through the light. She resets her stance, breathing hard. Handheld camera circles tight around them, one brief slow-motion beat on the crate impact, then full speed. Cinematic, gritty, wet reflections on the pavement. Sound: heavy rain, sharp hits, grunts, wood cracking, a distant siren.",
+    "likes": 0
+  },
+  "2130039577456857355": {
+    "status": "found",
+    "creator": "sarpstar",
+    "videos": [],
+    "language": "tr",
+    "prompt": "",
+    "likes": 2
+  },
+  "2130048131639488541": {
+    "status": "found",
+    "creator": "TheRogueA1",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/media/HY9zw4qXQAAXDE0.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130046851718004736/vid/avc1/1280x720/sYgjcmHWmXsEUW7N.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 34
+  },
+  "2130077529754960125": {
+    "status": "found",
+    "creator": "blyth_ai",
+    "videos": [],
+    "language": "en",
+    "prompt": "",
+    "likes": 0
+  },
+  "2130077632926548439": {
+    "status": "found",
+    "creator": "Timmysofine",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130077209524047872/img/nwm93ngaz97IJTH9.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130077209524047872/vid/avc1/1920x816/UrqHAESV9T8XUhcC.mp4?tag=29",
+        "duration": 24.433,
+        "width": 1920,
+        "height": 816
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 54
+  },
+  "2130087220065579178": {
+    "status": "found",
+    "creator": "adilinthewild",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130087115426041857/img/lvCjDwWaV2v44Owz.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130087115426041857/vid/avc1/1920x1080/GH7H0o6qXI3Us-pB.mp4?tag=29",
+        "duration": 55.083,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "Connect Higgsfield MCP. Summarize all you info about Alex Mashrabov in 2026, then make a music video with HappyWan",
+    "likes": 158
+  },
+  "2130094570792997361": {
+    "status": "found",
+    "creator": "mi7_crypto",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130092841791873024/img/F-F2XOSxlHADasnt.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130092841791873024/vid/avc1/1450x1080/PiizIrmzFyKSqEYi.mp4?tag=29",
+        "duration": 45.077,
+        "width": 1450,
+        "height": 1080
+      }
+    ],
+    "language": "ja",
+    "prompt": "",
+    "likes": 62
+  },
+  "2130105660063060086": {
+    "status": "found",
+    "creator": "minmin_4410",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130105222110527488/img/sEAC_UNWT8auFEJd.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130105222110527488/vid/avc1/1920x1080/aWL8MNNbslxhRD_v.mp4?tag=29",
+        "duration": 31.066,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "ja",
+    "prompt": "",
+    "likes": 19
+  },
+  "2130108955171172435": {
+    "status": "found",
+    "creator": "bmx_ai13",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130108621614923776/img/uKgBMlwRL2K8gYLV.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130108621614923776/vid/avc1/1920x1080/TijzJ7i4y4S5hsr2.mp4?tag=29",
+        "duration": 45.041,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 49
+  },
+  "2130120520104284583": {
+    "status": "found",
+    "creator": "maell55",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130120215547478016/img/OQEv5SMG3E1ZeiVw.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130120215547478016/vid/avc1/854x480/vZ48kmJAmQmbguy3.mp4?tag=29",
+        "duration": 10.041,
+        "width": 854,
+        "height": 480
+      }
+    ],
+    "language": "en",
+    "prompt": "",
+    "likes": 0
+  },
+  "2130121079175934252": {
+    "status": "found",
+    "creator": "mi7_crypto",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130119255932932096/img/UFmVBtF-omFJVZiJ.jpg",
+        "url": "https://video.twimg.com/amplify_video/2130119255932932096/vid/avc1/1918x1078/DNKDx87nSNg6oPu9.mp4?tag=29",
+        "duration": 45.077,
+        "width": 1918,
+        "height": 1078
+      }
+    ],
+    "language": "ja",
+    "prompt": "",
+    "likes": 34
+  }
+}

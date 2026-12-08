@@ -1,0 +1,281 @@
+# NEW YORK: THE LAST STORM
+## 36-SECOND HOLLYWOOD DISASTER MOVIE
+
+**REFERENCE IMAGE: @图片1**
+
+**DURATION:** 36 seconds  
+**ASPECT RATIO:** 16:9  
+**FRAME RATE:** 24 FPS  
+**STYLE:** Ultra-photorealistic Hollywood disaster blockbuster.
+
+---
+
+## MASTER IMAGE REFERENCE
+
+Use @图片1 as the exact opening frame and the primary visual reference for the entire film.
+
+Strictly preserve the original image's:
+- Manhattan skyline and recognizable Empire State Building.
+- Enormous dark tornado and its position relative to the city.
+- Massive charcoal-gray rotating storm clouds.
+- Original atmospheric depth and distant horizon.
+- Muted cold blue-gray color palette.
+- Natural cinematic exposure and realistic lighting.
+- Authentic large-scale urban photography.
+
+The first frame must visually match @图片1.
+
+All subsequent scenes must maintain the same storm system, city geography, atmospheric conditions, color grading and photographic realism.
+
+Do not create a fantasy interpretation or change the visual identity of the reference.
+
+---
+
+## SHOT 01 — THE APPROACHING MONSTER
+**00:00–00:06 | 6 SECONDS**
+
+EXTREME WIDE AERIAL SHOT.
+
+Start with the exact composition of @图片1.
+
+The image gradually comes alive. The enormous tornado rotates beneath the dark supercell. Heavy storm clouds move slowly across the skyline. Rain curtains and dust drift naturally around the city.
+
+The camera slowly pushes forward toward Manhattan.
+
+A subtle lightning flash briefly illuminates the immense storm structure.
+
+The Empire State Building remains clearly recognizable, emphasizing the extraordinary scale of the tornado.
+
+CAMERA: Slow stabilized aerial push-in, natural atmospheric parallax.
+
+TRANSITION: Cinematic cut to street level.
+
+## SHOT 02 — THE CITY LOOKS UP
+**00:06–00:11 | 5 SECONDS**
+
+STREET-LEVEL HUMAN CLOSE-UP.
+
+A busy Manhattan intersection beneath the same dark sky as @图片1.
+
+Yellow taxis, pedestrians and office workers move through their ordinary routines.
+
+The daylight suddenly becomes darker.
+
+A woman stops walking and looks upward. A man slowly turns toward the sky. A mother grabs her child's hand.
+
+Their expressions naturally change from confusion to disbelief and fear.
+
+A coffee cup falls and breaks against the pavement.
+
+The camera captures a close-up of a frightened face, then tilts upward to reveal the enormous tornado between the skyscrapers.
+
+CAMERA: Natural eye-level tracking, realistic 50mm cinematic close-ups, restrained handheld movement.
+
+TRANSITION: Cut as the wind begins to intensify.
+
+## SHOT 03 — THE WIND HITS
+**00:11–00:17 | 6 SECONDS**
+
+LOW-ANGLE TRACKING SHOT.
+
+A powerful gust sweeps through a Manhattan avenue.
+
+Newspapers fly across the wet asphalt. Traffic lights sway. Storefront awnings tear loose. Rain blows horizontally between the buildings.
+
+Pedestrians struggle against the wind and begin running toward nearby shelters.
+
+A police officer urgently directs people toward a subway entrance.
+
+The camera tracks backward in front of the fleeing crowd.
+
+At the end of the avenue, the gigantic tornado from @图片1 becomes increasingly visible between the skyscrapers.
+
+CAMERA: Controlled backward tracking, realistic handheld movement, deep telephoto perspective.
+
+TRANSITION: Cut to a wide aerial shot.
+
+## SHOT 04 — THE TORNADO ENTERS MANHATTAN
+**00:17–00:24 | 7 SECONDS**
+
+MONUMENTAL AERIAL TRACKING SHOT.
+
+The enormous tornado tears through several Manhattan city blocks.
+
+Skyscraper glass facades fracture progressively under extreme wind pressure.
+
+Large metal facade panels detach and tumble through the air.
+
+Rooftop equipment is torn loose. A construction crane bends and partially collapses.
+
+Vehicles are pushed sideways across the rain-covered streets.
+
+Dense dust, rain and debris sweep between the buildings.
+
+The camera tracks laterally across the skyline, revealing the enormous destruction corridor.
+
+Maintain recognizable Manhattan architecture and the same storm appearance established in @图片1.
+
+CAMERA: Large-format aerial lateral tracking, followed by a dramatic low-angle architectural shot.
+
+TRANSITION: Cut to street-level destruction.
+
+## SHOT 05 — THE CITY FALLS APART
+**00:24–00:30 | 6 SECONDS**
+
+DYNAMIC STREET-LEVEL DISASTER SEQUENCE.
+
+A damaged skyscraper fills the frame.
+
+Its glass facade progressively breaks apart. Thousands of fragments fall under gravity while lighter debris is carried by the wind.
+
+A yellow taxi slides sideways and collides with another vehicle.
+
+A large advertising sign tears loose from a building.
+
+Heavy debris strikes the wet pavement.
+
+The camera moves along the avenue, then tilts upward to reveal damaged skyscrapers disappearing behind the enormous dust cloud.
+
+The destruction must be physically believable, heavy and terrifying.
+
+No random explosions or magical building disintegration.
+
+CAMERA: Controlled low-angle tracking, realistic motion blur, natural camera response to environmental impacts.
+
+TRANSITION: Dust and debris briefly obscure the lens.
+
+## SHOT 06 — THE LAST ESCAPE
+**00:30–00:36 | 6 SECONDS**
+
+IMMERSIVE HANDHELD SURVIVAL SHOT.
+
+A mother pulls her child toward a subway entrance.
+
+A police officer helps a fallen pedestrian stand up.
+
+Several civilians rush down the subway stairs.
+
+Their clothing and hair move naturally under the extreme wind.
+
+A city bus overturns in the background.
+
+The camera follows the survivors from behind, then briefly switches to an over-the-shoulder composition.
+
+The gigantic tornado dominates the avenue behind them.
+
+A massive wall of dust and debris rapidly approaches.
+
+The survivors disappear into the subway entrance just before the street is engulfed.
+
+CAMERA: Shoulder-height handheld tracking, realistic human movement, restrained camera shake.
+
+TRANSITION: Natural visual obscuration by dust.
+
+---
+
+## CINEMATOGRAPHY — HOLLYWOOD THEATRICAL QUALITY
+
+Authentic large-format cinema photography.
+
+Professional Hollywood disaster movie camera language.
+
+Use:
+- Monumental aerial establishing shots.
+- Long-lens compression to emphasize the tornado's scale.
+- Natural street-level tracking shots.
+- Intimate human close-ups.
+- Dramatic low-angle architectural photography.
+- Controlled handheld survival footage.
+- Smooth crane movements.
+- Monumental aerial pullbacks.
+
+Every camera movement must have a clear cinematic purpose.
+
+Natural acceleration and deceleration. Realistic camera inertia. Subtle optical motion blur. Authentic anamorphic lens characteristics.
+
+No impossible drone movements, random zooming or excessive camera shake.
+
+## STRICT REFERENCE CONSISTENCY
+
+@图片1 is the absolute visual authority.
+
+Preserve the same:
+- Storm appearance.
+- Tornado scale and direction.
+- Manhattan geography.
+- Architectural proportions.
+- Atmospheric depth.
+- Cold blue-gray color grading.
+- Natural lighting and exposure.
+
+Previously damaged buildings must remain damaged in subsequent scenes.
+
+Previously overturned vehicles must remain overturned.
+
+Maintain consistent characters, clothing, faces and physical appearance.
+
+All six shots must feel like different camera angles from the same continuous disaster movie.
+
+## EXTREME PHOTOREALISM — ZERO AI LOOK
+
+The footage must look like real live-action Hollywood cinema, not AI-generated footage.
+
+Natural human skin texture, pores, subtle imperfections, realistic facial asymmetry and genuine emotional expressions.
+
+Believable blinking, eye movements, breathing, posture and physical reactions.
+
+Individual crowd behavior, never synchronized or repetitive.
+
+Realistic gravity, inertia, material weight, structural deformation and debris trajectories.
+
+Physically accurate wind interaction with hair, clothing, rain, glass, vehicles and buildings.
+
+Natural reflections, shadows, atmospheric scattering and realistic exposure changes.
+
+Subtle organic film grain, authentic optical characteristics and restrained cinematic color grading.
+
+Preserve natural imperfections of real-world photography.
+
+No plastic skin, no artificial faces, no synthetic surfaces, no overly polished CGI appearance.
+
+## COLOR AND LIGHTING
+
+Strictly match @图片1.
+
+Dark charcoal storm clouds.  
+Muted cold blue-gray shadows.  
+Desaturated urban environment.  
+Subtle pale horizon highlights.  
+Natural atmospheric haze.  
+Deep but detailed shadows.  
+Realistic highlight roll-off.
+
+No excessive HDR.  
+No oversaturation.  
+No artificial teal-and-orange grading.  
+No fantasy lighting.  
+No excessive sharpening.
+
+## SOUND DESIGN
+
+Deep tornado rumble, powerful wind, distant thunder, emergency sirens, car alarms, breaking glass, twisting metal, heavy structural impacts, rain and authentic human voices.
+
+Restrained orchestral disaster-film score.
+
+Environmental sound dominates during the destruction.
+
+## NEGATIVE PROMPT
+
+AI-generated appearance, artificial CGI aesthetic, video game graphics, cartoon, animation, concept art, plastic skin, waxy faces, beauty filters, artificial facial expressions, distorted anatomy, duplicated pedestrians, synchronized crowds, robotic movements, unnatural running, floating objects, weightless debris, melting buildings, warped architecture, changing skyline, inconsistent tornado scale, teleporting storm, flickering textures, random explosions, exaggerated fireballs, fake smoke, excessive lightning, oversaturated colors, excessive teal-orange grading, fantasy lighting, artificial HDR, excessive sharpening, impossible camera movements, excessive camera shake, random zooms, unnecessary slow motion, disconnected scenes, inconsistent lighting, temporal flickering, subtitles, watermarks, text overlays, logos.
+
+## FINAL DIRECTOR'S INSTRUCTION
+
+Use @图片1 as the exact opening frame and the definitive visual reference.
+
+Create a coherent 36-second Hollywood disaster movie with breathtaking scale, authentic human emotion, physically believable destruction and professional cinematic camera movement.
+
+The result must look like a real high-budget theatrical disaster film photographed in New York.
+
+Spectacular, immersive, terrifying and profoundly realistic.
+
+Absolutely no recognizable AI-generated visual characteristics.
