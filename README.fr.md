@@ -3,10 +3,10 @@
 # Awesome HappyWan Prompts
 
 <p align="center"><a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129529184385126715&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129529184385126715.jpg" width="240" alt="A classroom turns into an idol stage" title="A classroom turns into an idol stage"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130008117144592696&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130008117144592696.jpg" width="240" alt="K-pop girl group music video with lip sync" title="K-pop girl group music video with lip sync"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129211787186937898&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129211787186937898.jpg" width="240" alt="A violin travels from mountain to fair" title="A violin travels from mountain to fair"></a></p>
-<p align="center"><a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129363479937405438&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129363479937405438.jpg" width="240" alt="Mech and kaiju at a San Francisco intersection" title="Mech and kaiju at a San Francisco intersection"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130023143310020615&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130023143310020615.jpg" width="240" alt="Cinematic jazz lounge one take sequence" title="Cinematic jazz lounge one take sequence"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129702325921173649&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129702325921173649.jpg" width="240" alt="Forecast from a wool village" title="Forecast from a wool village"></a></p>
+<p align="center"><a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129363479937405438&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129363479937405438.jpg" width="240" alt="Mech and kaiju at a San Francisco intersection" title="Mech and kaiju at a San Francisco intersection"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130245574150733865&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130245574150733865.jpg" width="240" alt="The day she finally learned to ride" title="The day she finally learned to ride"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129702325921173649&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129702325921173649.jpg" width="240" alt="Forecast from a wool village" title="Forecast from a wool village"></a></p>
 <p align="center"><a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130007220029198754&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130007220029198754.jpg" width="240" alt="A casual bedroom selfie video of a woman" title="A casual bedroom selfie video of a woman"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129366841030328730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129366841030328730.jpg" width="240" alt="Alpine granny puts the Grim Reaper to work" title="Alpine granny puts the Grim Reaper to work"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129991220868813283&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129991220868813283.jpg" width="240" alt="Gym mirror side bends" title="Gym mirror side bends"></a></p>
 
-**66 prompts de 48 créateurs, avec une mise à jour quotidienne**
+**71 prompts de 51 créateurs, avec une mise à jour quotidienne**
 
 **[▶ Créez une vidéo maintenant →](https://freebeat.ai/happywan-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
 
@@ -28,8 +28,8 @@ Liste sœur : [Awesome MAGI-2 Prompts](https://github.com/freebeatfit/awesome-ma
 
 - [Clips musicaux et performances](#music-videos) (7)
 - [Action et aventure](#action) (16)
-- [Courts métrages](#short-films) (8)
-- [Animation et fantastique](#animation) (5)
+- [Courts métrages](#short-films) (12)
+- [Animation et fantastique](#animation) (6)
 - [Publicité et mode](#ads-fashion) (2)
 - [Dialogue et comédie](#dialogue-comedy) (10)
 - [Vie quotidienne](#everyday-life) (8)
@@ -860,6 +860,75 @@ One continuous 45-second single take, no cuts, live-action film look. The camera
 <a id="short-films"></a>
 ## Courts métrages
 
+<a id="x-2130245574150733865"></a>
+### The day she finally learned to ride
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130245574150733865&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130245574150733865.jpg" width="260" alt="The day she finally learned to ride" title="The day she finally learned to ride"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2130245574150733865) · **[Essayer sur Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130245574150733865&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Use image as the main subject. Preserve her exact identity, face, hairstyle, skin tone, body proportions, and reference outfit throughout.
+
+Scene: Authentic early-2000s Southeast Asian neighborhood. Quiet concrete alley leading to a small dirt-and-grass yard, simple houses, potted plants, rusty old bicycle, parked motorcycles, trees, and overhead cables. Warm late-afternoon light.
+
+Style: Extremely raw handheld early-2000s DV camcorder footage. Gritty home-video realism, shaky camera, accidental framing, autofocus hunting, exposure fluctuations, faded colors, digital noise, compression artifacts. No stabilization, cinematic polish, glamour, or posing.
+
+45-SECOND STORY:
+
+- 0–8s: She nervously tries sitting on the rusty bicycle while her friend holds the seat and encourages her.
+- 8–15s: She starts pedaling awkwardly, wobbling down the alley. Friend runs alongside shouting, "Look ahead, not down!"
+- 15–23s: She loses balance, stops clumsily, then falls harmlessly onto the grass. She bursts out laughing.
+- 23–30s: Friend helps her up. She brushes herself off and says, "Okay, one more time."
+- 30–38s: She tries again. The friend secretly releases the seat. She unknowingly rides independently, then looks back in disbelief.
+- 38–45s: She pedals successfully down the alley, shouting with excitement. A neighbor watches. She brakes clumsily, raises her arms triumphantly, and laughs. Abrupt camcorder-style cut to black.
+
+Audio: Natural neighborhood ambience only: bicycle rattling, footsteps, birds, distant motorcycles, friend laughing and encouraging, nervous laughter, and victory yell. No music.
+
+16:9 widescreen. Maintain consistent character identity and outfit across every shot. No commercial aesthetics or perfect composition.
+```
+
+</details>
+
+<a id="x-2130167114325713021"></a>
+### Scene between two Korean girls
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130167114325713021&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130167114325713021.jpg" width="260" alt="Scene between two Korean girls" title="Scene between two Korean girls"></a>
+
+[@manibuildsAI](https://x.com/manibuildsAI/status/2130167114325713021) · **[Essayer sur Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130167114325713021&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[Style]
+HA-EUN (the quiet girl, 24, Korean): her face, hair and figure come from the references. Long, slightly wavy black hair with soft see-through bangs, soft brown eyes, clear natural skin with visible pores, small gold hoop earrings. Her outfit in this film: a loose oversized cream knit cardigan over a plain white T-shirt, a long dark-navy pleated midi skirt, white sneakers. No bag on her body. Calm, withdrawn face. Same face, hair and outfit in every shot.
+
+JI-A (the bully, 23, Korean): long straight light-brown hair, glossy lip tint, smug and confident. Cropped black tweed jacket, white blouse, short beige pleated skirt, black loafers. Same face, hair and outfit in every shot.
+
+JI-A'S TWO FRIENDS: two Korean female students. One has a high ponytail and a beige trench coat; the other has a short bob and a black leather jacket.
+
+Other students: ordinary Korean university students in casual campus clothes.
+
+Lighting: warm, bright midday sunlight through the windows with soft natural contrast. Camera: handheld and natural, with slow push-ins on faces and one slow tracking shot through the frozen cafeteria. Realistic skin texture, no beauty filter.
+
+[Timeline]
+• 0–5s: Wide handheld shot of the busy cafeteria. Ha-eun walks alone down the centre aisle carrying one full steel tray: rice, one bowl of soup, kimchi, steel chopsticks and a spoon. Ji-a and her two friends sit at the end of a table beside the aisle, watching her.
+• 5–10s: As Ha-eun passes, Ji-a reaches out and flips the tray from below. It falls, and rice, soup and kimchi splash across the tiled floor at Ha-eun's feet. The empty tray lands upside down next to the mess and stays there. Ji-a, fake-sweet: "어머, 손이 미끄러졌네." Her friends laugh, and nearby students raise their phones to record.
+• 10–15s: Ji-a pulls a grey cleaning cloth off the table edge and drops it on the floor in front of Ha-eun. Ji-a: "치워. 네가 먹던 거잖아." Ha-eun slowly kneels beside the spilled food and reaches toward the cloth.
+• 15–20s: Close-up of Ha-eun's face as she kneels and looks down. Her hand stops just above the cloth. Her expression shifts from humiliation to complete stillness. Slow push-in. She slowly looks up at Ji-a.
+• 20–24s: Ha-eun stands up and snaps her fingers once. Instantly every person in the cafeteria freezes mid-motion except Ha-eun and Ji-a: a student frozen mid-laugh, a spoonful of soup hanging in the air, a dropped chopstick suspended above a table, phones held up and still, and Ji-a's two friends frozen mid-laugh beside her.
+• 24–31s: Ji-a jumps up from her chair, looks at her frozen friends and waves a hand in front of one friend's face, panicking. Ji-a: "뭐야… 왜 다 멈췄어?" Slow tracking shot as Ji-a backs away down the aisle between the frozen students, with Ha-eun walking calmly after her.
+• 31–37s: Behind Ha-eun, the spilled food rises off the floor as if played in reverse. The rice, soup and kimchi float up and settle back into the tray, which turns upright and floats onto the nearest table, full and clean. Ji-a sees this and stumbles back against a table, terrified. Ji-a: "너… 너 뭐야?"
+• 37–42s: Ha-eun stops one step in front of Ji-a, picks the grey cloth up off the floor and holds it out. Ha-eun, quietly: "치워." Shaking, Ji-a takes the cloth in both hands and sinks to her knees on the clean floor.
+• 42–45s: Ha-eun snaps her fingers again. The whole cafeteria unfreezes at once and noise and motion return. Then everyone stops and stares at Ji-a, kneeling alone in the aisle with the cloth. Ha-eun picks up her full tray from the table and walks away down the aisle. Cut to black.
+```
+
+</details>
+
 <a id="x-2130023143310020615"></a>
 ### Cinematic jazz lounge one take sequence
 
@@ -924,6 +993,76 @@ CLIP — 鎏金爵士夜·双层回廊俯冲（45秒·原生一镜到底·全程
 - 配乐纪律：全部音乐均由现场一楼爵士乐队真实发声，不另叠吵杂罐头配乐，确保高级电影感与人声绝对清晰。
 [NEGATIVE]
 hard cuts, jump cuts, shot edits, scene transitions, split screen, camera cutting to another angle, characters looking directly at the camera, lens stare, neutral grey studio background, white panel dividing lines, flat studio lighting, extra white fill light on faces, plastic airbrushed skin, weapons, swords, knives, blood, violence, fighting, Japanese kimono, yellow tracksuit, neon club strobe lights, copyrighted movie character likeness, floating or disappearing metal VIP card, mutated hands or extra fingers, sudden teleporting guests, pressed lips, lip biting, exaggerated theatrical gestures, shaky handheld jitter, subtitles, text overlays, watermarks.
+```
+
+</details>
+
+<a id="x-2130146636043309088"></a>
+### Seamless one-take vintage street romance
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130146636043309088&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130146636043309088.jpg" width="260" alt="Seamless one-take vintage street romance" title="Seamless one-take vintage street romance"></a>
+
+[@Arvin010717](https://x.com/Arvin010717/status/2130146636043309088) · **[Essayer sur Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130146636043309088&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+👇
+[STYLE LOCK]
+TRUE SINGLE CONTINUOUS UNBROKEN ONE-TAKE SHOT, ZERO cuts, ZERO edits, ZERO jump cuts, 16:9 widescreen, 35mm vintage 1950s Technicolor Hollywood cinema film grain, lush tactile backstage set craftsmanship. Lighting Authority: moody blue-amber nocturnal Paris streetlamp soundstage transitioning continuously through heavy red-warning iron soundproof doors into brilliant sunlit golden California studio backlot afternoon, then diving cleanly into velvety cobalt-blue starlit ocean-liner deck spotlights inside Stage Two, authentic classic matte film skin textures.
+[视觉设定锚定]
+- 年轻副导演丹尼（28岁美国白人男性，微乱复古背头，卷袖浅蓝牛津衬衫与深灰背带裤，脖挂秒表，右手紧捏两张粉红色修改剧本纸）
+- 黄金年代女主演伊芙琳（33岁白人女性，波浪金卷发，华贵深酒红丝绒露背晚礼服长裙，戴白色长肘丝手套）
+- 满场活人片场群像：推摄影轨道车的机械师、举长杆话筒录音助理、抬遮旗板技师、加州大道上说笑走过的西部牛仔群演、雪白水手服歌舞片群演、骑三轮单车送胶片铁盒信差，以及二号棚内数十名忙着补妆站位的经典好莱坞剧组人员。
+- 场景：1950年代好莱坞片场，单镜贯通三座迥异世界——一号棚“雨夜巴黎街头”、艳阳加州棕榈树片场大道、二号棚“夜幕大西洋豪华游轮甲板”。
+[空间与站位声明]
+摄影机一镜到底自一号棚场记板划出紧跟丹尼穿行剧组人流，推开厚重隔音铁门跨越阳光大道与年代群演，穿二号棚黑帘步入游轮甲板后丝滑交接给女主演伊芙琳迎向开机刹那。
+CLIP — 好莱坞黄金年代跨棚穿越（44秒｜真·一镜到底，全程单镜零剪辑）
+阶段一（0–9s｜中近景→中景｜28mm斯坦尼康自场记板打板滑出）：前景：虚化黑白经典木质场记板在镜头前咔哒一合迅速抽离画左，两名抬木质遮旗板的片场技师快步横穿前景。焦点：一号棚“雨夜巴黎石板街”布景内细雨刚停，副导演丹尼从打字员手里抓起两张粉红改稿纸转身小跑，绕过拉轨道车的机械师与推咖啡车茶水员，直奔棚角巨型铁皮隔音大门。背景：木支架撑起的巴黎咖啡馆假立面与铁壳碳弧大灯。末态：丹尼双手奋力推开双扇隔音铁门。
+阶段二（9–19s｜中全景｜斯坦尼康穿出铁门踏入灿烂加州阳光大道）：前景：虚化厚重灰色隔音门板擦过两侧，迎面骑三轮单车运胶片铁盒的片场信差铃声叮当横穿前景。焦点：瞬间从暗夜巴黎跨入烈日加州棕榈树露天大道，丹尼高举粉红剧本纸疾走，身边装扮迥异的各路片场群像川流不息——三名穿流苏皮衣提咖啡的西部牛仔群演迎面走过，五名穿雪白海军水手服的歌舞片演员谈笑横穿路口，推满复古礼帽滚架的服装主管紧跟着掠过右侧。背景：刷着“STAGE 2”的米白棚墙与高大加州棕榈树。末态：丹尼闪身钻入二号棚边门与厚黑遮光帘。
+阶段三（19–28s｜中景｜斯坦尼康穿帘闯入二号棚夜幕游轮甲板）：前景：虚化双层厚黑遮光帘被掀开掠过，扛三脚架摄影助理擦肩横穿过去。焦点：踏入全新实景天地——二号棚内搭建着一整艘双层白色大西洋豪华游轮甲板与挂满细密微点装饰的深蓝天幕布景，数十名燕尾服与晚礼服群演正在站位，丹尼低头钻过摇臂吊杆下方，在补妆师与场务缝隙中穿行至甲板栏杆正中。背景：深蓝天幕前白色游轮烟囱与救生艇模型。末态：丹尼微喘停在酒红丝绒礼服女主演伊芙琳身旁。
+阶段四（28–36s｜中近景｜斯坦尼康丝滑交接锁住女主演）：前景：虚化化妆师举粉扑最后轻点伊芙琳肩头迅捷退离画左。焦点：丹尼把两张粉红纸塞进伊芙琳白手套，喘气急促低语："New ending. Two lines." 镜头顺势甩离退入暗处的丹尼，稳稳接力环绕至伊芙琳正斜45度；她垂眸飞速扫完新词，眼底骤聚深情笃定，干脆把纸交回场记，优雅扶住白色游轮木栏杆。背景：摇臂摄影机推近到位，所有场务与技师齐撤甲板边沿。末态：整座沸腾嘈杂的二号大棚骤停一切动作。
+阶段五（36–44s｜近景→缓拉中景｜斯坦尼康稳停捕捉入戏瞬间）：前景：虚化甲板栏杆白漆与深蓝天幕虚化圆斑。焦点：远处传来导演通过铁皮喇叭沉稳洪亮的指令："Quiet on set! Action!" 数十名摄制组成员在一秒内彻底鸦雀无声；就在那片绝对安静里，伊芙琳放松的肩线微沉，眼眶刹那泛起晶莹动人的泪意，缓缓转首望向深蓝布景绘出的浩瀚大海，彻底活成了银幕戏中人。背景：深蓝画布夜空幕布与屏息守在布景边凝视她的整个剧组。末态：单镜平稳定格于电影魔法诞生瞬间。
+[BGM & 声音设计]
+三层截然不同的真实空间声景转场：0–9秒一号棚闷响回声、场记板清脆咔哒与轨道隆隆；9–19秒推铁门瞬间涌入加州午后蝉鸣、单车叮铃与牛仔水手群演热烈笑语；19–28秒穿帘入二号棚立刻转为宽广剧组调度低语与高跟鞋踏木甲板声；28秒副导演喘气递词清晰自然；37秒铁皮喇叭一声"Action!"落定后全棚杂音清空，一缕极其细腻温润的经典黄金年代弦乐独奏悄然浮起托住最后6秒。
+[NEGATIVE]
+cuts, edits, jump cuts, dissolves, modern LED screens, smartphones, cartoon, anime, CGI look, blurry, extra fingers, text, subtitles, watermark, flat artificial lighting, plastic skin.
+```
+
+</details>
+
+<a id="x-2130157716769501263"></a>
+### One-take shot of a fine-dining kitchen
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130157716769501263&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130157716769501263.jpg" width="260" alt="One-take shot of a fine-dining kitchen" title="One-take shot of a fine-dining kitchen"></a>
+
+[@Arvin010717](https://x.com/Arvin010717/status/2130157716769501263) · **[Essayer sur Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130157716769501263&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+[STYLE LOCK]
+TRUE SINGLE CONTINUOUS UNBROKEN ONE-TAKE SHOT, ZERO cuts, ZERO edits, ZERO jump cuts, 16:9 widescreen, 35mm cinema film grain, lush tactile culinary steam and brass reflections. Lighting Authority: bright bustling stainless-steel overhead fluorescent kitchen hoods with warm copper pan fire transitioning continuously through swinging mahogany double doors into cozy warm candlelit amber jazz dining room lighting, authentic matte skin texture.
+[视觉设定锚定]
+- 行政主厨马特奥（45岁意裔美国男性，微卷沾汗黑发，卷袖洁白双排扣主厨服与深蓝围裙，右手持细银镊）
+- 传菜侍者里奥（27岁白人男性，整齐棕短发，笔挺白衬衫黑领结与长黑围裙）
+- 挑剔老食评家埃莉诺（67岁白人女性，银白波浪短发，酒红羊绒披肩，戴金丝圆框眼镜，桌摊黑皮笔记本）
+- 满场活人群像：热火朝天的帮厨、端高叠白瓷盘穿行的学徒、小跑传菜员，以及爵士餐厅内四十余名举杯欢谈的盛装百老汇食客与端酒女侍。
+- 场景：曼哈顿老牌法式爵士餐厅蒸汽腾腾的不锈钢铜锅后厨、圆窗双向红木弹簧门、红木烛台爵士主厅。
+[空间与站位声明]
+摄影机一镜到底自铜锅架下穿出锁住主厨马特奥装盘，借敲铜铃无缝交接给传菜侍者里奥，紧跟其踢开双向弹簧门穿行满座主厅至靠窗四号桌老食评家身前。
+CLIP — 纽约百老汇后厨晚高峰传菜（35秒｜真·一镜到底，全程单镜零剪辑）
+阶段一（0–8s｜中近景→中景｜28mm斯坦尼康自悬挂铜锅下方穿出）：前景：虚化亮泽悬挂铜锅自画顶滑离，紧接着端高叠白瓷盘的围裙学徒贴近前景快步横穿遮挡后闪开。焦点：白气缭绕后厨灶台前帮厨高声递锅，主厨马特奥沉着持银镊夹起嫩绿香草叶稳落香煎干贝主菜顶端，左手扣上圆顶亮银菜罩。背景：长排纸质点菜单与来回穿梭的忙碌厨师群。末态：马特奥推银盘到台沿，利落拍响黄铜传菜铃。
+阶段二（8–15s｜中景｜斯坦尼康丝滑接力侍者里奥）：前景：虚化端热汤碗快跑帮厨擦过画右角形成遮挡。焦点：马特奥拍铃高喊："Service! Table four, go!" 镜头保持顺滑推轨无缝接力迈步接盘的里奥；里奥单手高托银罩大盘举至肩侧，脚下生风侧身让过奔跑洗碗工，直奔红木双向弹簧门。背景：热浪翻腾的明亮不锈钢厨房。末态：里奥抬右脚干脆顶开沉重红木弹簧门。
+阶段三（15–22s｜中全景→中景｜斯坦尼康穿门完成明暗世界跨越）：前景：虚化红木弹簧门扇与黄铜圆窗框贴右缘呼啸掠过。焦点：跨出门槛瞬间，沸腾厨房被隔在身后，镜头与里奥步入爵士乐流淌的温暖复古主厅；两名结账晚礼服食客与托香槟杯女侍接连横穿前景，里奥稳托银盘在密集圆桌与人群缝隙间优雅穿行。背景：红木大方柱、暖黄台灯与远处小舞台吹萨克斯的乐手。末态：里奥绕过红木方柱走向靠窗四号圆桌。
+阶段四（22–29s｜中景→中近景｜斯坦尼康绕柱弧形转至桌前）：前景：虚化邻桌举杯谈笑男宾肩背短暂挡过画左。焦点：四号桌旁老食评家埃莉诺正神色冷淡合笔准备写差评；里奥沉稳走到桌侧躬身放下银盘，行云流水垂直揭开亮银圆顶菜罩，浓郁乳白热气袅袅升腾。背景：满座低语欢笑的百老汇盛装宾客。末态：里奥收罩臂弯后退半步平稳等待。
+阶段五（29–35s｜近景｜斯坦尼康缓推捕捉微表情变化）：前景：虚化白瓷盘缘与袅袅热气。焦点：埃莉诺银叉轻切送入口中细品，原本紧皱的眉心一秒后缓缓松展，镜片后严厉眼神悄然浮起真挚暖意，她抬头望向含笑的里奥轻点一下头，重新拔开黑钢笔帽落在纸页上。背景：窗外细雨百老汇剧院街景。末态：单镜稳收于老食评家由严转暖的微笑。
+[BGM & 声音设计]
+前15秒充满后厨交响——平底锅滋滋煎烤、瓷盘清脆叠放、厨师喊声与11秒清亮铜铃及英文喊菜；15秒踢开红木弹簧门合上闷响瞬间将厨房噪音压成远景，温润慵懒的现场萨克斯风与贝斯爵士乐、碰杯与柔和私语自然铺满大厅；26秒银罩揭起轻巧气声后，最后6秒钢琴爵士和弦温暖收束。
+[NEGATIVE]
+cuts, edits, jump cuts, dissolves, cartoon, anime, CGI game look, blurry, deformed hands, extra fingers, text, subtitles, watermark, flat artificial lighting, plastic skin.
 ```
 
 </details>
@@ -1313,6 +1452,54 @@ Shot 7 (town, wide, chaos): A snowflake, a lightning bolt, a second cloud and th
 Shot 8 (studio, close): The Presenter, hair out of place, forced smile to camera: "So. A mixed picture."
 Shot 9 (town, final): A tiny puppet mayor on a ladder on the church roof holds up a little blank white protest placard and shakes his fist at the sky. A giant human eye appears above, peering down at him.
 Sound: no background score. Studio room tone and the Presenter's cheerful English broadcast voice in the studio shots; in the town shots, tiny muffled versions of his voice from far above like distant thunder, felt slapping onto board, little umbrella pops, a cow moo, wind.
+```
+
+</details>
+
+<a id="x-2130194370192454139"></a>
+### Retro nineties OVA high-speed battle anime
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130194370192454139&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130194370192454139.jpg" width="260" alt="Retro nineties OVA high-speed battle anime" title="Retro nineties OVA high-speed battle anime"></a>
+
+[@z933TfmXkaISSVc](https://x.com/z933TfmXkaISSVc/status/2130194370192454139) · **[Essayer sur Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130194370192454139&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+90s OVA. Ultra-sharp image, CRT quality, phosphor glow. Extremely high-speed battle, peak sakuga, ultra-expensive theatrical anime action, instant explosive start on frame 1. Vivid neon cyan and rainbow light against pure blacks, intense backlighting, razor-sharp silhouettes. 4:3, from the attached first frame.
+
+CHARACTERS (perfect preservation of attached faces, hair, outfits, colors, cel shading; add nothing): stunningly handsome, long elegant limbs, full-body dynamic motion.
+Black-haired youth (right): slim, tall, black hair over one eye, blue gem hair clip, teal eyes, silver-white high-collar long coat, navy vest, white gloves. Acrobatic light-magic fighter, no weapon.
+Tan youth (left): muscular, spiky black hair with gray shaved sides, gold eyes, open short white jacket, bare chest with cyan-lined harness, mechanical gauntlets, cyan leg armor. Lightning fists and kicks.
+
+SETTING: rainy night, colossal iron-and-glass greenhouse, wet floor mirroring every light.
+
+RULES: tan youth left, black-haired youth right, always facing each other. Hits connect for an instant, then they snap apart. Camera never stops; both always move.
+
+0-2.5s: Camera races at floor level beside the tan youth. Cyan lightning aura erupting, he dashes in with a straight punch. The black-haired youth steps in, white-rainbow aura flaring, sweeping his arm to draw a glowing magic circle in the air. Punch hits circle: black-and-white impact frame, cracks of light; both blasted apart, sliding.
+
+2.5-5s: Camera orbits behind the black-haired youth as he spins on his heel, coat flaring, aura blazing, swinging both arms to fire a fan of light arrows. Camera flies with the arrows. The tan youth zigzags through in crackling lightning trails, smashes one with his elbow, charges.
+
+5-9s: Camera low and orbiting, rolling with every spin. Knee strike; the black-haired youth parries with a light-wrapped forearm and spins into a back heel kick trailing light. The tan youth ducks under, and fires a rising hook; the black-haired youth bends back, split-second slow motion as lightning grazes his cheek. He snaps up into a deep stance and blasts both palms forward; white-rainbow explosion launches the tan youth skyward, lightning trailing. Impact frame.
+
+9-12s: Camera rises with the tan youth, counter-rotating as he kicks off an iron beam, all his lightning spiraling into his right fist. Camera dives to the black-haired youth running up a steel pillar and leaping, a huge wing-like magic circle opening behind him, light swirling into his right leg, aura roaring. Eyes lock mid-air; music drops to rain.
+
+12-15s: Camera swings around them in mid-air. Lightning fist dive meets a light-wrapped spinning kick head-on. Successive black-and-white impact frames, expanding shockwave rings, the whole greenhouse shattering, giant shards flying at the camera. Final shot, side view: both land, tan youth left facing right, black-haired youth right facing left, profiles, fighting stances, auras still burning.
+
+AURA NEVER FADES in any second: crackling cyan lightning with white-hot cores and afterimage trails on the tan youth; clear white light with rainbow aurora edge and rising sparkles on the black-haired youth.
+
+SAKUGA: hand-drawn smear frames where the body stretches flat in its own colors, leading edge keeping shape, pure color ribbons at top speed; squash and stretch, elastic perspective, extreme foreshortening, snapping acceleration, directional reversals, afterimages, speed lines, line boil. Every attack: anticipation, contact, follow-through.
+
+MUSIC: instrumental only. Heavy guitar, drums, fast strings; synced impacts.
+
+AVOID: design changes, fading aura, motion blur, blurry footage, dull colors, standing still, one-handed slap, both facing camera, side swap, bodies stuck together, solid weapons, text.
+
+Maximum sakuga, maximum contrast, maximum sparkle.
+
+#capcut生成ai
+
+@capcutapp_jp
 ```
 
 </details>
