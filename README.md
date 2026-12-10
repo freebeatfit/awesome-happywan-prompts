@@ -6,7 +6,7 @@
 <p align="center"><a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129363479937405438&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129363479937405438.jpg" width="240" alt="Mech and kaiju at a San Francisco intersection" title="Mech and kaiju at a San Francisco intersection"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130245574150733865&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130245574150733865.jpg" width="240" alt="The day she finally learned to ride" title="The day she finally learned to ride"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129702325921173649&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129702325921173649.jpg" width="240" alt="Forecast from a wool village" title="Forecast from a wool village"></a></p>
 <p align="center"><a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2130007220029198754&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2130007220029198754.jpg" width="240" alt="A casual bedroom selfie video of a woman" title="A casual bedroom selfie video of a woman"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129366841030328730&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129366841030328730.jpg" width="240" alt="Alpine granny puts the Grim Reaper to work" title="Alpine granny puts the Grim Reaper to work"></a> <a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129991220868813283&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129991220868813283.jpg" width="240" alt="Gym mirror side bends" title="Gym mirror side bends"></a></p>
 
-**71 prompts from 51 creators, updated daily**
+**74 prompts from 54 creators, updated daily**
 
 **[▶ Make one now →](https://freebeat.ai/happywan-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
 
@@ -28,11 +28,11 @@ Sister list: [Awesome MAGI-2 Prompts](https://github.com/freebeatfit/awesome-mag
 
 - [Music Videos & Performance](#music-videos) (7)
 - [Action & Adventure](#action) (16)
-- [Short Films](#short-films) (12)
+- [Short Films](#short-films) (13)
 - [Animation & Fantasy](#animation) (6)
 - [Ads & Fashion](#ads-fashion) (2)
 - [Dialogue & Comedy](#dialogue-comedy) (10)
-- [Everyday Life](#everyday-life) (8)
+- [Everyday Life](#everyday-life) (10)
 - [Camera Moves & Effects](#camera-effects) (8)
 - [More](#more) (2)
 - [Install as a skill](#install-as-a-skill)
@@ -1244,6 +1244,28 @@ One single continuous take, absolutely no cuts, no transitions. Keep every chara
 
 </details>
 
+<a id="x-2129211399734018125"></a>
+### Warm Christmas family moments short
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129211399734018125&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129211399734018125.jpg" width="260" alt="Warm Christmas family moments short" title="Warm Christmas family moments short"></a>
+
+[@woleswoosh](https://x.com/woleswoosh/status/2129211399734018125) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129211399734018125&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+The magic of Christmas isn't just in the lights, gifts, or decorations. It's in the little moments we share with the people we love. 
+
+A little laughter, a warm hug, and memories that last forever.
+
+Merry Christmas, everyone! 
+
+@HappyWanAI
+```
+
+</details>
+
 <a id="fal-birthday-sighting"></a>
 ### A 1989 VHS backyard birthday sighting
 
@@ -2011,6 +2033,23 @@ The result must look like genuine smartphone footage of a real fitness influence
 
 </details>
 
+<a id="x-2129160764523155605"></a>
+### The professor’s dilemma
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129160764523155605&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129160764523155605.jpg" width="260" alt="The professor’s dilemma" title="The professor’s dilemma"></a>
+
+[@drjoetw](https://x.com/drjoetw/status/2129160764523155605) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129160764523155605&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A FEMALE PROFESSOR FALLING FOR HER OWN STUDENT?! 😱💔 How could she cross that line? Will his mother ever forgive her? 👀🔥 Is love worth risking her career? 🍿
+(short J-drama series powered by Newest video model HappyWan @TopviewAIhq @TopviewAIJP ✨up to 45 seconds )
+```
+
+</details>
+
 <a id="x-2130077632926548439"></a>
 ### Jogging past the brownstones
 
@@ -2605,6 +2644,24 @@ TIMELINE:
 AUDIO: the clipper's buzz close to the mic, the click of the guard popping off, the plastic bouncing on tile, sudden silence when the buzzing stops, his fingertips on stubble, his two lines, the hum of the street outside. No music.
 
 CONSTRAINTS: no music, no narration, no text on screen, no logos or brand marks.
+```
+
+</details>
+
+<a id="x-2129710396877783331"></a>
+### The pink sock wins
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129710396877783331&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="previews/x-2129710396877783331.jpg" width="260" alt="The pink sock wins" title="The pink sock wins"></a>
+
+[@marco_a_b_c](https://x.com/marco_a_b_c/status/2129710396877783331) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129710396877783331&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A midnight noise complaint turns into a laundromat roast. The pink sock wins. 🧦🔊
+
+AI short made with HappyWan Prime · @HappyWanAI
 ```
 
 </details>

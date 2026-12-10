@@ -386,6 +386,28 @@ One single continuous take, absolutely no cuts, no transitions. Keep every chara
 
 </details>
 
+<a id="x-2129211399734018125"></a>
+### Warm Christmas family moments short
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129211399734018125&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="../previews/x-2129211399734018125.jpg" width="260" alt="Warm Christmas family moments short" title="Warm Christmas family moments short"></a>
+
+[@woleswoosh](https://x.com/woleswoosh/status/2129211399734018125) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129211399734018125&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+The magic of Christmas isn't just in the lights, gifts, or decorations. It's in the little moments we share with the people we love. 
+
+A little laughter, a warm hug, and memories that last forever.
+
+Merry Christmas, everyone! 
+
+@HappyWanAI
+```
+
+</details>
+
 <a id="fal-birthday-sighting"></a>
 ### A 1989 VHS backyard birthday sighting
 

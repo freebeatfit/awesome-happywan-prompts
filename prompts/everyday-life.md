@@ -36,6 +36,23 @@ The result must look like genuine smartphone footage of a real fitness influence
 
 </details>
 
+<a id="x-2129160764523155605"></a>
+### The professor’s dilemma
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129160764523155605&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="../previews/x-2129160764523155605.jpg" width="260" alt="The professor’s dilemma" title="The professor’s dilemma"></a>
+
+[@drjoetw](https://x.com/drjoetw/status/2129160764523155605) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129160764523155605&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A FEMALE PROFESSOR FALLING FOR HER OWN STUDENT?! 😱💔 How could she cross that line? Will his mother ever forgive her? 👀🔥 Is love worth risking her career? 🍿
+(short J-drama series powered by Newest video model HappyWan @TopviewAIhq @TopviewAIJP ✨up to 45 seconds )
+```
+
+</details>
+
 <a id="x-2130077632926548439"></a>
 ### Jogging past the brownstones
 
@@ -630,6 +647,24 @@ TIMELINE:
 AUDIO: the clipper's buzz close to the mic, the click of the guard popping off, the plastic bouncing on tile, sudden silence when the buzzing stops, his fingertips on stubble, his two lines, the hum of the street outside. No music.
 
 CONSTRAINTS: no music, no narration, no text on screen, no logos or brand marks.
+```
+
+</details>
+
+<a id="x-2129710396877783331"></a>
+### The pink sock wins
+
+<a href="https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129710396877783331&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=happywan"><img src="../previews/x-2129710396877783331.jpg" width="260" alt="The pink sock wins" title="The pink sock wins"></a>
+
+[@marco_a_b_c](https://x.com/marco_a_b_c/status/2129710396877783331) · **[Try on Freebeat →](https://freebeat.ai/happywan-ai-video-generator?prompt_id=x-2129710396877783331&utm_source=github&utm_medium=awesome_repo&utm_campaign=happywan)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A midnight noise complaint turns into a laundromat roast. The pink sock wins. 🧦🔊
+
+AI short made with HappyWan Prime · @HappyWanAI
 ```
 
 </details>
